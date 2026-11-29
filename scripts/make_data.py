@@ -74,7 +74,23 @@ bad2 = add(open_[9], email="", first_name="Brian", last_name="Otieno", partner_i
 bad3 = add(open_[12], programme="", first_name="Putri", last_name="Santoso", partner_id="P15", country="ID", email="putri.santoso.x@mail.example")
 for r in rows:
     if r["applicant_id"] in (bad1, bad2, bad3): r["intake"], r["status"] = "2027-04", "open"
-fields = ["applicant_id","partner_id","first_name","last_name","email","country","programme","intake","stage","status","created"]
+# why applicants stopped (separate random generator, so the main numbers stay the same)
+rr = random.Random(99)
+REASONS = {
+ "enquiry": [("no reply after first contact", 5), ("chose another university", 2), ("only collecting information", 3)],
+ "applied": [("documents incomplete", 5), ("did not meet admission requirements", 3), ("withdrew application", 2)],
+ "offer":   [("tuition fee too high", 4), ("visa concerns", 3), ("chose another university", 3), ("no reply after offer", 2)],
+ "deposit": [("visa refused", 6), ("deferred to a later intake", 3), ("personal reasons", 1)],
+}
+BIAS = {("IN", "offer"): {"tuition fee too high": 9, "visa concerns": 5}, ("PK", "offer"): {"tuition fee too high": 7, "visa concerns": 5},
+        ("NG", "offer"): {"visa concerns": 8}, ("NG", "deposit"): {"visa refused": 12}, ("EG", "offer"): {"tuition fee too high": 6}}
+for r in rows:
+    if r["status"] == "lost":
+        opts = REASONS[r["stage"]]; b = BIAS.get((r["country"], r["stage"]), {})
+        r["lost_reason"] = rr.choices([o for o, _ in opts], weights=[b.get(o, w) for o, w in opts])[0]
+    else:
+        r["lost_reason"] = ""
+fields = ["applicant_id","partner_id","first_name","last_name","email","country","programme","intake","stage","status","lost_reason","created"]
 with open("data/applicants.csv","w",newline="",encoding="utf-8") as f:
     w = csv.DictWriter(f, fields); w.writeheader(); w.writerows(rows)
 with open("data/partners.csv","w",newline="",encoding="utf-8") as f:

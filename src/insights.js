@@ -47,6 +47,13 @@ function funnel(rows) {
   f.weakest_step = f.step.filter(x => x.rate !== null).sort((a, b) => a.rate - b.rate)[0] || null;
   return f;
 }
+// why applicants stopped: counts per reason, biggest first (optionally only those who stopped at one stage)
+function lostReasons(rows, stage) {
+  const lost = rows.filter(r => lower(r.status) === 'lost' && (!stage || lower(r.stage) === stage));
+  const m = {};
+  for (const r of lost) { const k = String(r.lost_reason || 'no reason recorded').trim() || 'no reason recorded'; m[k] = (m[k] || 0) + 1; }
+  return Object.entries(m).map(([reason, count]) => ({ reason, count, share: pct(count, lost.length) })).sort((x, y) => y.count - x.count);
+}
 const groupBy = (rows, key) => rows.reduce((m, r) => ((m[r[key]] ||= []).push(r), m), {});
 
 // ---------- 3. main ----------
@@ -70,6 +77,7 @@ function analyse(partners, applicants, asOf) {
   const byIntake = done.map(i => ({ intake: i, ...funnel(rows.filter(r => r.intake === i)) }));
   const byCountry = Object.entries(groupBy(hist, 'country')).map(([country, rs]) => ({
     country, ...funnel(rs), open: open.filter(r => r.country === country).length, forecast: expected(open.filter(r => r.country === country)),
+    lost_reasons: lostReasons(rs).slice(0, 3),
   })).sort((a, b) => b.enrolled - a.enrolled);
 
   const partnersOut = partners.map(p => {
@@ -84,7 +92,9 @@ function analyse(partners, applicants, asOf) {
     return { partner_id: p.partner_id, name: p.name, type: p.type, country: p.country, owner: p.owner, last_contact: p.last_contact,
       days_since_contact: days(p.last_contact, asOf), applications: f.applied, enrolled: f.enrolled, conversion: f.application_to_enrolment,
       conversion_prev: prev.rate, conversion_last: last.rate, apps_prev: prev.apps, apps_last: last.apps,
-      open: o.length, forecast: expected(o), tier, duplicate_claims: issues.filter(x => x.issue === 'claimed by two partners' && x.partner_id === p.partner_id).length };
+      open: o.length, forecast: expected(o), tier, lost_reasons: lostReasons(h).slice(0, 3),
+      by_intake: done.map(i => ({ intake: i, ...funnel(rows.filter(r => r.partner_id === p.partner_id && r.intake === i)) })),
+      duplicate_claims: issues.filter(x => x.issue === 'claimed by two partners' && x.partner_id === p.partner_id).length };
   });
 
   // ---------- 4. who to contact this week (partner management, multi-channel follow-up) ----------
@@ -119,7 +129,11 @@ function analyse(partners, applicants, asOf) {
   const silent = actions.filter(a => a.priority === 1);
   const recommendations = [];
   if (best) recommendations.push(`Grow ${best.country}: ${best.application_to_enrolment}% of applications enrol (${best.enrolled} of ${best.applied}), the best rate of all countries with 15+ applications. Add one more partner there.`);
-  if (weakVol) recommendations.push(`Fix the ${weakVol.weakest_step.from} → ${weakVol.weakest_step.to} step in ${weakVol.country}: most applications (${weakVol.applied}) but only ${weakVol.application_to_enrolment}% enrol; only ${weakVol.weakest_step.rate}% move from ${weakVol.weakest_step.from} to ${weakVol.weakest_step.to}.`);
+  if (weakVol) {
+    const why = lostReasons(hist.filter(r => r.country === weakVol.country), weakVol.weakest_step.from)[0];
+    recommendations.push(`Fix the ${weakVol.weakest_step.from} → ${weakVol.weakest_step.to} step in ${weakVol.country}: most applications (${weakVol.applied}) but only ${weakVol.application_to_enrolment}% enrol; only ${weakVol.weakest_step.rate}% move from ${weakVol.weakest_step.from} to ${weakVol.weakest_step.to}`
+      + (why ? `, most often because of "${why.reason}" (${why.count} applicants).` : '.'));
+  }
   if (silent.length) recommendations.push(`Call ${silent.length} silent partner(s) this week: together they hold ${silent.reduce((s, a) => s + partnersOut.find(p => p.partner_id === a.partner_id).open, 0)} open applicants for ${openIntake}.`);
   const dupCount = issues.filter(x => x.issue === 'claimed by two partners').length;
   if (dupCount) recommendations.push(`Agree a "first registration wins" rule with partners: ${dupCount} applicants were submitted by two partners, which risks double commission.`);
@@ -129,8 +143,21 @@ function analyse(partners, applicants, asOf) {
     open_applicants: open.length, forecast_enrolments: forecastTotal, partners: partners.length,
     tier_a: partnersOut.filter(p => p.tier === 'A').length, tier_c: partnersOut.filter(p => p.tier === 'C').length,
     actions: actions.length, data_issues: issues.length, duplicate_claims: dupCount };
-  return { summary, byIntake, byCountry, partners: partnersOut, actions, issues, recommendations,
+  const reasonsByStage = Object.fromEntries(STAGES.slice(0, 4).map(st => [st, lostReasons(hist, st)]));
+  return { summary, byIntake, byCountry, partners: partnersOut, actions, issues, recommendations, reasonsByStage,
            pEnrol: Object.fromEntries(Object.entries(pEnrol).map(([k, v]) => [k, Math.round(v * 1000) / 10])) };
 }
 
-if (typeof module !== 'undefined') module.exports = { analyse, funnel, checkData, STAGES };
+// every applicant with its status explained, for the dashboard (not needed for the email)
+const NEXT = { enquiry: 'send programme information and invite to apply', applied: 'check documents are complete',
+               offer: 'remind about the deposit deadline', deposit: 'support the visa appointment' };
+function applicantView(applicants, partners, asOf) {
+  const { issues, duplicates } = checkData(applicants, partners);
+  const issueOf = Object.fromEntries(issues.map(i => [i.applicant_id, i.issue]));
+  return applicants.map(a => ({ id: a.applicant_id, partner: a.partner_id, name: `${a.first_name} ${a.last_name}`, email: a.email,
+    country: a.country, programme: a.programme, intake: a.intake, stage: a.stage, status: a.status, created: a.created,
+    days: days(a.created, asOf), why: lower(a.status) === 'lost' ? a.lost_reason : lower(a.status) === 'open' ? 'next step: ' + NEXT[lower(a.stage)] : 'enrolled',
+    issue: issueOf[a.applicant_id] || '', counted: !duplicates.has(a.applicant_id) }));
+}
+
+if (typeof module !== 'undefined') module.exports = { analyse, funnel, checkData, lostReasons, applicantView, STAGES };

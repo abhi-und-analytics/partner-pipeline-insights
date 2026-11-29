@@ -129,7 +129,24 @@
         "rate": 72
       },
       "open": 27,
-      "forecast": 8.4
+      "forecast": 8.4,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 8,
+          "share": 22.9
+        },
+        {
+          "reason": "chose another university",
+          "count": 6,
+          "share": 17.1
+        },
+        {
+          "reason": "visa concerns",
+          "count": 5,
+          "share": 14.3
+        }
+      ]
     },
     {
       "country": "IN",
@@ -168,7 +185,24 @@
         "rate": 20
       },
       "open": 44,
-      "forecast": 11.4
+      "forecast": 11.4,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 38,
+          "share": 27.1
+        },
+        {
+          "reason": "only collecting information",
+          "count": 22,
+          "share": 15.7
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 20,
+          "share": 14.3
+        }
+      ]
     },
     {
       "country": "GH",
@@ -207,7 +241,24 @@
         "rate": 61.5
       },
       "open": 13,
-      "forecast": 3.6
+      "forecast": 3.6,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 5,
+          "share": 25
+        },
+        {
+          "reason": "withdrew application",
+          "count": 3,
+          "share": 15
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 3,
+          "share": 15
+        }
+      ]
     },
     {
       "country": "TR",
@@ -246,7 +297,24 @@
         "rate": 52.9
       },
       "open": 8,
-      "forecast": 2.5
+      "forecast": 2.5,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 6,
+          "share": 26.1
+        },
+        {
+          "reason": "chose another university",
+          "count": 3,
+          "share": 13
+        },
+        {
+          "reason": "visa refused",
+          "count": 3,
+          "share": 13
+        }
+      ]
     },
     {
       "country": "CO",
@@ -285,7 +353,24 @@
         "rate": 63.6
       },
       "open": 3,
-      "forecast": 0.7
+      "forecast": 0.7,
+      "lost_reasons": [
+        {
+          "reason": "documents incomplete",
+          "count": 3,
+          "share": 42.9
+        },
+        {
+          "reason": "did not meet admission requirements",
+          "count": 1,
+          "share": 14.3
+        },
+        {
+          "reason": "no reply after offer",
+          "count": 1,
+          "share": 14.3
+        }
+      ]
     },
     {
       "country": "BR",
@@ -324,7 +409,24 @@
         "rate": 66.7
       },
       "open": 7,
-      "forecast": 1.5
+      "forecast": 1.5,
+      "lost_reasons": [
+        {
+          "reason": "documents incomplete",
+          "count": 3,
+          "share": 27.3
+        },
+        {
+          "reason": "no reply after first contact",
+          "count": 2,
+          "share": 18.2
+        },
+        {
+          "reason": "chose another university",
+          "count": 2,
+          "share": 18.2
+        }
+      ]
     },
     {
       "country": "NG",
@@ -363,7 +465,24 @@
         "rate": 21.4
       },
       "open": 18,
-      "forecast": 4.5
+      "forecast": 4.5,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 13,
+          "share": 23.6
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 9,
+          "share": 16.4
+        },
+        {
+          "reason": "only collecting information",
+          "count": 9,
+          "share": 16.4
+        }
+      ]
     },
     {
       "country": "MA",
@@ -402,7 +521,24 @@
         "rate": 47.1
       },
       "open": 6,
-      "forecast": 1.4
+      "forecast": 1.4,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 4,
+          "share": 28.6
+        },
+        {
+          "reason": "chose another university",
+          "count": 3,
+          "share": 21.4
+        },
+        {
+          "reason": "only collecting information",
+          "count": 2,
+          "share": 14.3
+        }
+      ]
     },
     {
       "country": "EG",
@@ -441,7 +577,24 @@
         "rate": 22.2
       },
       "open": 9,
-      "forecast": 1.7
+      "forecast": 1.7,
+      "lost_reasons": [
+        {
+          "reason": "documents incomplete",
+          "count": 8,
+          "share": 25
+        },
+        {
+          "reason": "only collecting information",
+          "count": 5,
+          "share": 15.6
+        },
+        {
+          "reason": "no reply after first contact",
+          "count": 5,
+          "share": 15.6
+        }
+      ]
     },
     {
       "country": "PK",
@@ -480,7 +633,24 @@
         "rate": 25
       },
       "open": 12,
-      "forecast": 2.6
+      "forecast": 2.6,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 15,
+          "share": 37.5
+        },
+        {
+          "reason": "only collecting information",
+          "count": 6,
+          "share": 15
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 5,
+          "share": 12.5
+        }
+      ]
     },
     {
       "country": "BD",
@@ -519,7 +689,24 @@
         "rate": 33.3
       },
       "open": 7,
-      "forecast": 1.7
+      "forecast": 1.7,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 5,
+          "share": 25
+        },
+        {
+          "reason": "chose another university",
+          "count": 4,
+          "share": 20
+        },
+        {
+          "reason": "only collecting information",
+          "count": 3,
+          "share": 15
+        }
+      ]
     },
     {
       "country": "KE",
@@ -558,7 +745,24 @@
         "rate": 28.6
       },
       "open": 7,
-      "forecast": 1.8
+      "forecast": 1.8,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 6,
+          "share": 33.3
+        },
+        {
+          "reason": "only collecting information",
+          "count": 3,
+          "share": 16.7
+        },
+        {
+          "reason": "tuition fee too high",
+          "count": 2,
+          "share": 11.1
+        }
+      ]
     },
     {
       "country": "ID",
@@ -597,7 +801,24 @@
         "rate": 0
       },
       "open": 9,
-      "forecast": 3.2
+      "forecast": 3.2,
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 2,
+          "share": 40
+        },
+        {
+          "reason": "did not meet admission requirements",
+          "count": 1,
+          "share": 20
+        },
+        {
+          "reason": "chose another university",
+          "count": 1,
+          "share": 20
+        }
+      ]
     }
   ],
   "partners": [
@@ -619,6 +840,99 @@
       "open": 19,
       "forecast": 6,
       "tier": "A",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 5,
+          "share": 25
+        },
+        {
+          "reason": "chose another university",
+          "count": 5,
+          "share": 25
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 2,
+          "share": 10
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 22,
+          "applied": 19,
+          "offer": 18,
+          "deposit": 16,
+          "enrolled": 15,
+          "application_to_enrolment": 78.9,
+          "enquiry_to_enrolment": 68.2,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 86.4
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 94.7
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 88.9
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 93.8
+            }
+          ],
+          "weakest_step": {
+            "from": "enquiry",
+            "to": "applied",
+            "rate": 86.4
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 26,
+          "applied": 20,
+          "offer": 18,
+          "deposit": 13,
+          "enrolled": 13,
+          "application_to_enrolment": 65,
+          "enquiry_to_enrolment": 50,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 76.9
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 90
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 72.2
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 72.2
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -639,6 +953,99 @@
       "open": 8,
       "forecast": 2.5,
       "tier": "B",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 3,
+          "share": 20
+        },
+        {
+          "reason": "visa concerns",
+          "count": 3,
+          "share": 20
+        },
+        {
+          "reason": "tuition fee too high",
+          "count": 2,
+          "share": 13.3
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 10,
+          "applied": 8,
+          "offer": 7,
+          "deposit": 3,
+          "enrolled": 3,
+          "application_to_enrolment": 37.5,
+          "enquiry_to_enrolment": 30,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 80
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 87.5
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 42.9
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 42.9
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 12,
+          "applied": 10,
+          "offer": 7,
+          "deposit": 4,
+          "enrolled": 4,
+          "application_to_enrolment": 40,
+          "enquiry_to_enrolment": 33.3,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 83.3
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 70
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 57.1
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 57.1
+          }
+        }
+      ],
       "duplicate_claims": 1
     },
     {
@@ -659,6 +1066,99 @@
       "open": 26,
       "forecast": 7.6,
       "tier": "C",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 22,
+          "share": 28.2
+        },
+        {
+          "reason": "only collecting information",
+          "count": 14,
+          "share": 17.9
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 11,
+          "share": 14.1
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 40,
+          "applied": 22,
+          "offer": 13,
+          "deposit": 1,
+          "enrolled": 1,
+          "application_to_enrolment": 4.5,
+          "enquiry_to_enrolment": 2.5,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 55
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 59.1
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 7.7
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 7.7
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 44,
+          "applied": 22,
+          "offer": 13,
+          "deposit": 5,
+          "enrolled": 5,
+          "application_to_enrolment": 22.7,
+          "enquiry_to_enrolment": 11.4,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 50
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 59.1
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 38.5
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 38.5
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -679,6 +1179,99 @@
       "open": 18,
       "forecast": 3.8,
       "tier": "C",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 16,
+          "share": 25.8
+        },
+        {
+          "reason": "did not meet admission requirements",
+          "count": 10,
+          "share": 16.1
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 9,
+          "share": 14.5
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 30,
+          "applied": 16,
+          "offer": 7,
+          "deposit": 2,
+          "enrolled": 2,
+          "application_to_enrolment": 12.5,
+          "enquiry_to_enrolment": 6.7,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 53.3
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 43.8
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 28.6
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 28.6
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 34,
+          "applied": 21,
+          "offer": 7,
+          "deposit": 0,
+          "enrolled": 0,
+          "application_to_enrolment": 0,
+          "enquiry_to_enrolment": 0,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 61.8
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 33.3
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 0
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": null
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 0
+          }
+        }
+      ],
       "duplicate_claims": 1
     },
     {
@@ -699,6 +1292,99 @@
       "open": 18,
       "forecast": 4.5,
       "tier": "C",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 13,
+          "share": 23.6
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 9,
+          "share": 16.4
+        },
+        {
+          "reason": "only collecting information",
+          "count": 9,
+          "share": 16.4
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 28,
+          "applied": 13,
+          "offer": 6,
+          "deposit": 2,
+          "enrolled": 2,
+          "application_to_enrolment": 15.4,
+          "enquiry_to_enrolment": 7.1,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 46.4
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 46.2
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 33.3
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 33.3
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 30,
+          "applied": 16,
+          "offer": 8,
+          "deposit": 1,
+          "enrolled": 1,
+          "application_to_enrolment": 6.3,
+          "enquiry_to_enrolment": 3.3,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 53.3
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 50
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 12.5
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 12.5
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -719,6 +1405,99 @@
       "open": 13,
       "forecast": 3.6,
       "tier": "B",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 5,
+          "share": 25
+        },
+        {
+          "reason": "withdrew application",
+          "count": 3,
+          "share": 15
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 3,
+          "share": 15
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 12,
+          "applied": 9,
+          "offer": 7,
+          "deposit": 5,
+          "enrolled": 4,
+          "application_to_enrolment": 44.4,
+          "enquiry_to_enrolment": 33.3,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 75
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 77.8
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 71.4
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 80
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 71.4
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 14,
+          "applied": 10,
+          "offer": 6,
+          "deposit": 3,
+          "enrolled": 2,
+          "application_to_enrolment": 20,
+          "enquiry_to_enrolment": 14.3,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 71.4
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 60
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 50
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 66.7
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 50
+          }
+        }
+      ],
       "duplicate_claims": 1
     },
     {
@@ -739,6 +1518,99 @@
       "open": 8,
       "forecast": 2.5,
       "tier": "B",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 6,
+          "share": 26.1
+        },
+        {
+          "reason": "chose another university",
+          "count": 3,
+          "share": 13
+        },
+        {
+          "reason": "visa refused",
+          "count": 3,
+          "share": 13
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 14,
+          "applied": 10,
+          "offer": 8,
+          "deposit": 5,
+          "enrolled": 2,
+          "application_to_enrolment": 20,
+          "enquiry_to_enrolment": 14.3,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 71.4
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 80
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 62.5
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 40
+            }
+          ],
+          "weakest_step": {
+            "from": "deposit",
+            "to": "enrolled",
+            "rate": 40
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 15,
+          "applied": 11,
+          "offer": 9,
+          "deposit": 4,
+          "enrolled": 4,
+          "application_to_enrolment": 36.4,
+          "enquiry_to_enrolment": 26.7,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 73.3
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 81.8
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 44.4
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 44.4
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -759,6 +1631,99 @@
       "open": 6,
       "forecast": 1.4,
       "tier": "B",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 4,
+          "share": 28.6
+        },
+        {
+          "reason": "chose another university",
+          "count": 3,
+          "share": 21.4
+        },
+        {
+          "reason": "only collecting information",
+          "count": 2,
+          "share": 14.3
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 8,
+          "applied": 3,
+          "offer": 3,
+          "deposit": 2,
+          "enrolled": 1,
+          "application_to_enrolment": 33.3,
+          "enquiry_to_enrolment": 12.5,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 37.5
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 100
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 66.7
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 50
+            }
+          ],
+          "weakest_step": {
+            "from": "enquiry",
+            "to": "applied",
+            "rate": 37.5
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 9,
+          "applied": 5,
+          "offer": 3,
+          "deposit": 2,
+          "enrolled": 2,
+          "application_to_enrolment": 40,
+          "enquiry_to_enrolment": 22.2,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 55.6
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 60
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 66.7
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "enquiry",
+            "to": "applied",
+            "rate": 55.6
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -779,6 +1744,99 @@
       "open": 9,
       "forecast": 1.7,
       "tier": "C",
+      "lost_reasons": [
+        {
+          "reason": "documents incomplete",
+          "count": 8,
+          "share": 25
+        },
+        {
+          "reason": "only collecting information",
+          "count": 5,
+          "share": 15.6
+        },
+        {
+          "reason": "no reply after first contact",
+          "count": 5,
+          "share": 15.6
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 16,
+          "applied": 8,
+          "offer": 3,
+          "deposit": 0,
+          "enrolled": 0,
+          "application_to_enrolment": 0,
+          "enquiry_to_enrolment": 0,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 50
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 37.5
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 0
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": null
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 0
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 18,
+          "applied": 12,
+          "offer": 6,
+          "deposit": 2,
+          "enrolled": 2,
+          "application_to_enrolment": 16.7,
+          "enquiry_to_enrolment": 11.1,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 66.7
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 50
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 33.3
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 33.3
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -799,6 +1857,99 @@
       "open": 12,
       "forecast": 2.6,
       "tier": "C",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 15,
+          "share": 37.5
+        },
+        {
+          "reason": "only collecting information",
+          "count": 6,
+          "share": 15
+        },
+        {
+          "reason": "documents incomplete",
+          "count": 5,
+          "share": 12.5
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 20,
+          "applied": 4,
+          "offer": 1,
+          "deposit": 0,
+          "enrolled": 0,
+          "application_to_enrolment": 0,
+          "enquiry_to_enrolment": 0,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 20
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 25
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 0
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": null
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 0
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 22,
+          "applied": 15,
+          "offer": 7,
+          "deposit": 2,
+          "enrolled": 2,
+          "application_to_enrolment": 13.3,
+          "enquiry_to_enrolment": 9.1,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 68.2
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 46.7
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 28.6
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 28.6
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -819,6 +1970,99 @@
       "open": 7,
       "forecast": 1.7,
       "tier": "B",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 5,
+          "share": 25
+        },
+        {
+          "reason": "chose another university",
+          "count": 4,
+          "share": 20
+        },
+        {
+          "reason": "only collecting information",
+          "count": 3,
+          "share": 15
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 10,
+          "applied": 4,
+          "offer": 2,
+          "deposit": 0,
+          "enrolled": 0,
+          "application_to_enrolment": 0,
+          "enquiry_to_enrolment": 0,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 40
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 50
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 0
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": null
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 0
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 12,
+          "applied": 6,
+          "offer": 4,
+          "deposit": 2,
+          "enrolled": 2,
+          "application_to_enrolment": 33.3,
+          "enquiry_to_enrolment": 16.7,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 50
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 66.7
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 50
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "enquiry",
+            "to": "applied",
+            "rate": 50
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -839,6 +2083,99 @@
       "open": 3,
       "forecast": 0.7,
       "tier": "A",
+      "lost_reasons": [
+        {
+          "reason": "documents incomplete",
+          "count": 3,
+          "share": 42.9
+        },
+        {
+          "reason": "did not meet admission requirements",
+          "count": 1,
+          "share": 14.3
+        },
+        {
+          "reason": "no reply after offer",
+          "count": 1,
+          "share": 14.3
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 6,
+          "applied": 5,
+          "offer": 3,
+          "deposit": 2,
+          "enrolled": 2,
+          "application_to_enrolment": 40,
+          "enquiry_to_enrolment": 33.3,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 83.3
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 60
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 66.7
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "applied",
+            "to": "offer",
+            "rate": 60
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 7,
+          "applied": 6,
+          "offer": 4,
+          "deposit": 4,
+          "enrolled": 4,
+          "application_to_enrolment": 66.7,
+          "enquiry_to_enrolment": 57.1,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 85.7
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 66.7
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 100
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "applied",
+            "to": "offer",
+            "rate": 66.7
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -859,6 +2196,99 @@
       "open": 7,
       "forecast": 1.8,
       "tier": "C",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 6,
+          "share": 33.3
+        },
+        {
+          "reason": "only collecting information",
+          "count": 3,
+          "share": 16.7
+        },
+        {
+          "reason": "tuition fee too high",
+          "count": 2,
+          "share": 11.1
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 9,
+          "applied": 6,
+          "offer": 4,
+          "deposit": 1,
+          "enrolled": 0,
+          "application_to_enrolment": 0,
+          "enquiry_to_enrolment": 0,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 66.7
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 66.7
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 25
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 0
+            }
+          ],
+          "weakest_step": {
+            "from": "deposit",
+            "to": "enrolled",
+            "rate": 0
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 10,
+          "applied": 4,
+          "offer": 3,
+          "deposit": 1,
+          "enrolled": 1,
+          "application_to_enrolment": 25,
+          "enquiry_to_enrolment": 10,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 40
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 75
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 33.3
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 100
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 33.3
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -879,6 +2309,99 @@
       "open": 7,
       "forecast": 1.5,
       "tier": "B",
+      "lost_reasons": [
+        {
+          "reason": "documents incomplete",
+          "count": 3,
+          "share": 27.3
+        },
+        {
+          "reason": "no reply after first contact",
+          "count": 2,
+          "share": 18.2
+        },
+        {
+          "reason": "chose another university",
+          "count": 2,
+          "share": 18.2
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 7,
+          "applied": 4,
+          "offer": 3,
+          "deposit": 3,
+          "enrolled": 2,
+          "application_to_enrolment": 50,
+          "enquiry_to_enrolment": 28.6,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 57.1
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 75
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 100
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 66.7
+            }
+          ],
+          "weakest_step": {
+            "from": "enquiry",
+            "to": "applied",
+            "rate": 57.1
+          }
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 8,
+          "applied": 7,
+          "offer": 5,
+          "deposit": 3,
+          "enrolled": 2,
+          "application_to_enrolment": 28.6,
+          "enquiry_to_enrolment": 25,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 87.5
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 71.4
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": 60
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": 66.7
+            }
+          ],
+          "weakest_step": {
+            "from": "offer",
+            "to": "deposit",
+            "rate": 60
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -899,6 +2422,95 @@
       "open": 9,
       "forecast": 3.2,
       "tier": "New",
+      "lost_reasons": [
+        {
+          "reason": "no reply after first contact",
+          "count": 2,
+          "share": 40
+        },
+        {
+          "reason": "did not meet admission requirements",
+          "count": 1,
+          "share": 20
+        },
+        {
+          "reason": "chose another university",
+          "count": 1,
+          "share": 20
+        }
+      ],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 0,
+          "applied": 0,
+          "offer": 0,
+          "deposit": 0,
+          "enrolled": 0,
+          "application_to_enrolment": null,
+          "enquiry_to_enrolment": null,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": null
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": null
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": null
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": null
+            }
+          ],
+          "weakest_step": null
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 5,
+          "applied": 1,
+          "offer": 0,
+          "deposit": 0,
+          "enrolled": 0,
+          "application_to_enrolment": 0,
+          "enquiry_to_enrolment": 0,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": 20
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": 0
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": null
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": null
+            }
+          ],
+          "weakest_step": {
+            "from": "applied",
+            "to": "offer",
+            "rate": 0
+          }
+        }
+      ],
       "duplicate_claims": 0
     },
     {
@@ -919,6 +2531,75 @@
       "open": 8,
       "forecast": 1.8,
       "tier": "New",
+      "lost_reasons": [],
+      "by_intake": [
+        {
+          "intake": "2026-04",
+          "enquiry": 0,
+          "applied": 0,
+          "offer": 0,
+          "deposit": 0,
+          "enrolled": 0,
+          "application_to_enrolment": null,
+          "enquiry_to_enrolment": null,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": null
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": null
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": null
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": null
+            }
+          ],
+          "weakest_step": null
+        },
+        {
+          "intake": "2026-10",
+          "enquiry": 0,
+          "applied": 0,
+          "offer": 0,
+          "deposit": 0,
+          "enrolled": 0,
+          "application_to_enrolment": null,
+          "enquiry_to_enrolment": null,
+          "step": [
+            {
+              "from": "enquiry",
+              "to": "applied",
+              "rate": null
+            },
+            {
+              "from": "applied",
+              "to": "offer",
+              "rate": null
+            },
+            {
+              "from": "offer",
+              "to": "deposit",
+              "rate": null
+            },
+            {
+              "from": "deposit",
+              "to": "enrolled",
+              "rate": null
+            }
+          ],
+          "weakest_step": null
+        }
+      ],
       "duplicate_claims": 0
     }
   ],
@@ -1054,10 +2735,85 @@
   ],
   "recommendations": [
     "Grow VN: 61.4% of applications enrol (35 of 57), the best rate of all countries with 15+ applications. Add one more partner there.",
-    "Fix the offer → deposit step in IN: most applications (81) but only 9.9% enrol; only 20% move from offer to deposit.",
+    "Fix the offer → deposit step in IN: most applications (81) but only 9.9% enrol; only 20% move from offer to deposit, most often because of \"tuition fee too high\" (15 applicants).",
     "Call 4 silent partner(s) this week: together they hold 50 open applicants for 2027-04.",
     "Agree a \"first registration wins\" rule with partners: 3 applicants were submitted by two partners, which risks double commission."
   ],
+  "reasonsByStage": {
+    "enquiry": [
+      {
+        "reason": "no reply after first contact",
+        "count": 110,
+        "share": 54.7
+      },
+      {
+        "reason": "only collecting information",
+        "count": 56,
+        "share": 27.9
+      },
+      {
+        "reason": "chose another university",
+        "count": 35,
+        "share": 17.4
+      }
+    ],
+    "applied": [
+      {
+        "reason": "documents incomplete",
+        "count": 60,
+        "share": 53.6
+      },
+      {
+        "reason": "did not meet admission requirements",
+        "count": 29,
+        "share": 25.9
+      },
+      {
+        "reason": "withdrew application",
+        "count": 23,
+        "share": 20.5
+      }
+    ],
+    "offer": [
+      {
+        "reason": "tuition fee too high",
+        "count": 42,
+        "share": 43.3
+      },
+      {
+        "reason": "visa concerns",
+        "count": 27,
+        "share": 27.8
+      },
+      {
+        "reason": "chose another university",
+        "count": 16,
+        "share": 16.5
+      },
+      {
+        "reason": "no reply after offer",
+        "count": 12,
+        "share": 12.4
+      }
+    ],
+    "deposit": [
+      {
+        "reason": "visa refused",
+        "count": 7,
+        "share": 70
+      },
+      {
+        "reason": "deferred to a later intake",
+        "count": 2,
+        "share": 20
+      },
+      {
+        "reason": "personal reasons",
+        "count": 1,
+        "share": 10
+      }
+    ]
+  },
   "pEnrol": {
     "enquiry": 15.7,
     "applied": 26.3,

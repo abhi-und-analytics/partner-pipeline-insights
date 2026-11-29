@@ -1,774 +1,774 @@
-applicant_id,partner_id,first_name,last_name,email,country,programme,intake,stage,status,created
-A0001,P01,Anh,Tran,anh.tran1@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-11-20
-A0002,P01,Linh,Tran,linh.tran2@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-10-05
-A0003,P01,Duc,Hoang,duc.hoang3@mail.example,VN,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-16
-A0004,P01,Linh,Hoang,linh.hoang4@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,2025-11-20
-A0005,P01,Minh,Hoang,minh.hoang5@mail.example,VN,MBA,2026-04,enrolled,enrolled,2025-10-16
-A0006,P01,Anh,Nguyen,anh.nguyen6@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,2025-12-10
-A0007,P01,Duc,Le,duc.le7@mail.example,VN,MBA,2026-04,enrolled,enrolled,2025-11-29
-A0008,P01,Lan,Hoang,lan.hoang8@mail.example,VN,B.Sc. International Business,2026-04,applied,lost,2025-11-08
-A0009,P01,Anh,Hoang,anh.hoang9@mail.example,VN,MBA,2026-04,offer,lost,2025-10-10
-A0010,P01,Tuan,Pham,tuan.pham10@mail.example,VN,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-06
-A0011,P01,Duc,Hoang,duc.hoang11@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-11-10
-A0012,P01,Duc,Nguyen,duc.nguyen12@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,2025-11-04
-A0013,P01,Anh,Pham,anh.pham13@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-11-14
-A0014,P01,Minh,Le,minh.le14@mail.example,VN,B.Sc. International Business,2026-04,offer,lost,2025-10-17
-A0015,P01,Lan,Tran,lan.tran15@mail.example,VN,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-11-27
-A0016,P01,Huong,Pham,huong.pham16@mail.example,VN,MBA,2026-04,enrolled,enrolled,2025-11-15
-A0017,P01,Minh,Tran,minh.tran17@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,2025-10-02
-A0018,P01,Linh,Le,linh.le18@mail.example,VN,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-10
-A0019,P01,Tuan,Hoang,tuan.hoang19@mail.example,VN,MBA,2026-04,enrolled,enrolled,2025-11-20
-A0020,P01,Lan,Tran,lan.tran20@mail.example,VN,MBA,2026-04,enrolled,enrolled,2025-11-26
-A0021,P01,Linh,Nguyen,linh.nguyen21@mail.example,VN,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-11-16
-A0022,P01,Anh,Hoang,anh.hoang22@mail.example,VN,B.Sc. International Business,2026-04,deposit,lost,2025-11-16
-A0023,P01,Tuan,Le,tuan.le23@mail.example,VN,B.Sc. International Business,2026-10,offer,lost,2026-04-11
-A0024,P01,Duc,Tran,duc.tran24@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-06-06
-A0025,P01,Minh,Hoang,minh.hoang25@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-04-04
-A0026,P01,Linh,Le,linh.le26@mail.example,VN,MBA,2026-10,enrolled,enrolled,2026-04-22
-A0027,P01,Linh,Tran,linh.tran27@mail.example,VN,MBA,2026-10,enquiry,lost,2026-05-01
-A0028,P01,Minh,Hoang,minh.hoang28@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-06-03
-A0029,P01,Minh,Hoang,minh.hoang29@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-05-15
-A0030,P01,Anh,Nguyen,anh.nguyen30@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-04-29
-A0031,P01,Tuan,Le,tuan.le31@mail.example,VN,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-11
-A0032,P01,Tuan,Tran,tuan.tran32@mail.example,VN,B.Sc. International Business,2026-10,enquiry,lost,2026-06-01
-A0033,P01,Duc,Le,duc.le33@mail.example,VN,B.Sc. International Business,2026-10,enquiry,lost,2026-04-12
-A0034,P01,Tuan,Pham,tuan.pham34@mail.example,VN,B.Sc. International Business,2026-10,enrolled,enrolled,2026-04-11
-A0035,P01,Duc,Tran,duc.tran35@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-05-31
-A0036,P01,Duc,Nguyen,duc.nguyen36@mail.example,VN,MBA,2026-10,offer,lost,2026-06-07
-A0037,P01,Duc,Tran,duc.tran37@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-04-04
-A0038,P01,Linh,Pham,linh.pham38@mail.example,VN,B.Sc. International Business,2026-10,offer,lost,2026-04-17
-A0039,P01,Duc,Hoang,duc.hoang39@mail.example,VN,MBA,2026-10,enrolled,enrolled,2026-04-17
-A0040,P01,Linh,Nguyen,linh.nguyen40@mail.example,VN,M.Sc. Business Management,2026-10,offer,lost,2026-04-20
-A0041,P01,Anh,Hoang,anh.hoang41@mail.example,VN,MBA,2026-10,enrolled,enrolled,2026-06-07
-A0042,P01,Minh,Le,minh.le42@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-04-06
-A0043,P01,Tuan,Le,tuan.le43@mail.example,VN,B.Sc. International Business,2026-10,enrolled,enrolled,2026-06-04
-A0044,P01,Linh,Tran,linh.tran44@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-06-06
-A0045,P01,Linh,Tran,linh.tran45@mail.example,VN,MBA,2026-10,enrolled,enrolled,2026-05-28
-A0046,P01,Tuan,Nguyen,tuan.nguyen46@mail.example,VN,MBA,2026-10,offer,lost,2026-04-28
-A0047,P01,Huong,Le,huong.le47@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-04-19
-A0048,P01,Tuan,Pham,tuan.pham48@mail.example,VN,MBA,2026-10,enquiry,lost,2026-04-21
-A0049,P01,Minh,Pham,minh.pham49@mail.example,VN,M.Sc. Business Management,2027-04,applied,open,2026-11-19
-A0050,P01,Anh,Hoang,anh.hoang50@mail.example,VN,M.Sc. Business Management,2027-04,offer,open,2026-11-12
-A0051,P01,Lan,Tran,lan.tran51@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-09-28
-A0052,P01,Duc,Tran,duc.tran52@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-11-08
-A0053,P01,Tuan,Tran,tuan.tran53@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-11-22
-A0054,P01,Lan,Le,lan.le54@mail.example,VN,M.Sc. Business Management,2027-04,enquiry,lost,2026-09-22
-A0055,P01,Anh,Nguyen,anh.nguyen55@mail.example,VN,MBA,2027-04,enquiry,open,2026-09-26
-A0056,P01,Lan,Le,lan.le56@mail.example,VN,MBA,2027-04,applied,open,2026-09-30
-A0057,P01,Lan,Hoang,lan.hoang57@mail.example,VN,MBA,2027-04,enquiry,lost,2026-10-15
-A0058,P01,Minh,Le,minh.le58@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-24
-A0059,P01,Duc,Nguyen,duc.nguyen59@mail.example,VN,B.Sc. International Business,2027-04,offer,open,2026-10-17
-A0060,P01,Minh,Pham,minh.pham60@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,offer,open,2026-09-28
-A0061,P01,Huong,Tran,huong.tran61@mail.example,VN,MBA,2027-04,applied,open,2026-10-14
-A0062,P01,Tuan,Le,tuan.le62@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-09-21
-A0063,P01,Tuan,Tran,tuan.tran63@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-09-22
-A0064,P01,Linh,Tran,linh.tran64@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-22
-A0065,P01,Linh,Le,linh.le65@mail.example,VN,M.Sc. Business Management,2027-04,applied,lost,2026-10-16
-A0066,P01,Anh,Pham,anh.pham66@mail.example,VN,M.Sc. Business Management,2027-04,enquiry,open,2026-09-25
-A0067,P01,Anh,Nguyen,anh.nguyen67@mail.example,VN,M.Sc. Business Management,2027-04,applied,open,2026-10-03
-A0068,P01,Linh,Hoang,linh.hoang68@mail.example,VN,B.Sc. International Business,2027-04,offer,open,2026-10-04
-A0069,P01,Minh,Le,minh.le69@mail.example,VN,MBA,2027-04,applied,open,2026-10-03
-A0070,P01,Linh,Hoang,linh.hoang70@mail.example,VN,MBA,2027-04,enquiry,open,2026-09-17
-A0071,P01,Lan,Nguyen,lan.nguyen71@mail.example,VN,M.Sc. Business Management,2027-04,offer,open,2026-09-20
-A0072,P01,Huong,Nguyen,huong.nguyen72@mail.example,VN,M.Sc. Business Management,2027-04,deposit,open,2026-11-22
-A0073,P02,Huong,Hoang,huong.hoang73@mail.example,VN,B.Sc. International Business,2026-04,enquiry,lost,2025-10-09
-A0074,P02,Anh,Nguyen,anh.nguyen74@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,2025-11-03
-A0075,P02,Tuan,Pham,tuan.pham75@mail.example,VN,MBA,2026-04,offer,lost,2025-10-10
-A0076,P02,Lan,Hoang,lan.hoang76@mail.example,VN,MBA,2026-04,offer,lost,2025-10-19
-A0077,P02,Lan,Pham,lan.pham77@mail.example,VN,M.Sc. Business Management,2026-04,applied,lost,2025-10-08
-A0078,P02,Huong,Tran,huong.tran78@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-12-02
-A0079,P02,Linh,Tran,linh.tran79@mail.example,VN,B.Sc. International Business,2026-04,enquiry,lost,2025-11-09
-A0080,P02,Lan,Le,lan.le80@mail.example,VN,M.Sc. Data Analytics & AI,2026-04,offer,lost,2025-11-28
-A0081,P02,Tuan,Tran,tuan.tran81@mail.example,VN,M.Sc. Data Analytics & AI,2026-04,offer,lost,2025-10-27
-A0082,P02,Anh,Tran,anh.tran82@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,2025-12-05
-A0083,P02,Tuan,Nguyen,tuan.nguyen83@mail.example,VN,MBA,2026-10,enrolled,enrolled,2026-04-21
-A0084,P02,Tuan,Le,tuan.le84@mail.example,VN,M.Sc. Business Management,2026-10,applied,lost,2026-05-19
-A0085,P02,Anh,Le,anh.le85@mail.example,VN,M.Sc. Business Management,2026-10,applied,lost,2026-05-21
-A0086,P02,Huong,Le,huong.le86@mail.example,VN,M.Sc. Business Management,2026-10,offer,lost,2026-05-03
-A0087,P02,Anh,Pham,anh.pham87@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-06
-A0088,P02,Lan,Nguyen,lan.nguyen88@mail.example,VN,B.Sc. International Business,2026-10,offer,lost,2026-05-07
-A0089,P02,Linh,Le,linh.le89@mail.example,VN,B.Sc. International Business,2026-10,enquiry,lost,2026-04-25
-A0090,P02,Lan,Pham,lan.pham90@mail.example,VN,B.Sc. International Business,2026-10,enrolled,enrolled,2026-06-10
-A0091,P02,Linh,Tran,linh.tran91@mail.example,VN,MBA,2026-10,applied,lost,2026-05-07
-A0092,P02,Minh,Pham,minh.pham92@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-05-24
-A0093,P02,Tuan,Tran,tuan.tran93@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-05-09
-A0094,P02,Minh,Hoang,minh.hoang94@mail.example,VN,B.Sc. International Business,2026-10,enrolled,enrolled,2026-06-03
-A0095,P02,Minh,Hoang,minh.hoang95@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-09
-A0096,P02,Duc,Hoang,duc.hoang96@mail.example,VN,B.Sc. International Business,2027-04,enquiry,open,2026-10-10
-A0097,P02,Tuan,Hoang,tuan.hoang97@mail.example,VN,MBA,2027-04,applied,open,2026-10-11
-A0098,P02,Huong,Hoang,huong.hoang98@mail.example,VN,MBA,2027-04,applied,lost,2026-11-21
-A0099,P02,Tuan,Pham,tuan.pham99@mail.example,VN,MBA,2027-04,enquiry,open,2026-11-11
-A0100,P02,Lan,Pham,lan.pham100@mail.example,VN,B.Sc. International Business,2027-04,enquiry,lost,2026-11-14
-A0101,P02,Duc,Hoang,duc.hoang101@mail.example,VN,MBA,2027-04,enquiry,open,2026-11-13
-A0102,P02,Minh,Tran,minh.tran102@mail.example,VN,B.Sc. International Business,2027-04,enquiry,open,2026-11-20
-A0103,P02,Lan,Hoang,lan.hoang103@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,deposit,open,2026-09-20
-A0104,P02,Minh,Le,minh.le104@mail.example,VN,MBA,2027-04,offer,open,2026-11-21
-A0105,P02,Tuan,Le,tuan.le105@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-10-13
-A0106,P03,Ravi,Mehta,ravi.mehta106@mail.example,IN,MBA,2026-04,enquiry,lost,2025-11-10
-A0107,P03,Ravi,Reddy,ravi.reddy107@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,offer,lost,2025-10-31
-A0108,P03,Rahul,Sharma,rahul.sharma108@mail.example,IN,B.Sc. International Business,2026-04,applied,lost,2025-10-25
-A0109,P03,Rahul,Mehta,rahul.mehta109@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-30
-A0110,P03,Priya,Iyer,priya.iyer110@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,2025-10-05
-A0111,P03,Arjun,Singh,arjun.singh111@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,2025-11-20
-A0112,P03,Priya,Iyer,priya.iyer112@mail.example,IN,MBA,2026-04,applied,lost,2025-10-26
-A0113,P03,Ravi,Patel,ravi.patel113@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-03
-A0114,P03,Rahul,Reddy,rahul.reddy114@mail.example,IN,MBA,2026-04,enquiry,lost,2025-12-03
-A0115,P03,Ravi,Iyer,ravi.iyer115@mail.example,IN,MBA,2026-04,enquiry,lost,2025-10-08
-A0116,P03,Ravi,Sharma,ravi.sharma116@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,2025-10-28
-A0117,P03,Priya,Iyer,priya.iyer117@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-27
-A0118,P03,Ananya,Sharma,ananya.sharma118@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-11
-A0119,P03,Priya,Patel,priya.patel119@mail.example,IN,M.Sc. Business Management,2026-04,enquiry,lost,2025-12-07
-A0120,P03,Arjun,Singh,arjun.singh120@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-18
-A0121,P03,Ravi,Patel,ravi.patel121@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,2025-10-14
-A0122,P03,Sneha,Patel,sneha.patel122@mail.example,IN,B.Sc. International Business,2026-04,applied,lost,2025-11-18
-A0123,P03,Rahul,Sharma,rahul.sharma123@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,offer,lost,2025-11-30
-A0124,P03,Arjun,Singh,arjun.singh124@mail.example,IN,B.Sc. International Business,2026-04,offer,lost,2025-11-30
-A0125,P03,Rahul,Iyer,rahul.iyer125@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,2025-10-05
-A0126,P03,Arjun,Patel,arjun.patel126@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-09
-A0127,P03,Arjun,Mehta,arjun.mehta127@mail.example,IN,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-12
-A0128,P03,Arjun,Singh,arjun.singh128@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-10
-A0129,P03,Rahul,Singh,rahul.singh129@mail.example,IN,B.Sc. International Business,2026-04,offer,lost,2025-10-09
-A0130,P03,Karan,Iyer,karan.iyer130@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,2025-11-02
-A0131,P03,Priya,Iyer,priya.iyer131@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-10-24
-A0132,P03,Karan,Singh,karan.singh132@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-20
-A0133,P03,Karan,Mehta,karan.mehta133@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,2025-11-28
-A0134,P03,Sneha,Patel,sneha.patel134@mail.example,IN,MBA,2026-04,enquiry,lost,2025-11-20
-A0135,P03,Ravi,Sharma,ravi.sharma135@mail.example,IN,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-10-05
-A0136,P03,Rahul,Mehta,rahul.mehta136@mail.example,IN,B.Sc. International Business,2026-04,offer,lost,2025-10-11
-A0137,P03,Priya,Patel,priya.patel137@mail.example,IN,MBA,2026-04,applied,lost,2025-10-18
-A0138,P03,Ananya,Reddy,ananya.reddy138@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-16
-A0139,P03,Arjun,Mehta,arjun.mehta139@mail.example,IN,MBA,2026-04,applied,lost,2025-11-04
-A0140,P03,Ravi,Patel,ravi.patel140@mail.example,IN,MBA,2026-04,offer,lost,2025-10-24
-A0141,P03,Arjun,Sharma,arjun.sharma141@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,2025-11-20
-A0142,P03,Ananya,Iyer,ananya.iyer142@mail.example,IN,B.Sc. International Business,2026-04,offer,lost,2025-10-05
-A0143,P03,Arjun,Sharma,arjun.sharma143@mail.example,IN,MBA,2026-04,offer,lost,2025-11-07
-A0144,P03,Rahul,Mehta,rahul.mehta144@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,2025-12-05
-A0145,P03,Sneha,Mehta,sneha.mehta145@mail.example,IN,MBA,2026-04,offer,lost,2025-10-01
-A0146,P03,Rahul,Mehta,rahul.mehta146@mail.example,IN,MBA,2026-10,enrolled,enrolled,2026-05-14
-A0147,P03,Karan,Sharma,karan.sharma147@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,2026-05-12
-A0148,P03,Priya,Sharma,priya.sharma148@mail.example,IN,MBA,2026-10,enrolled,enrolled,2026-06-03
-A0149,P03,Ananya,Reddy,ananya.reddy149@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,2026-04-12
-A0150,P03,Ananya,Mehta,ananya.mehta150@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-23
-A0151,P03,Ravi,Sharma,ravi.sharma151@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-10
-A0152,P03,Ravi,Iyer,ravi.iyer152@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-03
-A0153,P03,Ananya,Patel,ananya.patel153@mail.example,IN,MBA,2026-10,enquiry,lost,2026-05-21
-A0154,P03,Rahul,Iyer,rahul.iyer154@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,2026-04-21
-A0155,P03,Sneha,Mehta,sneha.mehta155@mail.example,IN,MBA,2026-10,enquiry,lost,2026-05-29
-A0156,P03,Rahul,Sharma,rahul.sharma156@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,2026-06-10
-A0157,P03,Rahul,Reddy,rahul.reddy157@mail.example,IN,MBA,2026-10,enquiry,lost,2026-05-18
-A0158,P03,Priya,Mehta,priya.mehta158@mail.example,IN,MBA,2026-10,enrolled,enrolled,2026-05-07
-A0159,P03,Arjun,Patel,arjun.patel159@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,2026-04-06
-A0160,P03,Arjun,Sharma,arjun.sharma160@mail.example,IN,MBA,2026-10,applied,lost,2026-05-20
-A0161,P03,Ananya,Patel,ananya.patel161@mail.example,IN,MBA,2026-10,enquiry,lost,2026-05-22
-A0162,P03,Karan,Iyer,karan.iyer162@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-24
-A0163,P03,Ravi,Reddy,ravi.reddy163@mail.example,IN,MBA,2026-10,enrolled,enrolled,2026-04-21
-A0164,P03,Rahul,Reddy,rahul.reddy164@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-05
-A0165,P03,Rahul,Iyer,rahul.iyer165@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-29
-A0166,P03,Ananya,Iyer,ananya.iyer166@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,2026-05-10
-A0167,P03,Ravi,Singh,ravi.singh167@mail.example,IN,B.Sc. International Business,2026-10,enrolled,enrolled,2026-05-18
-A0168,P03,Ravi,Patel,ravi.patel168@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,2026-05-28
-A0169,P03,Karan,Patel,karan.patel169@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-05-31
-A0170,P03,Rahul,Iyer,rahul.iyer170@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,2026-06-04
-A0171,P03,Ananya,Mehta,ananya.mehta171@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,2026-06-05
-A0172,P03,Ananya,Patel,ananya.patel172@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-04
-A0173,P03,Priya,Patel,priya.patel173@mail.example,IN,MBA,2026-10,applied,lost,2026-06-02
-A0174,P03,Ananya,Singh,ananya.singh174@mail.example,IN,MBA,2026-10,offer,lost,2026-04-29
-A0175,P03,Arjun,Reddy,arjun.reddy175@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,2026-05-06
-A0176,P03,Priya,Mehta,priya.mehta176@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,2026-06-04
-A0177,P03,Priya,Reddy,priya.reddy177@mail.example,IN,MBA,2026-10,enquiry,lost,2026-05-04
-A0178,P03,Arjun,Mehta,arjun.mehta178@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-04-05
-A0179,P03,Ananya,Mehta,ananya.mehta179@mail.example,IN,M.Sc. Business Management,2026-10,applied,lost,2026-05-19
-A0180,P03,Karan,Reddy,karan.reddy180@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-07
-A0181,P03,Karan,Iyer,karan.iyer181@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,2026-06-06
-A0182,P03,Arjun,Reddy,arjun.reddy182@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-21
-A0183,P03,Arjun,Iyer,arjun.iyer183@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-18
-A0184,P03,Arjun,Sharma,arjun.sharma184@mail.example,IN,M.Sc. Business Management,2026-10,applied,lost,2026-05-27
-A0185,P03,Arjun,Reddy,arjun.reddy185@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-05-03
-A0186,P03,Ananya,Sharma,ananya.sharma186@mail.example,IN,B.Sc. International Business,2026-10,offer,lost,2026-04-05
-A0187,P03,Sneha,Mehta,sneha.mehta187@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,2026-04-07
-A0188,P03,Rahul,Sharma,rahul.sharma188@mail.example,IN,B.Sc. International Business,2026-10,offer,lost,2026-05-16
-A0189,P03,Sneha,Mehta,sneha.mehta189@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,2026-04-18
-A0190,P03,Priya,Patel,priya.patel190@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,2026-09-16
-A0191,P03,Rahul,Sharma,rahul.sharma191@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-10-03
-A0192,P03,Rahul,Sharma,rahul.sharma192@mail.example,IN,B.Sc. International Business,2027-04,enquiry,lost,2026-10-29
-A0193,P03,Priya,Patel,priya.patel193@mail.example,IN,MBA,2027-04,applied,open,2026-09-15
-A0194,P03,Rahul,Sharma,rahul.sharma194@mail.example,IN,MBA,2027-04,enquiry,open,2026-09-16
-A0195,P03,Ravi,Patel,ravi.patel195@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,2026-11-20
-A0196,P03,Karan,Reddy,karan.reddy196@mail.example,IN,M.Sc. Business Management,2027-04,offer,open,2026-10-07
-A0197,P03,Ravi,Iyer,ravi.iyer197@mail.example,IN,M.Sc. Business Management,2027-04,applied,lost,2026-11-13
-A0198,P03,Arjun,Patel,arjun.patel198@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-09-19
-A0199,P03,Ananya,Sharma,ananya.sharma199@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-10-19
-A0200,P03,Arjun,Singh,arjun.singh200@mail.example,IN,MBA,2027-04,deposit,lost,2026-10-12
-A0201,P03,Ananya,Mehta,ananya.mehta201@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,2026-10-09
-A0202,P03,Karan,Singh,karan.singh202@mail.example,IN,M.Sc. Business Management,2027-04,applied,lost,2026-11-22
-A0203,P03,Ravi,Singh,ravi.singh203@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,2026-10-14
-A0204,P03,Sneha,Reddy,sneha.reddy204@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,2026-09-24
-A0205,P03,Rahul,Sharma,rahul.sharma205@mail.example,IN,M.Sc. Business Management,2027-04,deposit,open,2026-10-05
-A0206,P03,Ananya,Sharma,ananya.sharma206@mail.example,IN,M.Sc. Business Management,2027-04,offer,open,2026-09-20
-A0207,P03,Karan,Singh,karan.singh207@mail.example,IN,M.Sc. Business Management,2027-04,deposit,open,2026-11-03
-A0208,P03,Karan,Singh,karan.singh208@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,2026-10-21
-A0209,P03,Arjun,Iyer,arjun.iyer209@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-18
-A0210,P03,Karan,Reddy,karan.reddy210@mail.example,IN,M.Sc. Business Management,2027-04,offer,lost,2026-11-18
-A0211,P03,Arjun,Iyer,arjun.iyer211@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-09-21
-A0212,P03,Priya,Iyer,priya.iyer212@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,2026-09-15
-A0213,P03,Arjun,Iyer,arjun.iyer213@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-09-27
-A0214,P03,Karan,Reddy,karan.reddy214@mail.example,IN,MBA,2027-04,enquiry,lost,2026-10-18
-A0215,P03,Ananya,Patel,ananya.patel215@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,2026-11-17
-A0216,P03,Karan,Singh,karan.singh216@mail.example,IN,B.Sc. International Business,2027-04,enquiry,lost,2026-09-28
-A0217,P03,Ananya,Sharma,ananya.sharma217@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-11-08
-A0218,P03,Arjun,Iyer,arjun.iyer218@mail.example,IN,B.Sc. International Business,2027-04,applied,open,2026-11-23
-A0219,P03,Priya,Reddy,priya.reddy219@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,deposit,open,2026-09-19
-A0220,P03,Priya,Iyer,priya.iyer220@mail.example,IN,MBA,2027-04,enquiry,open,2026-11-10
-A0221,P03,Arjun,Iyer,arjun.iyer221@mail.example,IN,MBA,2027-04,offer,lost,2026-10-15
-A0222,P03,Priya,Singh,priya.singh222@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-10-26
-A0223,P03,Priya,Mehta,priya.mehta223@mail.example,IN,MBA,2027-04,applied,lost,2026-09-28
-A0224,P03,Karan,Mehta,karan.mehta224@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-23
-A0225,P03,Priya,Iyer,priya.iyer225@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,2026-11-13
-A0226,P03,Ravi,Sharma,ravi.sharma226@mail.example,IN,MBA,2027-04,enquiry,open,2026-10-03
-A0227,P03,Karan,Iyer,karan.iyer227@mail.example,IN,MBA,2027-04,enquiry,open,2026-11-07
-A0228,P03,Ananya,Patel,ananya.patel228@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,2026-09-30
-A0229,P03,Priya,Iyer,priya.iyer229@mail.example,IN,MBA,2027-04,offer,open,2026-10-05
-A0230,P03,Ananya,Mehta,ananya.mehta230@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-09-16
-A0231,P03,Sneha,Patel,sneha.patel231@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,2026-10-05
-A0232,P04,Karan,Reddy,karan.reddy232@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,2025-11-28
-A0233,P04,Ananya,Mehta,ananya.mehta233@mail.example,IN,B.Sc. International Business,2026-04,applied,lost,2025-12-06
-A0234,P04,Priya,Singh,priya.singh234@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,2025-10-24
-A0235,P04,Ananya,Reddy,ananya.reddy235@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-15
-A0236,P04,Arjun,Iyer,arjun.iyer236@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,offer,lost,2025-11-21
-A0237,P04,Sneha,Mehta,sneha.mehta237@mail.example,IN,MBA,2026-04,applied,lost,2025-10-14
-A0238,P04,Karan,Iyer,karan.iyer238@mail.example,IN,MBA,2026-04,offer,lost,2025-11-29
-A0239,P04,Ravi,Singh,ravi.singh239@mail.example,IN,MBA,2026-04,enquiry,lost,2025-10-29
-A0240,P04,Arjun,Singh,arjun.singh240@mail.example,IN,MBA,2026-04,offer,lost,2025-11-22
-A0241,P04,Karan,Iyer,karan.iyer241@mail.example,IN,MBA,2026-04,enquiry,lost,2025-11-15
-A0242,P04,Arjun,Singh,arjun.singh242@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,2025-11-18
-A0243,P04,Ananya,Patel,ananya.patel243@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-12-01
-A0244,P04,Arjun,Patel,arjun.patel244@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,2025-11-08
-A0245,P04,Ananya,Mehta,ananya.mehta245@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,2025-10-20
-A0246,P04,Rahul,Sharma,rahul.sharma246@mail.example,IN,MBA,2026-04,enquiry,lost,2025-11-11
-A0247,P04,Sneha,Mehta,sneha.mehta247@mail.example,IN,MBA,2026-04,enquiry,lost,2025-10-02
-A0248,P04,Rahul,Singh,rahul.singh248@mail.example,IN,B.Sc. International Business,2026-04,enrolled,enrolled,2025-11-07
-A0249,P04,Arjun,Patel,arjun.patel249@mail.example,IN,MBA,2026-04,enquiry,lost,2025-10-27
-A0250,P04,Sneha,Singh,sneha.singh250@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-12
-A0251,P04,Priya,Iyer,priya.iyer251@mail.example,IN,B.Sc. International Business,2026-04,applied,lost,2025-10-28
-A0252,P04,Ananya,Sharma,ananya.sharma252@mail.example,IN,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-10-16
-A0253,P04,Ravi,Iyer,ravi.iyer253@mail.example,IN,MBA,2026-04,enquiry,lost,2025-10-19
-A0254,P04,Ravi,Patel,ravi.patel254@mail.example,IN,MBA,2026-04,applied,lost,2025-12-09
-A0255,P04,Karan,Mehta,karan.mehta255@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,2025-11-29
-A0256,P04,Ananya,Mehta,ananya.mehta256@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,2025-11-29
-A0257,P04,Priya,Singh,priya.singh257@mail.example,IN,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-16
-A0258,P04,Rahul,Reddy,rahul.reddy258@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-06
-A0259,P04,Karan,Sharma,karan.sharma259@mail.example,IN,MBA,2026-04,applied,lost,2025-12-05
-A0260,P04,Rahul,Patel,rahul.patel260@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-23
-A0261,P04,Rahul,Singh,rahul.singh261@mail.example,IN,MBA,2026-04,applied,lost,2025-11-16
-A0262,P04,Arjun,Iyer,arjun.iyer262@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-05-14
-A0263,P04,Arjun,Mehta,arjun.mehta263@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-06-03
-A0264,P04,Karan,Reddy,karan.reddy264@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,2026-05-15
-A0265,P04,Karan,Sharma,karan.sharma265@mail.example,IN,MBA,2026-10,applied,lost,2026-05-13
-A0266,P04,Sneha,Singh,sneha.singh266@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-12
-A0267,P04,Ravi,Singh,ravi.singh267@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,2026-06-10
-A0268,P04,Ravi,Mehta,ravi.mehta268@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,2026-04-14
-A0269,P04,Karan,Reddy,karan.reddy269@mail.example,IN,MBA,2026-10,enquiry,lost,2026-06-09
-A0270,P04,Ananya,Singh,ananya.singh270@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,2026-04-11
-A0271,P04,Ananya,Patel,ananya.patel271@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-13
-A0272,P04,Ravi,Sharma,ravi.sharma272@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-04-02
-A0273,P04,Sneha,Singh,sneha.singh273@mail.example,IN,MBA,2026-10,enquiry,lost,2026-05-04
-A0274,P04,Ravi,Sharma,ravi.sharma274@mail.example,IN,M.Sc. Business Management,2026-10,applied,lost,2026-05-11
-A0275,P04,Ravi,Reddy,ravi.reddy275@mail.example,IN,B.Sc. International Business,2026-10,offer,lost,2026-06-06
-A0276,P04,Ravi,Sharma,ravi.sharma276@mail.example,IN,MBA,2026-10,enquiry,lost,2026-04-02
-A0277,P04,Ravi,Iyer,ravi.iyer277@mail.example,IN,MBA,2026-10,applied,lost,2026-06-10
-A0278,P04,Priya,Singh,priya.singh278@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,2026-04-02
-A0279,P04,Priya,Sharma,priya.sharma279@mail.example,IN,B.Sc. International Business,2026-10,offer,lost,2026-04-17
-A0280,P04,Ananya,Singh,ananya.singh280@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-24
-A0281,P04,Karan,Singh,karan.singh281@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-19
-A0282,P04,Arjun,Singh,arjun.singh282@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-06-03
-A0283,P04,Rahul,Singh,rahul.singh283@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,2026-04-05
-A0284,P04,Ravi,Mehta,ravi.mehta284@mail.example,IN,MBA,2026-10,enquiry,lost,2026-05-10
-A0285,P04,Karan,Iyer,karan.iyer285@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,2026-04-08
-A0286,P04,Ravi,Singh,ravi.singh286@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-04-22
-A0287,P04,Ananya,Patel,ananya.patel287@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,2026-05-24
-A0288,P04,Arjun,Reddy,arjun.reddy288@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-05-13
-A0289,P04,Karan,Reddy,karan.reddy289@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-02
-A0290,P04,Sneha,Iyer,sneha.iyer290@mail.example,IN,MBA,2026-10,applied,lost,2026-05-02
-A0291,P04,Karan,Iyer,karan.iyer291@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-07
-A0292,P04,Arjun,Mehta,arjun.mehta292@mail.example,IN,M.Sc. Business Management,2026-10,applied,lost,2026-05-25
-A0293,P04,Arjun,Patel,arjun.patel293@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,2026-04-19
-A0294,P04,Arjun,Reddy,arjun.reddy294@mail.example,IN,MBA,2026-10,offer,lost,2026-04-11
-A0295,P04,Arjun,Reddy,arjun.reddy295@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,2026-04-08
-A0296,P04,Ananya,Patel,ananya.patel296@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,2026-10-17
-A0297,P04,Karan,Sharma,karan.sharma297@mail.example,IN,B.Sc. International Business,2027-04,applied,open,2026-10-14
-A0298,P04,Sneha,Reddy,sneha.reddy298@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-10
-A0299,P04,Ravi,Reddy,ravi.reddy299@mail.example,IN,M.Sc. Business Management,2027-04,applied,lost,2026-10-04
-A0300,P04,Arjun,Singh,arjun.singh300@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,2026-11-13
-A0301,P04,Arjun,Mehta,arjun.mehta301@mail.example,IN,B.Sc. International Business,2027-04,enquiry,lost,2026-11-20
-A0302,P04,Sneha,Reddy,sneha.reddy302@mail.example,IN,B.Sc. International Business,2027-04,applied,lost,2026-10-12
-A0303,P04,Karan,Reddy,karan.reddy303@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,2026-10-01
-A0304,P04,Rahul,Sharma,rahul.sharma304@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,2026-11-01
-A0305,P04,Karan,Reddy,karan.reddy305@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-11-04
-A0306,P04,Arjun,Reddy,arjun.reddy306@mail.example,IN,MBA,2027-04,enquiry,open,2026-10-14
-A0307,P04,Ravi,Patel,ravi.patel307@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,2026-11-01
-A0308,P04,Arjun,Mehta,arjun.mehta308@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,2026-09-22
-A0309,P04,Arjun,Reddy,arjun.reddy309@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-11-15
-A0310,P04,Sneha,Reddy,sneha.reddy310@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-11-10
-A0311,P04,Arjun,Iyer,arjun.iyer311@mail.example,IN,M.Sc. Business Management,2027-04,applied,open,2026-09-30
-A0312,P04,Ravi,Singh,ravi.singh312@mail.example,IN,MBA,2027-04,enquiry,open,2026-10-09
-A0313,P04,Rahul,Reddy,rahul.reddy313@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,2026-11-01
-A0314,P04,Ravi,Sharma,ravi.sharma314@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,2026-09-24
-A0315,P04,Priya,Mehta,priya.mehta315@mail.example,IN,MBA,2027-04,enquiry,open,2026-10-13
-A0316,P04,Ravi,Patel,ravi.patel316@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-19
-A0317,P04,Karan,Patel,karan.patel317@mail.example,IN,MBA,2027-04,enquiry,open,2026-10-18
-A0318,P04,Sneha,Sharma,sneha.sharma318@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-12
-A0319,P04,Karan,Patel,karan.patel319@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,open,2026-10-31
-A0320,P04,Ravi,Patel,ravi.patel320@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,2026-09-22
-A0321,P04,Ravi,Reddy,ravi.reddy321@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,2026-10-28
-A0322,P04,Ravi,Sharma,ravi.sharma322@mail.example,IN,MBA,2027-04,applied,open,2026-11-06
-A0323,P04,Ananya,Patel,ananya.patel323@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,2026-10-10
-A0324,P04,Karan,Mehta,karan.mehta324@mail.example,IN,MBA,2027-04,applied,open,2026-10-07
-A0325,P04,Sneha,Mehta,sneha.mehta325@mail.example,IN,M.Sc. Business Management,2027-04,applied,lost,2026-10-10
-A0326,P05,Tunde,Adeyemi,tunde.adeyemi326@mail.example,NG,B.Sc. International Business,2026-04,applied,lost,2025-11-12
-A0327,P05,Chinedu,Okafor,chinedu.okafor327@mail.example,NG,B.Sc. International Business,2026-04,enquiry,lost,2025-11-22
-A0328,P05,Amina,Adeyemi,amina.adeyemi328@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-11-01
-A0329,P05,Chinedu,Bello,chinedu.bello329@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-17
-A0330,P05,Emeka,Ibrahim,emeka.ibrahim330@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-27
-A0331,P05,Chinedu,Adeyemi,chinedu.adeyemi331@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-01
-A0332,P05,Zainab,Ibrahim,zainab.ibrahim332@mail.example,NG,B.Sc. International Business,2026-04,offer,lost,2025-10-08
-A0333,P05,Tunde,Okafor,tunde.okafor333@mail.example,NG,MBA,2026-04,enquiry,lost,2025-12-07
-A0334,P05,Chinedu,Bello,chinedu.bello334@mail.example,NG,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-10-12
-A0335,P05,Chinedu,Okafor,chinedu.okafor335@mail.example,NG,B.Sc. International Business,2026-04,applied,lost,2025-10-25
-A0336,P05,Tunde,Bello,tunde.bello336@mail.example,NG,MBA,2026-04,applied,lost,2025-11-26
-A0337,P05,Chinedu,Adeyemi,chinedu.adeyemi337@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-10-16
-A0338,P05,Chinedu,Okafor,chinedu.okafor338@mail.example,NG,MBA,2026-04,offer,lost,2025-10-16
-A0339,P05,Amina,Ibrahim,amina.ibrahim339@mail.example,NG,MBA,2026-04,enquiry,lost,2025-11-29
-A0340,P05,Chinedu,Eze,chinedu.eze340@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-23
-A0341,P05,Zainab,Okafor,zainab.okafor341@mail.example,NG,B.Sc. International Business,2026-04,offer,lost,2025-11-16
-A0342,P05,Tunde,Adeyemi,tunde.adeyemi342@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-21
-A0343,P05,Emeka,Ibrahim,emeka.ibrahim343@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-19
-A0344,P05,Amina,Eze,amina.eze344@mail.example,NG,M.Sc. Business Management,2026-04,applied,lost,2025-10-02
-A0345,P05,Emeka,Eze,emeka.eze345@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-26
-A0346,P05,Amina,Bello,amina.bello346@mail.example,NG,B.Sc. International Business,2026-04,enquiry,lost,2025-11-23
-A0347,P05,Chinedu,Okafor,chinedu.okafor347@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-10-05
-A0348,P05,Tunde,Adeyemi,tunde.adeyemi348@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,2025-12-09
-A0349,P05,Tunde,Okafor,tunde.okafor349@mail.example,NG,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-11-02
-A0350,P05,Emeka,Adeyemi,emeka.adeyemi350@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-10-22
-A0351,P05,Chinedu,Eze,chinedu.eze351@mail.example,NG,B.Sc. International Business,2026-04,enquiry,lost,2025-12-08
-A0352,P05,Chinedu,Ibrahim,chinedu.ibrahim352@mail.example,NG,B.Sc. International Business,2026-04,enquiry,lost,2025-10-17
-A0353,P05,Tunde,Adeyemi,tunde.adeyemi353@mail.example,NG,B.Sc. International Business,2026-04,offer,lost,2025-11-05
-A0354,P05,Tunde,Ibrahim,tunde.ibrahim354@mail.example,NG,MBA,2026-10,enquiry,lost,2026-04-29
-A0355,P05,Tunde,Adeyemi,tunde.adeyemi355@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-29
-A0356,P05,Tunde,Eze,tunde.eze356@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-31
-A0357,P05,Amina,Adeyemi,amina.adeyemi357@mail.example,NG,B.Sc. International Business,2026-10,applied,lost,2026-04-29
-A0358,P05,Chinedu,Adeyemi,chinedu.adeyemi358@mail.example,NG,MBA,2026-10,enquiry,lost,2026-04-21
-A0359,P05,Emeka,Ibrahim,emeka.ibrahim359@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-05-12
-A0360,P05,Chinedu,Okafor,chinedu.okafor360@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-21
-A0361,P05,Zainab,Okafor,zainab.okafor361@mail.example,NG,M.Sc. Business Management,2026-10,offer,lost,2026-06-06
-A0362,P05,Tunde,Bello,tunde.bello362@mail.example,NG,MBA,2026-10,applied,lost,2026-04-20
-A0363,P05,Amina,Ibrahim,amina.ibrahim363@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-06
-A0364,P05,Zainab,Adeyemi,zainab.adeyemi364@mail.example,NG,M.Sc. Business Management,2026-10,offer,lost,2026-04-17
-A0365,P05,Zainab,Eze,zainab.eze365@mail.example,NG,M.Sc. Business Management,2026-10,applied,lost,2026-04-20
-A0366,P05,Zainab,Eze,zainab.eze366@mail.example,NG,B.Sc. International Business,2026-10,offer,lost,2026-05-29
-A0367,P05,Emeka,Okafor,emeka.okafor367@mail.example,NG,MBA,2026-10,offer,lost,2026-06-03
-A0368,P05,Zainab,Ibrahim,zainab.ibrahim368@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-19
-A0369,P05,Emeka,Adeyemi,emeka.adeyemi369@mail.example,NG,MBA,2026-10,enquiry,lost,2026-05-02
-A0370,P05,Zainab,Okafor,zainab.okafor370@mail.example,NG,B.Sc. International Business,2026-10,applied,lost,2026-04-04
-A0371,P05,Emeka,Ibrahim,emeka.ibrahim371@mail.example,NG,B.Sc. International Business,2026-10,enquiry,lost,2026-05-10
-A0372,P05,Tunde,Ibrahim,tunde.ibrahim372@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-05-26
-A0373,P05,Zainab,Okafor,zainab.okafor373@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-09
-A0374,P05,Zainab,Adeyemi,zainab.adeyemi374@mail.example,NG,MBA,2026-10,applied,lost,2026-06-04
-A0375,P05,Amina,Eze,amina.eze375@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-06-02
-A0376,P05,Tunde,Okafor,tunde.okafor376@mail.example,NG,MBA,2026-10,enrolled,enrolled,2026-04-22
-A0377,P05,Chinedu,Adeyemi,chinedu.adeyemi377@mail.example,NG,B.Sc. International Business,2026-10,enquiry,lost,2026-05-14
-A0378,P05,Amina,Ibrahim,amina.ibrahim378@mail.example,NG,MBA,2026-10,enquiry,lost,2026-05-08
-A0379,P05,Tunde,Bello,tunde.bello379@mail.example,NG,M.Sc. Business Management,2026-10,applied,lost,2026-05-23
-A0380,P05,Emeka,Ibrahim,emeka.ibrahim380@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-06
-A0381,P05,Chinedu,Adeyemi,chinedu.adeyemi381@mail.example,NG,M.Sc. Business Management,2026-10,offer,lost,2026-06-10
-A0382,P05,Chinedu,Bello,chinedu.bello382@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-04-23
-A0383,P05,Tunde,Ibrahim,tunde.ibrahim383@mail.example,NG,B.Sc. International Business,2026-10,enquiry,lost,2026-04-19
-A0384,P05,Tunde,Okafor,tunde.okafor384@mail.example,NG,M.Sc. Business Management,2027-04,enquiry,open,2026-10-03
-A0385,P05,Chinedu,Okafor,chinedu.okafor385@mail.example,NG,B.Sc. International Business,2027-04,enquiry,open,2026-10-06
-A0386,P05,Chinedu,Okafor,chinedu.okafor386@mail.example,NG,M.Sc. Business Management,2027-04,deposit,open,2026-10-26
-A0387,P05,Tunde,Okafor,tunde.okafor387@mail.example,NG,M.Sc. Business Management,2027-04,enquiry,open,2026-10-29
-A0388,P05,Amina,Eze,amina.eze388@mail.example,NG,MBA,2027-04,applied,lost,2026-09-20
-A0389,P05,Tunde,Bello,tunde.bello389@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,applied,lost,2026-10-25
-A0390,P05,Zainab,Okafor,zainab.okafor390@mail.example,NG,MBA,2027-04,enquiry,open,2026-10-16
-A0391,P05,Zainab,Adeyemi,zainab.adeyemi391@mail.example,NG,MBA,2027-04,enquiry,lost,2026-11-05
-A0392,P05,Chinedu,Bello,chinedu.bello392@mail.example,NG,B.Sc. International Business,2027-04,applied,open,2026-10-06
-A0393,P05,Tunde,Adeyemi,tunde.adeyemi393@mail.example,NG,M.Sc. Business Management,2027-04,applied,lost,2026-09-29
-A0394,P05,Chinedu,Eze,chinedu.eze394@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-10-29
-A0395,P05,Emeka,Bello,emeka.bello395@mail.example,NG,MBA,2027-04,applied,open,2026-11-09
-A0396,P05,Amina,Okafor,amina.okafor396@mail.example,NG,B.Sc. International Business,2027-04,applied,open,2026-10-10
-A0397,P05,Amina,Bello,amina.bello397@mail.example,NG,MBA,2027-04,applied,open,2026-11-01
-A0398,P05,Emeka,Eze,emeka.eze398@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,applied,lost,2026-11-18
-A0399,P05,Tunde,Eze,tunde.eze399@mail.example,NG,MBA,2027-04,enquiry,open,2026-11-01
-A0400,P05,Amina,Okafor,amina.okafor400@mail.example,NG,B.Sc. International Business,2027-04,applied,open,2026-11-19
-A0401,P05,Chinedu,Ibrahim,chinedu.ibrahim401@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-03
-A0402,P05,Amina,Okafor,amina.okafor402@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-09-23
-A0403,P05,Amina,Okafor,amina.okafor403@mail.example,NG,B.Sc. International Business,2027-04,offer,lost,2026-10-24
-A0404,P05,Zainab,Bello,zainab.bello404@mail.example,NG,B.Sc. International Business,2027-04,offer,lost,2026-10-20
-A0405,P05,Chinedu,Eze,chinedu.eze405@mail.example,NG,M.Sc. Business Management,2027-04,enquiry,lost,2026-10-16
-A0406,P05,Amina,Adeyemi,amina.adeyemi406@mail.example,NG,M.Sc. Business Management,2027-04,applied,open,2026-09-29
-A0407,P05,Zainab,Okafor,zainab.okafor407@mail.example,NG,M.Sc. Business Management,2027-04,applied,lost,2026-10-05
-A0408,P05,Tunde,Adeyemi,tunde.adeyemi408@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-07
-A0409,P05,Zainab,Ibrahim,zainab.ibrahim409@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-29
-A0410,P05,Chinedu,Ibrahim,chinedu.ibrahim410@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-09-21
-A0411,P05,Amina,Adeyemi,amina.adeyemi411@mail.example,NG,MBA,2027-04,applied,open,2026-09-26
-A0412,P05,Emeka,Ibrahim,emeka.ibrahim412@mail.example,NG,B.Sc. International Business,2027-04,applied,open,2026-09-26
-A0413,P05,Tunde,Okafor,tunde.okafor413@mail.example,NG,MBA,2027-04,applied,lost,2026-10-11
-A0414,P06,Kwame,Boateng,kwame.boateng414@mail.example,GH,MBA,2026-04,applied,lost,2025-10-23
-A0415,P06,Yaw,Boateng,yaw.boateng415@mail.example,GH,MBA,2026-04,enquiry,lost,2025-11-01
-A0416,P06,Kofi,Boateng,kofi.boateng416@mail.example,GH,B.Sc. International Business,2026-04,enrolled,enrolled,2025-11-22
-A0417,P06,Akosua,Owusu,akosua.owusu417@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-10-31
-A0418,P06,Ama,Owusu,ama.owusu418@mail.example,GH,B.Sc. International Business,2026-04,applied,lost,2025-10-31
-A0419,P06,Ama,Owusu,ama.owusu419@mail.example,GH,B.Sc. International Business,2026-04,enquiry,lost,2025-11-29
-A0420,P06,Ama,Mensah,ama.mensah420@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,deposit,lost,2025-11-07
-A0421,P06,Ama,Mensah,ama.mensah421@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-11-09
-A0422,P06,Kofi,Owusu,kofi.owusu422@mail.example,GH,B.Sc. International Business,2026-04,offer,lost,2025-10-10
-A0423,P06,Kwame,Boateng,kwame.boateng423@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-11-03
-A0424,P06,Kwame,Boateng,kwame.boateng424@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,offer,lost,2025-10-12
-A0425,P06,Ama,Mensah,ama.mensah425@mail.example,GH,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-18
-A0426,P06,Akosua,Owusu,akosua.owusu426@mail.example,GH,MBA,2026-10,applied,lost,2026-05-08
-A0427,P06,Kwame,Boateng,kwame.boateng427@mail.example,GH,MBA,2026-10,enrolled,enrolled,2026-05-12
-A0428,P06,Yaw,Boateng,yaw.boateng428@mail.example,GH,B.Sc. International Business,2026-10,offer,lost,2026-05-03
-A0429,P06,Kwame,Owusu,kwame.owusu429@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-06-03
-A0430,P06,Yaw,Mensah,yaw.mensah430@mail.example,GH,MBA,2026-10,enquiry,lost,2026-04-19
-A0431,P06,Ama,Asante,ama.asante431@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-05-22
-A0432,P06,Kwame,Mensah,kwame.mensah432@mail.example,GH,B.Sc. International Business,2026-10,offer,lost,2026-06-05
-A0433,P06,Kofi,Mensah,kofi.mensah433@mail.example,GH,MBA,2026-10,applied,lost,2026-05-27
-A0434,P06,Ama,Asante,ama.asante434@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-05-08
-A0435,P06,Yaw,Owusu,yaw.owusu435@mail.example,GH,MBA,2026-10,deposit,lost,2026-05-31
-A0436,P06,Akosua,Mensah,akosua.mensah436@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-08
-A0437,P06,Yaw,Boateng,yaw.boateng437@mail.example,GH,B.Sc. International Business,2026-10,enquiry,lost,2026-05-24
-A0438,P06,Ama,Boateng,ama.boateng438@mail.example,GH,MBA,2026-10,offer,lost,2026-05-14
-A0439,P06,Akosua,Mensah,akosua.mensah439@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-19
-A0440,P06,Yaw,Asante,yaw.asante440@mail.example,GH,MBA,2027-04,applied,open,2026-10-31
-A0441,P06,Yaw,Mensah,yaw.mensah441@mail.example,GH,MBA,2027-04,enquiry,open,2026-10-13
-A0442,P06,Yaw,Boateng,yaw.boateng442@mail.example,GH,M.Sc. Business Management,2027-04,deposit,open,2026-11-16
-A0443,P06,Akosua,Mensah,akosua.mensah443@mail.example,GH,M.Sc. Business Management,2027-04,enquiry,open,2026-11-10
-A0444,P06,Akosua,Asante,akosua.asante444@mail.example,GH,M.Sc. Business Management,2027-04,applied,lost,2026-11-23
-A0445,P06,Ama,Boateng,ama.boateng445@mail.example,GH,B.Sc. International Business,2027-04,applied,open,2026-09-22
-A0446,P06,Kofi,Mensah,kofi.mensah446@mail.example,GH,MBA,2027-04,applied,open,2026-10-02
-A0447,P06,Yaw,Mensah,yaw.mensah447@mail.example,GH,M.Sc. Business Management,2027-04,applied,open,2026-10-30
-A0448,P06,Kofi,Mensah,kofi.mensah448@mail.example,GH,M.Sc. Business Management,2027-04,applied,open,2026-10-15
-A0449,P06,Yaw,Boateng,yaw.boateng449@mail.example,GH,MBA,2027-04,enquiry,open,2026-09-27
-A0450,P06,Kofi,Boateng,kofi.boateng450@mail.example,GH,B.Sc. International Business,2027-04,enquiry,open,2026-10-09
-A0451,P06,Kwame,Mensah,kwame.mensah451@mail.example,GH,M.Sc. Data Analytics & AI,2027-04,applied,lost,2026-11-16
-A0452,P06,Akosua,Owusu,akosua.owusu452@mail.example,GH,M.Sc. Data Analytics & AI,2027-04,offer,lost,2026-10-17
-A0453,P06,Ama,Asante,ama.asante453@mail.example,GH,MBA,2027-04,enquiry,open,2026-11-18
-A0454,P06,Yaw,Asante,yaw.asante454@mail.example,GH,B.Sc. International Business,2027-04,enquiry,open,2026-11-14
-A0455,P06,Ama,Mensah,ama.mensah455@mail.example,GH,MBA,2027-04,offer,open,2026-10-31
-A0456,P07,Mehmet,Kaya,mehmet.kaya456@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,offer,lost,2025-11-29
-A0457,P07,Elif,Kaya,elif.kaya457@mail.example,TR,M.Sc. Business Management,2026-04,deposit,lost,2025-12-01
-A0458,P07,Mehmet,Demir,mehmet.demir458@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,offer,lost,2025-11-04
-A0459,P07,Ayse,Demir,ayse.demir459@mail.example,TR,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-05
-A0460,P07,Mehmet,Sahin,mehmet.sahin460@mail.example,TR,MBA,2026-04,offer,lost,2025-10-13
-A0461,P07,Elif,Kaya,elif.kaya461@mail.example,TR,MBA,2026-04,enquiry,lost,2025-11-13
-A0462,P07,Zeynep,Sahin,zeynep.sahin462@mail.example,TR,B.Sc. International Business,2026-04,deposit,lost,2025-11-12
-A0463,P07,Ayse,Kaya,ayse.kaya463@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-01
-A0464,P07,Mehmet,Demir,mehmet.demir464@mail.example,TR,B.Sc. International Business,2026-04,applied,lost,2025-10-27
-A0465,P07,Emre,Sahin,emre.sahin465@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-11-20
-A0466,P07,Zeynep,Kaya,zeynep.kaya466@mail.example,TR,M.Sc. Business Management,2026-04,applied,lost,2025-12-10
-A0467,P07,Mehmet,Yilmaz,mehmet.yilmaz467@mail.example,TR,B.Sc. International Business,2026-04,deposit,lost,2025-10-23
-A0468,P07,Elif,Sahin,elif.sahin468@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-10
-A0469,P07,Zeynep,Yilmaz,zeynep.yilmaz469@mail.example,TR,B.Sc. International Business,2026-04,enrolled,enrolled,2025-10-22
-A0470,P07,Mehmet,Kaya,mehmet.kaya470@mail.example,TR,MBA,2026-10,offer,lost,2026-06-04
-A0471,P07,Ayse,Yilmaz,ayse.yilmaz471@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-04-11
-A0472,P07,Mehmet,Yilmaz,mehmet.yilmaz472@mail.example,TR,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-04-25
-A0473,P07,Mehmet,Kaya,mehmet.kaya473@mail.example,TR,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-12
-A0474,P07,Emre,Sahin,emre.sahin474@mail.example,TR,M.Sc. Business Management,2026-10,applied,lost,2026-05-14
-A0475,P07,Elif,Kaya,elif.kaya475@mail.example,TR,B.Sc. International Business,2026-10,enquiry,lost,2026-06-03
-A0476,P07,Zeynep,Sahin,zeynep.sahin476@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-04-02
-A0477,P07,Elif,Sahin,elif.sahin477@mail.example,TR,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-05-13
-A0478,P07,Zeynep,Kaya,zeynep.kaya478@mail.example,TR,MBA,2026-10,offer,lost,2026-05-25
-A0479,P07,Ayse,Kaya,ayse.kaya479@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-30
-A0480,P07,Emre,Yilmaz,emre.yilmaz480@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-05-10
-A0481,P07,Zeynep,Kaya,zeynep.kaya481@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-04-17
-A0482,P07,Mehmet,Demir,mehmet.demir482@mail.example,TR,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-22
-A0483,P07,Elif,Demir,elif.demir483@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-04-16
-A0484,P07,Mehmet,Demir,mehmet.demir484@mail.example,TR,B.Sc. International Business,2026-10,offer,lost,2026-04-21
-A0485,P07,Emre,Demir,emre.demir485@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-10-29
-A0486,P07,Elif,Yilmaz,elif.yilmaz486@mail.example,TR,MBA,2027-04,enquiry,open,2026-09-16
-A0487,P07,Ayse,Sahin,ayse.sahin487@mail.example,TR,MBA,2027-04,enquiry,open,2026-11-06
-A0488,P07,Elif,Kaya,elif.kaya488@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,offer,open,2026-09-17
-A0489,P07,Zeynep,Sahin,zeynep.sahin489@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-10-12
-A0490,P07,Mehmet,Kaya,mehmet.kaya490@mail.example,TR,MBA,2027-04,applied,open,2026-10-21
-A0491,P07,Zeynep,Sahin,zeynep.sahin491@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-12
-A0492,P07,Elif,Sahin,elif.sahin492@mail.example,TR,M.Sc. Business Management,2027-04,offer,lost,2026-10-08
-A0493,P07,Mehmet,Yilmaz,mehmet.yilmaz493@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-02
-A0494,P07,Elif,Demir,elif.demir494@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,deposit,lost,2026-11-13
-A0495,P07,Elif,Demir,elif.demir495@mail.example,TR,MBA,2027-04,enquiry,lost,2026-10-10
-A0496,P07,Ayse,Demir,ayse.demir496@mail.example,TR,M.Sc. Business Management,2027-04,enquiry,open,2026-11-09
-A0497,P07,Elif,Sahin,elif.sahin497@mail.example,TR,M.Sc. Business Management,2027-04,deposit,open,2026-10-02
-A0498,P07,Ayse,Kaya,ayse.kaya498@mail.example,TR,MBA,2027-04,enquiry,lost,2026-11-17
-A0499,P08,Salma,El Amrani,salma.elamrani499@mail.example,MA,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-04
-A0500,P08,Imane,Tazi,imane.tazi500@mail.example,MA,MBA,2026-04,enquiry,lost,2025-10-09
-A0501,P08,Youssef,Alaoui,youssef.alaoui501@mail.example,MA,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-11-16
-A0502,P08,Imane,Alaoui,imane.alaoui502@mail.example,MA,B.Sc. International Business,2026-04,deposit,lost,2025-11-04
-A0503,P08,Hamza,Alaoui,hamza.alaoui503@mail.example,MA,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-19
-A0504,P08,Salma,Tazi,salma.tazi504@mail.example,MA,MBA,2026-04,enquiry,lost,2025-11-18
-A0505,P08,Youssef,El Amrani,youssef.elamrani505@mail.example,MA,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-05
-A0506,P08,Hamza,Tazi,hamza.tazi506@mail.example,MA,M.Sc. Business Management,2026-04,offer,lost,2025-11-26
-A0507,P08,Hamza,Alaoui,hamza.alaoui507@mail.example,MA,B.Sc. International Business,2026-10,enrolled,enrolled,2026-06-05
-A0508,P08,Imane,El Amrani,imane.elamrani508@mail.example,MA,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-21
-A0509,P08,Imane,El Amrani,imane.elamrani509@mail.example,MA,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-06-09
-A0510,P08,Imane,Alaoui,imane.alaoui510@mail.example,MA,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-05-15
-A0511,P08,Salma,Benali,salma.benali511@mail.example,MA,B.Sc. International Business,2026-10,offer,lost,2026-05-17
-A0512,P08,Salma,El Amrani,salma.elamrani512@mail.example,MA,B.Sc. International Business,2026-10,applied,lost,2026-05-12
-A0513,P08,Youssef,Alaoui,youssef.alaoui513@mail.example,MA,B.Sc. International Business,2026-10,enquiry,lost,2026-04-20
-A0514,P08,Youssef,Tazi,youssef.tazi514@mail.example,MA,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-16
-A0515,P08,Hamza,El Amrani,hamza.elamrani515@mail.example,MA,M.Sc. Business Management,2026-10,applied,lost,2026-05-06
-A0516,P08,Hamza,Alaoui,hamza.alaoui516@mail.example,MA,MBA,2027-04,enquiry,lost,2026-10-07
-A0517,P08,Imane,Alaoui,imane.alaoui517@mail.example,MA,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-11-20
-A0518,P08,Hamza,Tazi,hamza.tazi518@mail.example,MA,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-09-17
-A0519,P08,Imane,Tazi,imane.tazi519@mail.example,MA,MBA,2027-04,offer,open,2026-10-15
-A0520,P08,Salma,Alaoui,salma.alaoui520@mail.example,MA,B.Sc. International Business,2027-04,enquiry,open,2026-10-22
-A0521,P08,Hamza,Tazi,hamza.tazi521@mail.example,MA,B.Sc. International Business,2027-04,enquiry,open,2026-09-20
-A0522,P08,Imane,Tazi,imane.tazi522@mail.example,MA,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-15
-A0523,P08,Youssef,Benali,youssef.benali523@mail.example,MA,B.Sc. International Business,2027-04,enquiry,open,2026-10-27
-A0524,P09,Ahmed,Saleh,ahmed.saleh524@mail.example,EG,M.Sc. Business Management,2026-04,enquiry,lost,2025-12-03
-A0525,P09,Omar,Saleh,omar.saleh525@mail.example,EG,B.Sc. International Business,2026-04,enquiry,lost,2025-11-29
-A0526,P09,Ahmed,Saleh,ahmed.saleh526@mail.example,EG,B.Sc. International Business,2026-04,enquiry,lost,2025-10-23
-A0527,P09,Ahmed,Saleh,ahmed.saleh527@mail.example,EG,MBA,2026-04,applied,lost,2025-10-18
-A0528,P09,Nour,Saleh,nour.saleh528@mail.example,EG,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-12-09
-A0529,P09,Ahmed,Saleh,ahmed.saleh529@mail.example,EG,M.Sc. Business Management,2026-04,applied,lost,2025-10-16
-A0530,P09,Omar,Saleh,omar.saleh530@mail.example,EG,MBA,2026-04,enquiry,lost,2025-10-12
-A0531,P09,Ahmed,Hassan,ahmed.hassan531@mail.example,EG,B.Sc. International Business,2026-04,enquiry,lost,2025-10-26
-A0532,P09,Omar,Saleh,omar.saleh532@mail.example,EG,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-18
-A0533,P09,Nour,Mostafa,nour.mostafa533@mail.example,EG,MBA,2026-04,applied,lost,2025-11-12
-A0534,P09,Mariam,Mostafa,mariam.mostafa534@mail.example,EG,B.Sc. International Business,2026-04,offer,lost,2025-10-12
-A0535,P09,Ahmed,Hassan,ahmed.hassan535@mail.example,EG,B.Sc. International Business,2026-04,applied,lost,2025-11-09
-A0536,P09,Mariam,Mostafa,mariam.mostafa536@mail.example,EG,B.Sc. International Business,2026-04,offer,lost,2025-10-26
-A0537,P09,Ahmed,Ibrahim,ahmed.ibrahim537@mail.example,EG,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-16
-A0538,P09,Nour,Saleh,nour.saleh538@mail.example,EG,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-07
-A0539,P09,Omar,Saleh,omar.saleh539@mail.example,EG,MBA,2026-04,offer,lost,2025-11-11
-A0540,P09,Nour,Saleh,nour.saleh540@mail.example,EG,B.Sc. International Business,2026-10,enquiry,lost,2026-05-22
-A0541,P09,Nour,Ibrahim,nour.ibrahim541@mail.example,EG,M.Sc. Business Management,2026-10,applied,lost,2026-04-08
-A0542,P09,Omar,Ibrahim,omar.ibrahim542@mail.example,EG,B.Sc. International Business,2026-10,enquiry,lost,2026-04-10
-A0543,P09,Nour,Hassan,nour.hassan543@mail.example,EG,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-04-22
-A0544,P09,Nour,Ibrahim,nour.ibrahim544@mail.example,EG,MBA,2026-10,enquiry,lost,2026-04-19
-A0545,P09,Omar,Saleh,omar.saleh545@mail.example,EG,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-04-13
-A0546,P09,Ahmed,Saleh,ahmed.saleh546@mail.example,EG,MBA,2026-10,enquiry,lost,2026-04-20
-A0547,P09,Omar,Ibrahim,omar.ibrahim547@mail.example,EG,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-05-28
-A0548,P09,Nour,Mostafa,nour.mostafa548@mail.example,EG,MBA,2026-10,applied,lost,2026-05-04
-A0549,P09,Nour,Saleh,nour.saleh549@mail.example,EG,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-04-05
-A0550,P09,Nour,Saleh,nour.saleh550@mail.example,EG,B.Sc. International Business,2026-10,enquiry,lost,2026-04-20
-A0551,P09,Mariam,Saleh,mariam.saleh551@mail.example,EG,MBA,2026-10,offer,lost,2026-04-15
-A0552,P09,Omar,Mostafa,omar.mostafa552@mail.example,EG,B.Sc. International Business,2026-10,applied,lost,2026-06-02
-A0553,P09,Omar,Ibrahim,omar.ibrahim553@mail.example,EG,M.Sc. Business Management,2026-10,offer,lost,2026-06-02
-A0554,P09,Nour,Ibrahim,nour.ibrahim554@mail.example,EG,MBA,2026-10,applied,lost,2026-05-31
-A0555,P09,Mariam,Hassan,mariam.hassan555@mail.example,EG,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-13
-A0556,P09,Nour,Ibrahim,nour.ibrahim556@mail.example,EG,MBA,2026-10,offer,lost,2026-05-09
-A0557,P09,Mariam,Mostafa,mariam.mostafa557@mail.example,EG,M.Sc. Business Management,2026-10,applied,lost,2026-04-23
-A0558,P09,Ahmed,Hassan,ahmed.hassan558@mail.example,EG,M.Sc. Business Management,2027-04,enquiry,open,2026-11-24
-A0559,P09,Ahmed,Ibrahim,ahmed.ibrahim559@mail.example,EG,MBA,2027-04,enquiry,lost,2026-11-07
-A0560,P09,Mariam,Ibrahim,mariam.ibrahim560@mail.example,EG,M.Sc. Data Analytics & AI,2027-04,applied,lost,2026-09-26
-A0561,P09,Omar,Hassan,omar.hassan561@mail.example,EG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-15
-A0562,P09,Ahmed,Ibrahim,ahmed.ibrahim562@mail.example,EG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-05
-A0563,P09,Nour,Mostafa,nour.mostafa563@mail.example,EG,MBA,2027-04,enquiry,open,2026-11-05
-A0564,P09,Omar,Hassan,omar.hassan564@mail.example,EG,MBA,2027-04,enquiry,open,2026-09-28
-A0565,P09,Nour,Hassan,nour.hassan565@mail.example,EG,M.Sc. Business Management,2027-04,offer,open,2026-10-06
-A0566,P09,Mariam,Hassan,mariam.hassan566@mail.example,EG,M.Sc. Business Management,2027-04,enquiry,lost,2026-09-25
-A0567,P09,Nour,Hassan,nour.hassan567@mail.example,EG,MBA,2027-04,enquiry,lost,2026-10-28
-A0568,P09,Mariam,Mostafa,mariam.mostafa568@mail.example,EG,MBA,2027-04,enquiry,open,2026-09-25
-A0569,P09,Omar,Mostafa,omar.mostafa569@mail.example,EG,MBA,2027-04,enquiry,lost,2026-11-06
-A0570,P09,Nour,Ibrahim,nour.ibrahim570@mail.example,EG,MBA,2027-04,enquiry,lost,2026-10-04
-A0571,P09,Mariam,Hassan,mariam.hassan571@mail.example,EG,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-09-15
-A0572,P09,Omar,Hassan,omar.hassan572@mail.example,EG,B.Sc. International Business,2027-04,enquiry,open,2026-10-10
-A0573,P09,Omar,Mostafa,omar.mostafa573@mail.example,EG,B.Sc. International Business,2027-04,enquiry,open,2026-10-05
-A0574,P10,Ayesha,Qureshi,ayesha.qureshi574@mail.example,PK,B.Sc. International Business,2026-04,enquiry,lost,2025-11-08
-A0575,P10,Ayesha,Malik,ayesha.malik575@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-19
-A0576,P10,Ali,Khan,ali.khan576@mail.example,PK,MBA,2026-04,enquiry,lost,2025-11-02
-A0577,P10,Ayesha,Raza,ayesha.raza577@mail.example,PK,B.Sc. International Business,2026-04,enquiry,lost,2025-11-28
-A0578,P10,Ali,Malik,ali.malik578@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-20
-A0579,P10,Hira,Malik,hira.malik579@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-10-12
-A0580,P10,Hira,Qureshi,hira.qureshi580@mail.example,PK,M.Sc. Business Management,2026-04,applied,lost,2025-10-01
-A0581,P10,Hira,Malik,hira.malik581@mail.example,PK,B.Sc. International Business,2026-04,enquiry,lost,2025-11-22
-A0582,P10,Ayesha,Qureshi,ayesha.qureshi582@mail.example,PK,M.Sc. Business Management,2026-04,offer,lost,2025-12-09
-A0583,P10,Bilal,Qureshi,bilal.qureshi583@mail.example,PK,MBA,2026-04,enquiry,lost,2025-10-12
-A0584,P10,Hira,Malik,hira.malik584@mail.example,PK,M.Sc. Business Management,2026-04,enquiry,lost,2025-12-08
-A0585,P10,Ayesha,Khan,ayesha.khan585@mail.example,PK,MBA,2026-04,enquiry,lost,2025-11-18
-A0586,P10,Hira,Qureshi,hira.qureshi586@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-12
-A0587,P10,Ayesha,Raza,ayesha.raza587@mail.example,PK,B.Sc. International Business,2026-04,enquiry,lost,2025-11-14
-A0588,P10,Bilal,Malik,bilal.malik588@mail.example,PK,MBA,2026-04,enquiry,lost,2025-11-10
-A0589,P10,Ayesha,Malik,ayesha.malik589@mail.example,PK,M.Sc. Business Management,2026-04,applied,lost,2025-12-07
-A0590,P10,Ayesha,Malik,ayesha.malik590@mail.example,PK,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-02
-A0591,P10,Hira,Raza,hira.raza591@mail.example,PK,M.Sc. Business Management,2026-04,enquiry,lost,2025-11-02
-A0592,P10,Bilal,Malik,bilal.malik592@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-04
-A0593,P10,Bilal,Malik,bilal.malik593@mail.example,PK,M.Sc. Business Management,2026-04,enquiry,lost,2025-12-06
-A0594,P10,Hira,Malik,hira.malik594@mail.example,PK,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-17
-A0595,P10,Ali,Khan,ali.khan595@mail.example,PK,MBA,2026-10,applied,lost,2026-05-19
-A0596,P10,Hira,Khan,hira.khan596@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-05-12
-A0597,P10,Ayesha,Raza,ayesha.raza597@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-06-05
-A0598,P10,Ayesha,Qureshi,ayesha.qureshi598@mail.example,PK,B.Sc. International Business,2026-10,applied,lost,2026-06-09
-A0599,P10,Ali,Malik,ali.malik599@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-06-03
-A0600,P10,Bilal,Qureshi,bilal.qureshi600@mail.example,PK,B.Sc. International Business,2026-10,enquiry,lost,2026-04-21
-A0601,P10,Ali,Qureshi,ali.qureshi601@mail.example,PK,M.Sc. Business Management,2026-10,applied,lost,2026-04-18
-A0602,P10,Ayesha,Qureshi,ayesha.qureshi602@mail.example,PK,B.Sc. International Business,2026-10,enrolled,enrolled,2026-06-06
-A0603,P10,Bilal,Raza,bilal.raza603@mail.example,PK,MBA,2026-10,applied,lost,2026-05-05
-A0604,P10,Bilal,Malik,bilal.malik604@mail.example,PK,B.Sc. International Business,2026-10,offer,lost,2026-05-22
-A0605,P10,Hira,Qureshi,hira.qureshi605@mail.example,PK,B.Sc. International Business,2026-10,applied,lost,2026-04-15
-A0606,P10,Hira,Raza,hira.raza606@mail.example,PK,B.Sc. International Business,2026-10,offer,lost,2026-05-11
-A0607,P10,Ali,Qureshi,ali.qureshi607@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-05-21
-A0608,P10,Ali,Qureshi,ali.qureshi608@mail.example,PK,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-28
-A0609,P10,Bilal,Qureshi,bilal.qureshi609@mail.example,PK,B.Sc. International Business,2026-10,enrolled,enrolled,2026-05-17
-A0610,P10,Ali,Qureshi,ali.qureshi610@mail.example,PK,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-22
-A0611,P10,Hira,Malik,hira.malik611@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-05-14
-A0612,P10,Bilal,Raza,bilal.raza612@mail.example,PK,B.Sc. International Business,2026-10,enquiry,lost,2026-04-19
-A0613,P10,Bilal,Raza,bilal.raza613@mail.example,PK,M.Sc. Business Management,2026-10,offer,lost,2026-04-28
-A0614,P10,Ayesha,Malik,ayesha.malik614@mail.example,PK,MBA,2026-10,applied,lost,2026-05-22
-A0615,P10,Ayesha,Raza,ayesha.raza615@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-01
-A0616,P10,Ali,Malik,ali.malik616@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,applied,lost,2026-10-21
-A0617,P10,Ali,Qureshi,ali.qureshi617@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,lost,2026-10-12
-A0618,P10,Bilal,Khan,bilal.khan618@mail.example,PK,B.Sc. International Business,2027-04,applied,lost,2026-11-20
-A0619,P10,Ayesha,Malik,ayesha.malik619@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,2026-10-20
-A0620,P10,Ali,Malik,ali.malik620@mail.example,PK,MBA,2027-04,applied,open,2026-09-29
-A0621,P10,Ayesha,Raza,ayesha.raza621@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,2026-10-21
-A0622,P10,Ayesha,Raza,ayesha.raza622@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,lost,2026-09-18
-A0623,P10,Bilal,Khan,bilal.khan623@mail.example,PK,M.Sc. Business Management,2027-04,applied,lost,2026-09-29
-A0624,P10,Bilal,Qureshi,bilal.qureshi624@mail.example,PK,B.Sc. International Business,2027-04,applied,lost,2026-10-17
-A0625,P10,Ayesha,Qureshi,ayesha.qureshi625@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,2026-10-09
-A0626,P10,Hira,Raza,hira.raza626@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-10
-A0627,P10,Ali,Khan,ali.khan627@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,offer,open,2026-09-23
-A0628,P10,Bilal,Raza,bilal.raza628@mail.example,PK,MBA,2027-04,enquiry,lost,2026-10-25
-A0629,P10,Bilal,Malik,bilal.malik629@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-09-18
-A0630,P10,Ali,Raza,ali.raza630@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,lost,2026-10-31
-A0631,P10,Bilal,Qureshi,bilal.qureshi631@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-11-14
-A0632,P10,Hira,Raza,hira.raza632@mail.example,PK,B.Sc. International Business,2027-04,offer,lost,2026-10-30
-A0633,P10,Hira,Raza,hira.raza633@mail.example,PK,M.Sc. Business Management,2027-04,offer,open,2026-11-09
-A0634,P10,Ali,Khan,ali.khan634@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,2026-11-13
-A0635,P10,Bilal,Qureshi,bilal.qureshi635@mail.example,PK,MBA,2027-04,applied,lost,2026-11-13
-A0636,P10,Bilal,Malik,bilal.malik636@mail.example,PK,B.Sc. International Business,2027-04,applied,lost,2026-09-28
-A0637,P10,Ali,Khan,ali.khan637@mail.example,PK,B.Sc. International Business,2027-04,applied,open,2026-11-14
-A0638,P10,Hira,Raza,hira.raza638@mail.example,PK,MBA,2027-04,enquiry,lost,2026-09-30
-A0639,P10,Ayesha,Khan,ayesha.khan639@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,2026-11-04
-A0640,P11,Nusrat,Hossain,nusrat.hossain640@mail.example,BD,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-26
-A0641,P11,Sadia,Hossain,sadia.hossain641@mail.example,BD,MBA,2026-04,applied,lost,2025-11-21
-A0642,P11,Rafi,Chowdhury,rafi.chowdhury642@mail.example,BD,M.Sc. Business Management,2026-04,offer,lost,2025-11-03
-A0643,P11,Rafi,Rahman,rafi.rahman643@mail.example,BD,MBA,2026-04,enquiry,lost,2025-10-19
-A0644,P11,Tanvir,Hossain,tanvir.hossain644@mail.example,BD,B.Sc. International Business,2026-04,enquiry,lost,2025-12-05
-A0645,P11,Rafi,Hossain,rafi.hossain645@mail.example,BD,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-04
-A0646,P11,Rafi,Hossain,rafi.hossain646@mail.example,BD,B.Sc. International Business,2026-04,enquiry,lost,2025-12-09
-A0647,P11,Sadia,Hossain,sadia.hossain647@mail.example,BD,B.Sc. International Business,2026-04,applied,lost,2025-10-27
-A0648,P11,Nusrat,Hossain,nusrat.hossain648@mail.example,BD,M.Sc. Business Management,2026-04,enquiry,lost,2025-10-27
-A0649,P11,Rafi,Islam,rafi.islam649@mail.example,BD,M.Sc. Business Management,2026-04,offer,lost,2025-10-13
-A0650,P11,Rafi,Islam,rafi.islam650@mail.example,BD,MBA,2026-10,applied,lost,2026-05-06
-A0651,P11,Sadia,Islam,sadia.islam651@mail.example,BD,MBA,2026-10,enrolled,enrolled,2026-04-25
-A0652,P11,Sadia,Chowdhury,sadia.chowdhury652@mail.example,BD,MBA,2026-10,enquiry,lost,2026-05-23
-A0653,P11,Rafi,Hossain,rafi.hossain653@mail.example,BD,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-08
-A0654,P11,Nusrat,Chowdhury,nusrat.chowdhury654@mail.example,BD,B.Sc. International Business,2026-10,applied,lost,2026-04-08
-A0655,P11,Tanvir,Rahman,tanvir.rahman655@mail.example,BD,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-03
-A0656,P11,Rafi,Islam,rafi.islam656@mail.example,BD,B.Sc. International Business,2026-10,offer,lost,2026-05-19
-A0657,P11,Tanvir,Islam,tanvir.islam657@mail.example,BD,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-05-02
-A0658,P11,Tanvir,Hossain,tanvir.hossain658@mail.example,BD,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-01
-A0659,P11,Nusrat,Hossain,nusrat.hossain659@mail.example,BD,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-05
-A0660,P11,Sadia,Islam,sadia.islam660@mail.example,BD,MBA,2026-10,offer,lost,2026-05-17
-A0661,P11,Rafi,Rahman,rafi.rahman661@mail.example,BD,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-23
-A0662,P11,Nusrat,Rahman,nusrat.rahman662@mail.example,BD,B.Sc. International Business,2027-04,enquiry,open,2026-10-21
-A0663,P11,Rafi,Rahman,rafi.rahman663@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-11-10
-A0664,P11,Sadia,Rahman,sadia.rahman664@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-28
-A0665,P11,Nusrat,Hossain,nusrat.hossain665@mail.example,BD,M.Sc. Business Management,2027-04,enquiry,lost,2026-09-23
-A0666,P11,Rafi,Hossain,rafi.hossain666@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,applied,lost,2026-10-31
-A0667,P11,Sadia,Rahman,sadia.rahman667@mail.example,BD,B.Sc. International Business,2027-04,applied,open,2026-09-27
-A0668,P11,Rafi,Chowdhury,rafi.chowdhury668@mail.example,BD,MBA,2027-04,enquiry,open,2026-10-28
-A0669,P11,Tanvir,Islam,tanvir.islam669@mail.example,BD,M.Sc. Business Management,2027-04,enquiry,lost,2026-10-20
-A0670,P11,Nusrat,Islam,nusrat.islam670@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,offer,open,2026-10-18
-A0671,P11,Rafi,Rahman,rafi.rahman671@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-09-22
-A0672,P11,Tanvir,Rahman,tanvir.rahman672@mail.example,BD,M.Sc. Business Management,2027-04,applied,lost,2026-10-02
-A0673,P11,Nusrat,Rahman,nusrat.rahman673@mail.example,BD,MBA,2027-04,enquiry,lost,2026-10-21
-A0674,P12,Mateo,Martinez,mateo.martinez674@mail.example,CO,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-11-16
-A0675,P12,Camila,Gomez,camila.gomez675@mail.example,CO,MBA,2026-04,applied,lost,2025-10-13
-A0676,P12,Valentina,Gomez,valentina.gomez676@mail.example,CO,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-11-30
-A0677,P12,Santiago,Gomez,santiago.gomez677@mail.example,CO,M.Sc. Business Management,2026-04,enrolled,enrolled,2025-12-02
-A0678,P12,Mateo,Gomez,mateo.gomez678@mail.example,CO,M.Sc. Business Management,2026-04,offer,lost,2025-11-04
-A0679,P12,Camila,Rodriguez,camila.rodriguez679@mail.example,CO,B.Sc. International Business,2026-04,enquiry,lost,2025-12-01
-A0680,P12,Camila,Gomez,camila.gomez680@mail.example,CO,MBA,2026-10,enrolled,enrolled,2026-05-26
-A0681,P12,Camila,Gomez,camila.gomez681@mail.example,CO,B.Sc. International Business,2026-10,applied,lost,2026-06-01
-A0682,P12,Mateo,Gomez,mateo.gomez682@mail.example,CO,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-05-28
-A0683,P12,Camila,Martinez,camila.martinez683@mail.example,CO,M.Sc. Business Management,2026-10,enrolled,enrolled,2026-06-01
-A0684,P12,Santiago,Gomez,santiago.gomez684@mail.example,CO,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-06-08
-A0685,P12,Mateo,Martinez,mateo.martinez685@mail.example,CO,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-12
-A0686,P12,Mateo,Rodriguez,mateo.rodriguez686@mail.example,CO,M.Sc. Business Management,2026-10,applied,lost,2026-04-03
-A0687,P12,Santiago,Rodriguez,santiago.rodriguez687@mail.example,CO,M.Sc. Data Analytics & AI,2027-04,applied,lost,2026-09-19
-A0688,P12,Mateo,Gomez,mateo.gomez688@mail.example,CO,B.Sc. International Business,2027-04,enquiry,open,2026-11-05
-A0689,P12,Valentina,Martinez,valentina.martinez689@mail.example,CO,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-10-12
-A0690,P12,Santiago,Lopez,santiago.lopez690@mail.example,CO,MBA,2027-04,enquiry,lost,2026-10-13
-A0691,P12,Valentina,Martinez,valentina.martinez691@mail.example,CO,M.Sc. Data Analytics & AI,2027-04,applied,open,2026-09-17
-A0692,P12,Santiago,Martinez,santiago.martinez692@mail.example,CO,M.Sc. Business Management,2027-04,enquiry,lost,2026-11-24
-A0693,P12,Valentina,Martinez,valentina.martinez693@mail.example,CO,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,2026-10-04
-A0694,P12,Camila,Rodriguez,camila.rodriguez694@mail.example,CO,MBA,2027-04,offer,lost,2026-10-14
-A0695,P13,Brian,Mwangi,brian.mwangi695@mail.example,KE,M.Sc. Business Management,2026-04,offer,lost,2025-11-22
-A0696,P13,Achieng,Kamau,achieng.kamau696@mail.example,KE,MBA,2026-04,enquiry,lost,2025-11-06
-A0697,P13,Brian,Njoroge,brian.njoroge697@mail.example,KE,M.Sc. Business Management,2026-04,applied,lost,2025-10-10
-A0698,P13,Kevin,Otieno,kevin.otieno698@mail.example,KE,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-12-03
-A0699,P13,Brian,Njoroge,brian.njoroge699@mail.example,KE,M.Sc. Data Analytics & AI,2026-04,deposit,lost,2025-10-10
-A0700,P13,Brian,Njoroge,brian.njoroge700@mail.example,KE,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-16
-A0701,P13,Wanjiru,Kamau,wanjiru.kamau701@mail.example,KE,B.Sc. International Business,2026-04,offer,lost,2025-11-30
-A0702,P13,Kevin,Mwangi,kevin.mwangi702@mail.example,KE,B.Sc. International Business,2026-04,offer,lost,2025-10-24
-A0703,P13,Wanjiru,Otieno,wanjiru.otieno703@mail.example,KE,MBA,2026-04,applied,lost,2025-12-09
-A0704,P13,Achieng,Mwangi,achieng.mwangi704@mail.example,KE,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-19
-A0705,P13,Brian,Otieno,brian.otieno705@mail.example,KE,M.Sc. Business Management,2026-10,enquiry,lost,2026-04-28
-A0706,P13,Wanjiru,Otieno,wanjiru.otieno706@mail.example,KE,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-22
-A0707,P13,Kevin,Njoroge,kevin.njoroge707@mail.example,KE,B.Sc. International Business,2026-10,offer,lost,2026-05-13
-A0708,P13,Achieng,Otieno,achieng.otieno708@mail.example,KE,MBA,2026-10,enquiry,lost,2026-06-01
-A0709,P13,Kevin,Mwangi,kevin.mwangi709@mail.example,KE,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-15
-A0710,P13,Brian,Otieno,brian.otieno710@mail.example,KE,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-04-26
-A0711,P13,Brian,Kamau,brian.kamau711@mail.example,KE,M.Sc. Business Management,2026-10,enquiry,lost,2026-05-29
-A0712,P13,Brian,Kamau,brian.kamau712@mail.example,KE,MBA,2026-10,enrolled,enrolled,2026-06-08
-A0713,P13,Wanjiru,Otieno,wanjiru.otieno713@mail.example,KE,MBA,2026-10,offer,lost,2026-04-01
-A0714,P13,Wanjiru,Kamau,wanjiru.kamau714@mail.example,KE,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-09-29
-A0715,P13,Achieng,Mwangi,achieng.mwangi715@mail.example,KE,M.Sc. Business Management,2027-04,enquiry,lost,2026-11-07
-A0716,P13,Achieng,Otieno,achieng.otieno716@mail.example,KE,MBA,2027-04,applied,open,2026-10-18
-A0717,P13,Achieng,Mwangi,achieng.mwangi717@mail.example,KE,MBA,2027-04,offer,open,2026-11-18
-A0718,P13,Kevin,Njoroge,kevin.njoroge718@mail.example,KE,M.Sc. Business Management,2027-04,enquiry,lost,2026-10-22
-A0719,P13,Kevin,Kamau,kevin.kamau719@mail.example,KE,MBA,2027-04,offer,open,2026-09-23
-A0720,P13,Wanjiru,Njoroge,wanjiru.njoroge720@mail.example,KE,B.Sc. International Business,2027-04,enquiry,open,2026-11-09
-A0721,P13,Brian,Mwangi,brian.mwangi721@mail.example,KE,MBA,2027-04,enquiry,open,2026-11-18
-A0722,P13,Wanjiru,Otieno,wanjiru.otieno722@mail.example,KE,MBA,2027-04,applied,lost,2026-11-19
-A0723,P13,Brian,Otieno,brian.otieno723@mail.example,KE,M.Sc. Business Management,2027-04,enquiry,lost,2026-10-24
-A0724,P14,Beatriz,Souza,beatriz.souza724@mail.example,BR,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,2025-11-13
-A0725,P14,Larissa,Oliveira,larissa.oliveira725@mail.example,BR,M.Sc. Business Management,2026-04,enquiry,lost,2025-12-06
-A0726,P14,Gabriel,Silva,gabriel.silva726@mail.example,BR,MBA,2026-04,deposit,lost,2025-11-07
-A0727,P14,Larissa,Silva,larissa.silva727@mail.example,BR,M.Sc. Data Analytics & AI,2026-04,applied,lost,2025-10-26
-A0728,P14,Larissa,Oliveira,larissa.oliveira728@mail.example,BR,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-10-10
-A0729,P14,Beatriz,Souza,beatriz.souza729@mail.example,BR,B.Sc. International Business,2026-04,enquiry,lost,2025-11-10
-A0730,P14,Gabriel,Souza,gabriel.souza730@mail.example,BR,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,2025-11-10
-A0731,P14,Beatriz,Silva,beatriz.silva731@mail.example,BR,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,2026-04-17
-A0732,P14,Larissa,Silva,larissa.silva732@mail.example,BR,M.Sc. Business Management,2026-10,offer,lost,2026-04-19
-A0733,P14,Lucas,Oliveira,lucas.oliveira733@mail.example,BR,M.Sc. Data Analytics & AI,2026-10,applied,lost,2026-04-18
-A0734,P14,Beatriz,Souza,beatriz.souza734@mail.example,BR,M.Sc. Data Analytics & AI,2026-10,offer,lost,2026-04-22
-A0735,P14,Gabriel,Silva,gabriel.silva735@mail.example,BR,B.Sc. International Business,2026-10,deposit,lost,2026-05-02
-A0736,P14,Larissa,Costa,larissa.costa736@mail.example,BR,MBA,2026-10,enrolled,enrolled,2026-04-24
-A0737,P14,Beatriz,Souza,beatriz.souza737@mail.example,BR,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-04-14
-A0738,P14,Beatriz,Silva,beatriz.silva738@mail.example,BR,MBA,2026-10,applied,lost,2026-05-03
-A0739,P14,Gabriel,Oliveira,gabriel.oliveira739@mail.example,BR,B.Sc. International Business,2027-04,enquiry,open,2026-10-07
-A0740,P14,Lucas,Silva,lucas.silva740@mail.example,BR,M.Sc. Business Management,2027-04,offer,lost,2026-10-14
-A0741,P14,Gabriel,Costa,gabriel.costa741@mail.example,BR,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-25
-A0742,P14,Gabriel,Oliveira,gabriel.oliveira742@mail.example,BR,MBA,2027-04,offer,open,2026-11-04
-A0743,P14,Lucas,Costa,lucas.costa743@mail.example,BR,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-04
-A0744,P14,Larissa,Souza,larissa.souza744@mail.example,BR,MBA,2027-04,applied,open,2026-10-24
-A0745,P14,Gabriel,Costa,gabriel.costa745@mail.example,BR,B.Sc. International Business,2027-04,enquiry,open,2026-11-23
-A0746,P14,Gabriel,Souza,gabriel.souza746@mail.example,BR,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-11-13
-A0747,P15,Budi,Santoso,budi.santoso747@mail.example,ID,M.Sc. Business Management,2026-10,applied,lost,2026-04-13
-A0748,P15,Budi,Pratama,budi.pratama748@mail.example,ID,B.Sc. International Business,2026-10,enquiry,lost,2026-04-10
-A0749,P15,Putri,Wijaya,putri.wijaya749@mail.example,ID,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-30
-A0750,P15,Rizky,Saputra,rizky.saputra750@mail.example,ID,B.Sc. International Business,2026-10,enquiry,lost,2026-05-10
-A0751,P15,Dewi,Pratama,dewi.pratama751@mail.example,ID,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,2026-05-10
-A0752,P15,Putri,Santoso,putri.santoso752@mail.example,ID,MBA,2027-04,applied,open,2026-11-15
-A0753,P15,Budi,Pratama,budi.pratama753@mail.example,ID,M.Sc. Business Management,2027-04,applied,open,2026-11-23
-A0754,P15,Rizky,Saputra,rizky.saputra754@mail.example,ID,MBA,2027-04,enquiry,open,2026-09-18
-A0755,P15,Dewi,Pratama,dewi.pratama755@mail.example,ID,MBA,2027-04,enquiry,open,2026-09-27
-A0756,P15,Dewi,Saputra,dewi.saputra756@mail.example,ID,M.Sc. Data Analytics & AI,2027-04,applied,lost,2026-10-05
-A0757,P15,Dewi,Wijaya,dewi.wijaya757@mail.example,ID,B.Sc. International Business,2027-04,applied,open,2026-11-16
-A0758,P15,Budi,Wijaya,budi.wijaya758@mail.example,ID,M.Sc. Business Management,2027-04,enquiry,open,2026-09-17
-A0759,P15,Dewi,Santoso,dewi.santoso759@mail.example,ID,B.Sc. International Business,2027-04,deposit,open,2026-09-22
-A0760,P15,Budi,Wijaya,budi.wijaya760@mail.example,ID,M.Sc. Data Analytics & AI,2027-04,deposit,open,2026-10-03
-A0761,P16,Jasur,Rashidova,jasur.rashidova761@mail.example,UZ,MBA,2027-04,applied,open,2026-11-07
-A0762,P16,Dilnoza,Yusupov,dilnoza.yusupov762@mail.example,UZ,M.Sc. Business Management,2027-04,applied,open,2026-10-14
-A0763,P16,Madina,Rashidova,madina.rashidova763@mail.example,UZ,M.Sc. Business Management,2027-04,enquiry,open,2026-10-19
-A0764,P16,Madina,Karimov,madina.karimov764@mail.example,UZ,B.Sc. International Business,2027-04,enquiry,open,2026-11-10
-A0765,P16,Dilnoza,Yusupov,dilnoza.yusupov765@mail.example,UZ,MBA,2027-04,offer,open,2026-11-12
-A0766,P16,Dilnoza,Rashidova,dilnoza.rashidova766@mail.example,UZ,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-05
-A0767,P16,Jasur,Rashidova,jasur.rashidova767@mail.example,UZ,M.Sc. Data Analytics & AI,2027-04,enquiry,open,2026-10-12
-A0768,P04,Priya,Patel,priya.patel190@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,2026-09-22
-A0769,P02,Minh,Pham,minh.pham49@mail.example,VN,M.Sc. Business Management,2027-04,applied,open,2026-11-25
-A0770,P06,Tunde,Okafor,TUNDE.OKAFOR384@MAIL.EXAMPLE,NG,M.Sc. Business Management,2027-04,enquiry,open,2026-10-09
-A0771,P16,Madina,Yusupov,madina.yusupov.mail.example,UZ,MBA,2027-04,applied,open,2026-09-30
-A0772,P13,Brian,Otieno,,KE,MBA,2027-04,applied,open,2026-10-14
-A0773,P15,Putri,Santoso,putri.santoso.x@mail.example,ID,,2027-04,enquiry,open,2026-09-25
+applicant_id,partner_id,first_name,last_name,email,country,programme,intake,stage,status,lost_reason,created
+A0001,P01,Anh,Tran,anh.tran1@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-11-20
+A0002,P01,Linh,Tran,linh.tran2@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-10-05
+A0003,P01,Duc,Hoang,duc.hoang3@mail.example,VN,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-10-16
+A0004,P01,Linh,Hoang,linh.hoang4@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-11-20
+A0005,P01,Minh,Hoang,minh.hoang5@mail.example,VN,MBA,2026-04,enrolled,enrolled,,2025-10-16
+A0006,P01,Anh,Nguyen,anh.nguyen6@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-12-10
+A0007,P01,Duc,Le,duc.le7@mail.example,VN,MBA,2026-04,enrolled,enrolled,,2025-11-29
+A0008,P01,Lan,Hoang,lan.hoang8@mail.example,VN,B.Sc. International Business,2026-04,applied,lost,documents incomplete,2025-11-08
+A0009,P01,Anh,Hoang,anh.hoang9@mail.example,VN,MBA,2026-04,offer,lost,tuition fee too high,2025-10-10
+A0010,P01,Tuan,Pham,tuan.pham10@mail.example,VN,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-10-06
+A0011,P01,Duc,Hoang,duc.hoang11@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-11-10
+A0012,P01,Duc,Nguyen,duc.nguyen12@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-11-04
+A0013,P01,Anh,Pham,anh.pham13@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-11-14
+A0014,P01,Minh,Le,minh.le14@mail.example,VN,B.Sc. International Business,2026-04,offer,lost,chose another university,2025-10-17
+A0015,P01,Lan,Tran,lan.tran15@mail.example,VN,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-11-27
+A0016,P01,Huong,Pham,huong.pham16@mail.example,VN,MBA,2026-04,enrolled,enrolled,,2025-11-15
+A0017,P01,Minh,Tran,minh.tran17@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-10-02
+A0018,P01,Linh,Le,linh.le18@mail.example,VN,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-11-10
+A0019,P01,Tuan,Hoang,tuan.hoang19@mail.example,VN,MBA,2026-04,enrolled,enrolled,,2025-11-20
+A0020,P01,Lan,Tran,lan.tran20@mail.example,VN,MBA,2026-04,enrolled,enrolled,,2025-11-26
+A0021,P01,Linh,Nguyen,linh.nguyen21@mail.example,VN,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-11-16
+A0022,P01,Anh,Hoang,anh.hoang22@mail.example,VN,B.Sc. International Business,2026-04,deposit,lost,visa refused,2025-11-16
+A0023,P01,Tuan,Le,tuan.le23@mail.example,VN,B.Sc. International Business,2026-10,offer,lost,chose another university,2026-04-11
+A0024,P01,Duc,Tran,duc.tran24@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,applied,lost,did not meet admission requirements,2026-06-06
+A0025,P01,Minh,Hoang,minh.hoang25@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-04-04
+A0026,P01,Linh,Le,linh.le26@mail.example,VN,MBA,2026-10,enrolled,enrolled,,2026-04-22
+A0027,P01,Linh,Tran,linh.tran27@mail.example,VN,MBA,2026-10,enquiry,lost,only collecting information,2026-05-01
+A0028,P01,Minh,Hoang,minh.hoang28@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-06-03
+A0029,P01,Minh,Hoang,minh.hoang29@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-05-15
+A0030,P01,Anh,Nguyen,anh.nguyen30@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-04-29
+A0031,P01,Tuan,Le,tuan.le31@mail.example,VN,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-11
+A0032,P01,Tuan,Tran,tuan.tran32@mail.example,VN,B.Sc. International Business,2026-10,enquiry,lost,chose another university,2026-06-01
+A0033,P01,Duc,Le,duc.le33@mail.example,VN,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-04-12
+A0034,P01,Tuan,Pham,tuan.pham34@mail.example,VN,B.Sc. International Business,2026-10,enrolled,enrolled,,2026-04-11
+A0035,P01,Duc,Tran,duc.tran35@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-05-31
+A0036,P01,Duc,Nguyen,duc.nguyen36@mail.example,VN,MBA,2026-10,offer,lost,no reply after offer,2026-06-07
+A0037,P01,Duc,Tran,duc.tran37@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-04-04
+A0038,P01,Linh,Pham,linh.pham38@mail.example,VN,B.Sc. International Business,2026-10,offer,lost,visa concerns,2026-04-17
+A0039,P01,Duc,Hoang,duc.hoang39@mail.example,VN,MBA,2026-10,enrolled,enrolled,,2026-04-17
+A0040,P01,Linh,Nguyen,linh.nguyen40@mail.example,VN,M.Sc. Business Management,2026-10,offer,lost,visa concerns,2026-04-20
+A0041,P01,Anh,Hoang,anh.hoang41@mail.example,VN,MBA,2026-10,enrolled,enrolled,,2026-06-07
+A0042,P01,Minh,Le,minh.le42@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-04-06
+A0043,P01,Tuan,Le,tuan.le43@mail.example,VN,B.Sc. International Business,2026-10,enrolled,enrolled,,2026-06-04
+A0044,P01,Linh,Tran,linh.tran44@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,chose another university,2026-06-06
+A0045,P01,Linh,Tran,linh.tran45@mail.example,VN,MBA,2026-10,enrolled,enrolled,,2026-05-28
+A0046,P01,Tuan,Nguyen,tuan.nguyen46@mail.example,VN,MBA,2026-10,offer,lost,tuition fee too high,2026-04-28
+A0047,P01,Huong,Le,huong.le47@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-04-19
+A0048,P01,Tuan,Pham,tuan.pham48@mail.example,VN,MBA,2026-10,enquiry,lost,chose another university,2026-04-21
+A0049,P01,Minh,Pham,minh.pham49@mail.example,VN,M.Sc. Business Management,2027-04,applied,open,,2026-11-19
+A0050,P01,Anh,Hoang,anh.hoang50@mail.example,VN,M.Sc. Business Management,2027-04,offer,open,,2026-11-12
+A0051,P01,Lan,Tran,lan.tran51@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-09-28
+A0052,P01,Duc,Tran,duc.tran52@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-11-08
+A0053,P01,Tuan,Tran,tuan.tran53@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,only collecting information,2026-11-22
+A0054,P01,Lan,Le,lan.le54@mail.example,VN,M.Sc. Business Management,2027-04,enquiry,lost,no reply after first contact,2026-09-22
+A0055,P01,Anh,Nguyen,anh.nguyen55@mail.example,VN,MBA,2027-04,enquiry,open,,2026-09-26
+A0056,P01,Lan,Le,lan.le56@mail.example,VN,MBA,2027-04,applied,open,,2026-09-30
+A0057,P01,Lan,Hoang,lan.hoang57@mail.example,VN,MBA,2027-04,enquiry,lost,only collecting information,2026-10-15
+A0058,P01,Minh,Le,minh.le58@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-24
+A0059,P01,Duc,Nguyen,duc.nguyen59@mail.example,VN,B.Sc. International Business,2027-04,offer,open,,2026-10-17
+A0060,P01,Minh,Pham,minh.pham60@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,offer,open,,2026-09-28
+A0061,P01,Huong,Tran,huong.tran61@mail.example,VN,MBA,2027-04,applied,open,,2026-10-14
+A0062,P01,Tuan,Le,tuan.le62@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,chose another university,2026-09-21
+A0063,P01,Tuan,Tran,tuan.tran63@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-09-22
+A0064,P01,Linh,Tran,linh.tran64@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-22
+A0065,P01,Linh,Le,linh.le65@mail.example,VN,M.Sc. Business Management,2027-04,applied,lost,did not meet admission requirements,2026-10-16
+A0066,P01,Anh,Pham,anh.pham66@mail.example,VN,M.Sc. Business Management,2027-04,enquiry,open,,2026-09-25
+A0067,P01,Anh,Nguyen,anh.nguyen67@mail.example,VN,M.Sc. Business Management,2027-04,applied,open,,2026-10-03
+A0068,P01,Linh,Hoang,linh.hoang68@mail.example,VN,B.Sc. International Business,2027-04,offer,open,,2026-10-04
+A0069,P01,Minh,Le,minh.le69@mail.example,VN,MBA,2027-04,applied,open,,2026-10-03
+A0070,P01,Linh,Hoang,linh.hoang70@mail.example,VN,MBA,2027-04,enquiry,open,,2026-09-17
+A0071,P01,Lan,Nguyen,lan.nguyen71@mail.example,VN,M.Sc. Business Management,2027-04,offer,open,,2026-09-20
+A0072,P01,Huong,Nguyen,huong.nguyen72@mail.example,VN,M.Sc. Business Management,2027-04,deposit,open,,2026-11-22
+A0073,P02,Huong,Hoang,huong.hoang73@mail.example,VN,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-10-09
+A0074,P02,Anh,Nguyen,anh.nguyen74@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-11-03
+A0075,P02,Tuan,Pham,tuan.pham75@mail.example,VN,MBA,2026-04,offer,lost,visa concerns,2025-10-10
+A0076,P02,Lan,Hoang,lan.hoang76@mail.example,VN,MBA,2026-04,offer,lost,tuition fee too high,2025-10-19
+A0077,P02,Lan,Pham,lan.pham77@mail.example,VN,M.Sc. Business Management,2026-04,applied,lost,documents incomplete,2025-10-08
+A0078,P02,Huong,Tran,huong.tran78@mail.example,VN,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-12-02
+A0079,P02,Linh,Tran,linh.tran79@mail.example,VN,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-09
+A0080,P02,Lan,Le,lan.le80@mail.example,VN,M.Sc. Data Analytics & AI,2026-04,offer,lost,no reply after offer,2025-11-28
+A0081,P02,Tuan,Tran,tuan.tran81@mail.example,VN,M.Sc. Data Analytics & AI,2026-04,offer,lost,visa concerns,2025-10-27
+A0082,P02,Anh,Tran,anh.tran82@mail.example,VN,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-12-05
+A0083,P02,Tuan,Nguyen,tuan.nguyen83@mail.example,VN,MBA,2026-10,enrolled,enrolled,,2026-04-21
+A0084,P02,Tuan,Le,tuan.le84@mail.example,VN,M.Sc. Business Management,2026-10,applied,lost,documents incomplete,2026-05-19
+A0085,P02,Anh,Le,anh.le85@mail.example,VN,M.Sc. Business Management,2026-10,applied,lost,withdrew application,2026-05-21
+A0086,P02,Huong,Le,huong.le86@mail.example,VN,M.Sc. Business Management,2026-10,offer,lost,chose another university,2026-05-03
+A0087,P02,Anh,Pham,anh.pham87@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,only collecting information,2026-05-06
+A0088,P02,Lan,Nguyen,lan.nguyen88@mail.example,VN,B.Sc. International Business,2026-10,offer,lost,visa concerns,2026-05-07
+A0089,P02,Linh,Le,linh.le89@mail.example,VN,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-04-25
+A0090,P02,Lan,Pham,lan.pham90@mail.example,VN,B.Sc. International Business,2026-10,enrolled,enrolled,,2026-06-10
+A0091,P02,Linh,Tran,linh.tran91@mail.example,VN,MBA,2026-10,applied,lost,withdrew application,2026-05-07
+A0092,P02,Minh,Pham,minh.pham92@mail.example,VN,M.Sc. Data Analytics & AI,2026-10,offer,lost,tuition fee too high,2026-05-24
+A0093,P02,Tuan,Tran,tuan.tran93@mail.example,VN,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-05-09
+A0094,P02,Minh,Hoang,minh.hoang94@mail.example,VN,B.Sc. International Business,2026-10,enrolled,enrolled,,2026-06-03
+A0095,P02,Minh,Hoang,minh.hoang95@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-09
+A0096,P02,Duc,Hoang,duc.hoang96@mail.example,VN,B.Sc. International Business,2027-04,enquiry,open,,2026-10-10
+A0097,P02,Tuan,Hoang,tuan.hoang97@mail.example,VN,MBA,2027-04,applied,open,,2026-10-11
+A0098,P02,Huong,Hoang,huong.hoang98@mail.example,VN,MBA,2027-04,applied,lost,did not meet admission requirements,2026-11-21
+A0099,P02,Tuan,Pham,tuan.pham99@mail.example,VN,MBA,2027-04,enquiry,open,,2026-11-11
+A0100,P02,Lan,Pham,lan.pham100@mail.example,VN,B.Sc. International Business,2027-04,enquiry,lost,chose another university,2026-11-14
+A0101,P02,Duc,Hoang,duc.hoang101@mail.example,VN,MBA,2027-04,enquiry,open,,2026-11-13
+A0102,P02,Minh,Tran,minh.tran102@mail.example,VN,B.Sc. International Business,2027-04,enquiry,open,,2026-11-20
+A0103,P02,Lan,Hoang,lan.hoang103@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,deposit,open,,2026-09-20
+A0104,P02,Minh,Le,minh.le104@mail.example,VN,MBA,2027-04,offer,open,,2026-11-21
+A0105,P02,Tuan,Le,tuan.le105@mail.example,VN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,only collecting information,2026-10-13
+A0106,P03,Ravi,Mehta,ravi.mehta106@mail.example,IN,MBA,2026-04,enquiry,lost,only collecting information,2025-11-10
+A0107,P03,Ravi,Reddy,ravi.reddy107@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,offer,lost,visa concerns,2025-10-31
+A0108,P03,Rahul,Sharma,rahul.sharma108@mail.example,IN,B.Sc. International Business,2026-04,applied,lost,documents incomplete,2025-10-25
+A0109,P03,Rahul,Mehta,rahul.mehta109@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-10-30
+A0110,P03,Priya,Iyer,priya.iyer110@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-10-05
+A0111,P03,Arjun,Singh,arjun.singh111@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,withdrew application,2025-11-20
+A0112,P03,Priya,Iyer,priya.iyer112@mail.example,IN,MBA,2026-04,applied,lost,documents incomplete,2025-10-26
+A0113,P03,Ravi,Patel,ravi.patel113@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-11-03
+A0114,P03,Rahul,Reddy,rahul.reddy114@mail.example,IN,MBA,2026-04,enquiry,lost,no reply after first contact,2025-12-03
+A0115,P03,Ravi,Iyer,ravi.iyer115@mail.example,IN,MBA,2026-04,enquiry,lost,no reply after first contact,2025-10-08
+A0116,P03,Ravi,Sharma,ravi.sharma116@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-10-28
+A0117,P03,Priya,Iyer,priya.iyer117@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-11-27
+A0118,P03,Ananya,Sharma,ananya.sharma118@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,chose another university,2025-10-11
+A0119,P03,Priya,Patel,priya.patel119@mail.example,IN,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-12-07
+A0120,P03,Arjun,Singh,arjun.singh120@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,only collecting information,2025-11-18
+A0121,P03,Ravi,Patel,ravi.patel121@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-10-14
+A0122,P03,Sneha,Patel,sneha.patel122@mail.example,IN,B.Sc. International Business,2026-04,applied,lost,documents incomplete,2025-11-18
+A0123,P03,Rahul,Sharma,rahul.sharma123@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,offer,lost,tuition fee too high,2025-11-30
+A0124,P03,Arjun,Singh,arjun.singh124@mail.example,IN,B.Sc. International Business,2026-04,offer,lost,tuition fee too high,2025-11-30
+A0125,P03,Rahul,Iyer,rahul.iyer125@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,did not meet admission requirements,2025-10-05
+A0126,P03,Arjun,Patel,arjun.patel126@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-10-09
+A0127,P03,Arjun,Mehta,arjun.mehta127@mail.example,IN,M.Sc. Business Management,2026-04,enquiry,lost,chose another university,2025-11-12
+A0128,P03,Arjun,Singh,arjun.singh128@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,only collecting information,2025-11-10
+A0129,P03,Rahul,Singh,rahul.singh129@mail.example,IN,B.Sc. International Business,2026-04,offer,lost,tuition fee too high,2025-10-09
+A0130,P03,Karan,Iyer,karan.iyer130@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,only collecting information,2025-11-02
+A0131,P03,Priya,Iyer,priya.iyer131@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,applied,lost,did not meet admission requirements,2025-10-24
+A0132,P03,Karan,Singh,karan.singh132@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,only collecting information,2025-10-20
+A0133,P03,Karan,Mehta,karan.mehta133@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,did not meet admission requirements,2025-11-28
+A0134,P03,Sneha,Patel,sneha.patel134@mail.example,IN,MBA,2026-04,enquiry,lost,no reply after first contact,2025-11-20
+A0135,P03,Ravi,Sharma,ravi.sharma135@mail.example,IN,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-10-05
+A0136,P03,Rahul,Mehta,rahul.mehta136@mail.example,IN,B.Sc. International Business,2026-04,offer,lost,tuition fee too high,2025-10-11
+A0137,P03,Priya,Patel,priya.patel137@mail.example,IN,MBA,2026-04,applied,lost,documents incomplete,2025-10-18
+A0138,P03,Ananya,Reddy,ananya.reddy138@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-10-16
+A0139,P03,Arjun,Mehta,arjun.mehta139@mail.example,IN,MBA,2026-04,applied,lost,documents incomplete,2025-11-04
+A0140,P03,Ravi,Patel,ravi.patel140@mail.example,IN,MBA,2026-04,offer,lost,tuition fee too high,2025-10-24
+A0141,P03,Arjun,Sharma,arjun.sharma141@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-11-20
+A0142,P03,Ananya,Iyer,ananya.iyer142@mail.example,IN,B.Sc. International Business,2026-04,offer,lost,visa concerns,2025-10-05
+A0143,P03,Arjun,Sharma,arjun.sharma143@mail.example,IN,MBA,2026-04,offer,lost,chose another university,2025-11-07
+A0144,P03,Rahul,Mehta,rahul.mehta144@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,only collecting information,2025-12-05
+A0145,P03,Sneha,Mehta,sneha.mehta145@mail.example,IN,MBA,2026-04,offer,lost,chose another university,2025-10-01
+A0146,P03,Rahul,Mehta,rahul.mehta146@mail.example,IN,MBA,2026-10,enrolled,enrolled,,2026-05-14
+A0147,P03,Karan,Sharma,karan.sharma147@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,tuition fee too high,2026-05-12
+A0148,P03,Priya,Sharma,priya.sharma148@mail.example,IN,MBA,2026-10,enrolled,enrolled,,2026-06-03
+A0149,P03,Ananya,Reddy,ananya.reddy149@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-04-12
+A0150,P03,Ananya,Mehta,ananya.mehta150@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-23
+A0151,P03,Ravi,Sharma,ravi.sharma151@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-10
+A0152,P03,Ravi,Iyer,ravi.iyer152@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-04-03
+A0153,P03,Ananya,Patel,ananya.patel153@mail.example,IN,MBA,2026-10,enquiry,lost,chose another university,2026-05-21
+A0154,P03,Rahul,Iyer,rahul.iyer154@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,documents incomplete,2026-04-21
+A0155,P03,Sneha,Mehta,sneha.mehta155@mail.example,IN,MBA,2026-10,enquiry,lost,no reply after first contact,2026-05-29
+A0156,P03,Rahul,Sharma,rahul.sharma156@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,documents incomplete,2026-06-10
+A0157,P03,Rahul,Reddy,rahul.reddy157@mail.example,IN,MBA,2026-10,enquiry,lost,only collecting information,2026-05-18
+A0158,P03,Priya,Mehta,priya.mehta158@mail.example,IN,MBA,2026-10,enrolled,enrolled,,2026-05-07
+A0159,P03,Arjun,Patel,arjun.patel159@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-04-06
+A0160,P03,Arjun,Sharma,arjun.sharma160@mail.example,IN,MBA,2026-10,applied,lost,documents incomplete,2026-05-20
+A0161,P03,Ananya,Patel,ananya.patel161@mail.example,IN,MBA,2026-10,enquiry,lost,no reply after first contact,2026-05-22
+A0162,P03,Karan,Iyer,karan.iyer162@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-24
+A0163,P03,Ravi,Reddy,ravi.reddy163@mail.example,IN,MBA,2026-10,enrolled,enrolled,,2026-04-21
+A0164,P03,Rahul,Reddy,rahul.reddy164@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,only collecting information,2026-04-05
+A0165,P03,Rahul,Iyer,rahul.iyer165@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,only collecting information,2026-05-29
+A0166,P03,Ananya,Iyer,ananya.iyer166@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-05-10
+A0167,P03,Ravi,Singh,ravi.singh167@mail.example,IN,B.Sc. International Business,2026-10,enrolled,enrolled,,2026-05-18
+A0168,P03,Ravi,Patel,ravi.patel168@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-05-28
+A0169,P03,Karan,Patel,karan.patel169@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,offer,lost,tuition fee too high,2026-05-31
+A0170,P03,Rahul,Iyer,rahul.iyer170@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,tuition fee too high,2026-06-04
+A0171,P03,Ananya,Mehta,ananya.mehta171@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,did not meet admission requirements,2026-06-05
+A0172,P03,Ananya,Patel,ananya.patel172@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,chose another university,2026-04-04
+A0173,P03,Priya,Patel,priya.patel173@mail.example,IN,MBA,2026-10,applied,lost,documents incomplete,2026-06-02
+A0174,P03,Ananya,Singh,ananya.singh174@mail.example,IN,MBA,2026-10,offer,lost,chose another university,2026-04-29
+A0175,P03,Arjun,Reddy,arjun.reddy175@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-05-06
+A0176,P03,Priya,Mehta,priya.mehta176@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-06-04
+A0177,P03,Priya,Reddy,priya.reddy177@mail.example,IN,MBA,2026-10,enquiry,lost,only collecting information,2026-05-04
+A0178,P03,Arjun,Mehta,arjun.mehta178@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,offer,lost,visa concerns,2026-04-05
+A0179,P03,Ananya,Mehta,ananya.mehta179@mail.example,IN,M.Sc. Business Management,2026-10,applied,lost,documents incomplete,2026-05-19
+A0180,P03,Karan,Reddy,karan.reddy180@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-04-07
+A0181,P03,Karan,Iyer,karan.iyer181@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,only collecting information,2026-06-06
+A0182,P03,Arjun,Reddy,arjun.reddy182@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-21
+A0183,P03,Arjun,Iyer,arjun.iyer183@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-18
+A0184,P03,Arjun,Sharma,arjun.sharma184@mail.example,IN,M.Sc. Business Management,2026-10,applied,lost,withdrew application,2026-05-27
+A0185,P03,Arjun,Reddy,arjun.reddy185@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-05-03
+A0186,P03,Ananya,Sharma,ananya.sharma186@mail.example,IN,B.Sc. International Business,2026-10,offer,lost,visa concerns,2026-04-05
+A0187,P03,Sneha,Mehta,sneha.mehta187@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,no reply after offer,2026-04-07
+A0188,P03,Rahul,Sharma,rahul.sharma188@mail.example,IN,B.Sc. International Business,2026-10,offer,lost,chose another university,2026-05-16
+A0189,P03,Sneha,Mehta,sneha.mehta189@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,did not meet admission requirements,2026-04-18
+A0190,P03,Priya,Patel,priya.patel190@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,,2026-09-16
+A0191,P03,Rahul,Sharma,rahul.sharma191@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,chose another university,2026-10-03
+A0192,P03,Rahul,Sharma,rahul.sharma192@mail.example,IN,B.Sc. International Business,2027-04,enquiry,lost,only collecting information,2026-10-29
+A0193,P03,Priya,Patel,priya.patel193@mail.example,IN,MBA,2027-04,applied,open,,2026-09-15
+A0194,P03,Rahul,Sharma,rahul.sharma194@mail.example,IN,MBA,2027-04,enquiry,open,,2026-09-16
+A0195,P03,Ravi,Patel,ravi.patel195@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,,2026-11-20
+A0196,P03,Karan,Reddy,karan.reddy196@mail.example,IN,M.Sc. Business Management,2027-04,offer,open,,2026-10-07
+A0197,P03,Ravi,Iyer,ravi.iyer197@mail.example,IN,M.Sc. Business Management,2027-04,applied,lost,documents incomplete,2026-11-13
+A0198,P03,Arjun,Patel,arjun.patel198@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-09-19
+A0199,P03,Ananya,Sharma,ananya.sharma199@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,only collecting information,2026-10-19
+A0200,P03,Arjun,Singh,arjun.singh200@mail.example,IN,MBA,2027-04,deposit,lost,visa refused,2026-10-12
+A0201,P03,Ananya,Mehta,ananya.mehta201@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,,2026-10-09
+A0202,P03,Karan,Singh,karan.singh202@mail.example,IN,M.Sc. Business Management,2027-04,applied,lost,did not meet admission requirements,2026-11-22
+A0203,P03,Ravi,Singh,ravi.singh203@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,,2026-10-14
+A0204,P03,Sneha,Reddy,sneha.reddy204@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,chose another university,2026-09-24
+A0205,P03,Rahul,Sharma,rahul.sharma205@mail.example,IN,M.Sc. Business Management,2027-04,deposit,open,,2026-10-05
+A0206,P03,Ananya,Sharma,ananya.sharma206@mail.example,IN,M.Sc. Business Management,2027-04,offer,open,,2026-09-20
+A0207,P03,Karan,Singh,karan.singh207@mail.example,IN,M.Sc. Business Management,2027-04,deposit,open,,2026-11-03
+A0208,P03,Karan,Singh,karan.singh208@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,tuition fee too high,2026-10-21
+A0209,P03,Arjun,Iyer,arjun.iyer209@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-18
+A0210,P03,Karan,Reddy,karan.reddy210@mail.example,IN,M.Sc. Business Management,2027-04,offer,lost,visa concerns,2026-11-18
+A0211,P03,Arjun,Iyer,arjun.iyer211@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-09-21
+A0212,P03,Priya,Iyer,priya.iyer212@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,,2026-09-15
+A0213,P03,Arjun,Iyer,arjun.iyer213@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-09-27
+A0214,P03,Karan,Reddy,karan.reddy214@mail.example,IN,MBA,2027-04,enquiry,lost,chose another university,2026-10-18
+A0215,P03,Ananya,Patel,ananya.patel215@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,,2026-11-17
+A0216,P03,Karan,Singh,karan.singh216@mail.example,IN,B.Sc. International Business,2027-04,enquiry,lost,only collecting information,2026-09-28
+A0217,P03,Ananya,Sharma,ananya.sharma217@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,chose another university,2026-11-08
+A0218,P03,Arjun,Iyer,arjun.iyer218@mail.example,IN,B.Sc. International Business,2027-04,applied,open,,2026-11-23
+A0219,P03,Priya,Reddy,priya.reddy219@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,deposit,open,,2026-09-19
+A0220,P03,Priya,Iyer,priya.iyer220@mail.example,IN,MBA,2027-04,enquiry,open,,2026-11-10
+A0221,P03,Arjun,Iyer,arjun.iyer221@mail.example,IN,MBA,2027-04,offer,lost,tuition fee too high,2026-10-15
+A0222,P03,Priya,Singh,priya.singh222@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,no reply after first contact,2026-10-26
+A0223,P03,Priya,Mehta,priya.mehta223@mail.example,IN,MBA,2027-04,applied,lost,withdrew application,2026-09-28
+A0224,P03,Karan,Mehta,karan.mehta224@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-23
+A0225,P03,Priya,Iyer,priya.iyer225@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,tuition fee too high,2026-11-13
+A0226,P03,Ravi,Sharma,ravi.sharma226@mail.example,IN,MBA,2027-04,enquiry,open,,2026-10-03
+A0227,P03,Karan,Iyer,karan.iyer227@mail.example,IN,MBA,2027-04,enquiry,open,,2026-11-07
+A0228,P03,Ananya,Patel,ananya.patel228@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,,2026-09-30
+A0229,P03,Priya,Iyer,priya.iyer229@mail.example,IN,MBA,2027-04,offer,open,,2026-10-05
+A0230,P03,Ananya,Mehta,ananya.mehta230@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-09-16
+A0231,P03,Sneha,Patel,sneha.patel231@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-05
+A0232,P04,Karan,Reddy,karan.reddy232@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,did not meet admission requirements,2025-11-28
+A0233,P04,Ananya,Mehta,ananya.mehta233@mail.example,IN,B.Sc. International Business,2026-04,applied,lost,did not meet admission requirements,2025-12-06
+A0234,P04,Priya,Singh,priya.singh234@mail.example,IN,M.Sc. Business Management,2026-04,applied,lost,withdrew application,2025-10-24
+A0235,P04,Ananya,Reddy,ananya.reddy235@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-11-15
+A0236,P04,Arjun,Iyer,arjun.iyer236@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,offer,lost,visa concerns,2025-11-21
+A0237,P04,Sneha,Mehta,sneha.mehta237@mail.example,IN,MBA,2026-04,applied,lost,documents incomplete,2025-10-14
+A0238,P04,Karan,Iyer,karan.iyer238@mail.example,IN,MBA,2026-04,offer,lost,visa concerns,2025-11-29
+A0239,P04,Ravi,Singh,ravi.singh239@mail.example,IN,MBA,2026-04,enquiry,lost,chose another university,2025-10-29
+A0240,P04,Arjun,Singh,arjun.singh240@mail.example,IN,MBA,2026-04,offer,lost,chose another university,2025-11-22
+A0241,P04,Karan,Iyer,karan.iyer241@mail.example,IN,MBA,2026-04,enquiry,lost,only collecting information,2025-11-15
+A0242,P04,Arjun,Singh,arjun.singh242@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-18
+A0243,P04,Ananya,Patel,ananya.patel243@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,applied,lost,withdrew application,2025-12-01
+A0244,P04,Arjun,Patel,arjun.patel244@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-11-08
+A0245,P04,Ananya,Mehta,ananya.mehta245@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-10-20
+A0246,P04,Rahul,Sharma,rahul.sharma246@mail.example,IN,MBA,2026-04,enquiry,lost,no reply after first contact,2025-11-11
+A0247,P04,Sneha,Mehta,sneha.mehta247@mail.example,IN,MBA,2026-04,enquiry,lost,chose another university,2025-10-02
+A0248,P04,Rahul,Singh,rahul.singh248@mail.example,IN,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-11-07
+A0249,P04,Arjun,Patel,arjun.patel249@mail.example,IN,MBA,2026-04,enquiry,lost,no reply after first contact,2025-10-27
+A0250,P04,Sneha,Singh,sneha.singh250@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-10-12
+A0251,P04,Priya,Iyer,priya.iyer251@mail.example,IN,B.Sc. International Business,2026-04,applied,lost,did not meet admission requirements,2025-10-28
+A0252,P04,Ananya,Sharma,ananya.sharma252@mail.example,IN,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-10-16
+A0253,P04,Ravi,Iyer,ravi.iyer253@mail.example,IN,MBA,2026-04,enquiry,lost,only collecting information,2025-10-19
+A0254,P04,Ravi,Patel,ravi.patel254@mail.example,IN,MBA,2026-04,applied,lost,documents incomplete,2025-12-09
+A0255,P04,Karan,Mehta,karan.mehta255@mail.example,IN,B.Sc. International Business,2026-04,enquiry,lost,only collecting information,2025-11-29
+A0256,P04,Ananya,Mehta,ananya.mehta256@mail.example,IN,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-11-29
+A0257,P04,Priya,Singh,priya.singh257@mail.example,IN,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-11-16
+A0258,P04,Rahul,Reddy,rahul.reddy258@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,only collecting information,2025-10-06
+A0259,P04,Karan,Sharma,karan.sharma259@mail.example,IN,MBA,2026-04,applied,lost,did not meet admission requirements,2025-12-05
+A0260,P04,Rahul,Patel,rahul.patel260@mail.example,IN,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-11-23
+A0261,P04,Rahul,Singh,rahul.singh261@mail.example,IN,MBA,2026-04,applied,lost,did not meet admission requirements,2025-11-16
+A0262,P04,Arjun,Iyer,arjun.iyer262@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,did not meet admission requirements,2026-05-14
+A0263,P04,Arjun,Mehta,arjun.mehta263@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,did not meet admission requirements,2026-06-03
+A0264,P04,Karan,Reddy,karan.reddy264@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-05-15
+A0265,P04,Karan,Sharma,karan.sharma265@mail.example,IN,MBA,2026-10,applied,lost,did not meet admission requirements,2026-05-13
+A0266,P04,Sneha,Singh,sneha.singh266@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-12
+A0267,P04,Ravi,Singh,ravi.singh267@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-06-10
+A0268,P04,Ravi,Mehta,ravi.mehta268@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,tuition fee too high,2026-04-14
+A0269,P04,Karan,Reddy,karan.reddy269@mail.example,IN,MBA,2026-10,enquiry,lost,no reply after first contact,2026-06-09
+A0270,P04,Ananya,Singh,ananya.singh270@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,did not meet admission requirements,2026-04-11
+A0271,P04,Ananya,Patel,ananya.patel271@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,only collecting information,2026-04-13
+A0272,P04,Ravi,Sharma,ravi.sharma272@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-04-02
+A0273,P04,Sneha,Singh,sneha.singh273@mail.example,IN,MBA,2026-10,enquiry,lost,no reply after first contact,2026-05-04
+A0274,P04,Ravi,Sharma,ravi.sharma274@mail.example,IN,M.Sc. Business Management,2026-10,applied,lost,did not meet admission requirements,2026-05-11
+A0275,P04,Ravi,Reddy,ravi.reddy275@mail.example,IN,B.Sc. International Business,2026-10,offer,lost,no reply after offer,2026-06-06
+A0276,P04,Ravi,Sharma,ravi.sharma276@mail.example,IN,MBA,2026-10,enquiry,lost,chose another university,2026-04-02
+A0277,P04,Ravi,Iyer,ravi.iyer277@mail.example,IN,MBA,2026-10,applied,lost,documents incomplete,2026-06-10
+A0278,P04,Priya,Singh,priya.singh278@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,chose another university,2026-04-02
+A0279,P04,Priya,Sharma,priya.sharma279@mail.example,IN,B.Sc. International Business,2026-10,offer,lost,no reply after offer,2026-04-17
+A0280,P04,Ananya,Singh,ananya.singh280@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,only collecting information,2026-04-24
+A0281,P04,Karan,Singh,karan.singh281@mail.example,IN,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-19
+A0282,P04,Arjun,Singh,arjun.singh282@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-06-03
+A0283,P04,Rahul,Singh,rahul.singh283@mail.example,IN,M.Sc. Business Management,2026-10,offer,lost,tuition fee too high,2026-04-05
+A0284,P04,Ravi,Mehta,ravi.mehta284@mail.example,IN,MBA,2026-10,enquiry,lost,no reply after first contact,2026-05-10
+A0285,P04,Karan,Iyer,karan.iyer285@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,documents incomplete,2026-04-08
+A0286,P04,Ravi,Singh,ravi.singh286@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-04-22
+A0287,P04,Ananya,Patel,ananya.patel287@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,withdrew application,2026-05-24
+A0288,P04,Arjun,Reddy,arjun.reddy288@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,offer,lost,visa concerns,2026-05-13
+A0289,P04,Karan,Reddy,karan.reddy289@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-04-02
+A0290,P04,Sneha,Iyer,sneha.iyer290@mail.example,IN,MBA,2026-10,applied,lost,withdrew application,2026-05-02
+A0291,P04,Karan,Iyer,karan.iyer291@mail.example,IN,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-07
+A0292,P04,Arjun,Mehta,arjun.mehta292@mail.example,IN,M.Sc. Business Management,2026-10,applied,lost,documents incomplete,2026-05-25
+A0293,P04,Arjun,Patel,arjun.patel293@mail.example,IN,B.Sc. International Business,2026-10,applied,lost,documents incomplete,2026-04-19
+A0294,P04,Arjun,Reddy,arjun.reddy294@mail.example,IN,MBA,2026-10,offer,lost,visa concerns,2026-04-11
+A0295,P04,Arjun,Reddy,arjun.reddy295@mail.example,IN,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-04-08
+A0296,P04,Ananya,Patel,ananya.patel296@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,tuition fee too high,2026-10-17
+A0297,P04,Karan,Sharma,karan.sharma297@mail.example,IN,B.Sc. International Business,2027-04,applied,open,,2026-10-14
+A0298,P04,Sneha,Reddy,sneha.reddy298@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-10
+A0299,P04,Ravi,Reddy,ravi.reddy299@mail.example,IN,M.Sc. Business Management,2027-04,applied,lost,withdrew application,2026-10-04
+A0300,P04,Arjun,Singh,arjun.singh300@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,only collecting information,2026-11-13
+A0301,P04,Arjun,Mehta,arjun.mehta301@mail.example,IN,B.Sc. International Business,2027-04,enquiry,lost,no reply after first contact,2026-11-20
+A0302,P04,Sneha,Reddy,sneha.reddy302@mail.example,IN,B.Sc. International Business,2027-04,applied,lost,withdrew application,2026-10-12
+A0303,P04,Karan,Reddy,karan.reddy303@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-01
+A0304,P04,Rahul,Sharma,rahul.sharma304@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,only collecting information,2026-11-01
+A0305,P04,Karan,Reddy,karan.reddy305@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-11-04
+A0306,P04,Arjun,Reddy,arjun.reddy306@mail.example,IN,MBA,2027-04,enquiry,open,,2026-10-14
+A0307,P04,Ravi,Patel,ravi.patel307@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,no reply after first contact,2026-11-01
+A0308,P04,Arjun,Mehta,arjun.mehta308@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,,2026-09-22
+A0309,P04,Arjun,Reddy,arjun.reddy309@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-11-15
+A0310,P04,Sneha,Reddy,sneha.reddy310@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,no reply after first contact,2026-11-10
+A0311,P04,Arjun,Iyer,arjun.iyer311@mail.example,IN,M.Sc. Business Management,2027-04,applied,open,,2026-09-30
+A0312,P04,Ravi,Singh,ravi.singh312@mail.example,IN,MBA,2027-04,enquiry,open,,2026-10-09
+A0313,P04,Rahul,Reddy,rahul.reddy313@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,open,,2026-11-01
+A0314,P04,Ravi,Sharma,ravi.sharma314@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,tuition fee too high,2026-09-24
+A0315,P04,Priya,Mehta,priya.mehta315@mail.example,IN,MBA,2027-04,enquiry,open,,2026-10-13
+A0316,P04,Ravi,Patel,ravi.patel316@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-19
+A0317,P04,Karan,Patel,karan.patel317@mail.example,IN,MBA,2027-04,enquiry,open,,2026-10-18
+A0318,P04,Sneha,Sharma,sneha.sharma318@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-12
+A0319,P04,Karan,Patel,karan.patel319@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,open,,2026-10-31
+A0320,P04,Ravi,Patel,ravi.patel320@mail.example,IN,M.Sc. Business Management,2027-04,enquiry,lost,no reply after first contact,2026-09-22
+A0321,P04,Ravi,Reddy,ravi.reddy321@mail.example,IN,M.Sc. Data Analytics & AI,2027-04,offer,lost,tuition fee too high,2026-10-28
+A0322,P04,Ravi,Sharma,ravi.sharma322@mail.example,IN,MBA,2027-04,applied,open,,2026-11-06
+A0323,P04,Ananya,Patel,ananya.patel323@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,,2026-10-10
+A0324,P04,Karan,Mehta,karan.mehta324@mail.example,IN,MBA,2027-04,applied,open,,2026-10-07
+A0325,P04,Sneha,Mehta,sneha.mehta325@mail.example,IN,M.Sc. Business Management,2027-04,applied,lost,documents incomplete,2026-10-10
+A0326,P05,Tunde,Adeyemi,tunde.adeyemi326@mail.example,NG,B.Sc. International Business,2026-04,applied,lost,documents incomplete,2025-11-12
+A0327,P05,Chinedu,Okafor,chinedu.okafor327@mail.example,NG,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-22
+A0328,P05,Amina,Adeyemi,amina.adeyemi328@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,applied,lost,documents incomplete,2025-11-01
+A0329,P05,Chinedu,Bello,chinedu.bello329@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,only collecting information,2025-11-17
+A0330,P05,Emeka,Ibrahim,emeka.ibrahim330@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,chose another university,2025-11-27
+A0331,P05,Chinedu,Adeyemi,chinedu.adeyemi331@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,chose another university,2025-11-01
+A0332,P05,Zainab,Ibrahim,zainab.ibrahim332@mail.example,NG,B.Sc. International Business,2026-04,offer,lost,visa concerns,2025-10-08
+A0333,P05,Tunde,Okafor,tunde.okafor333@mail.example,NG,MBA,2026-04,enquiry,lost,chose another university,2025-12-07
+A0334,P05,Chinedu,Bello,chinedu.bello334@mail.example,NG,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-10-12
+A0335,P05,Chinedu,Okafor,chinedu.okafor335@mail.example,NG,B.Sc. International Business,2026-04,applied,lost,documents incomplete,2025-10-25
+A0336,P05,Tunde,Bello,tunde.bello336@mail.example,NG,MBA,2026-04,applied,lost,documents incomplete,2025-11-26
+A0337,P05,Chinedu,Adeyemi,chinedu.adeyemi337@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,applied,lost,did not meet admission requirements,2025-10-16
+A0338,P05,Chinedu,Okafor,chinedu.okafor338@mail.example,NG,MBA,2026-04,offer,lost,tuition fee too high,2025-10-16
+A0339,P05,Amina,Ibrahim,amina.ibrahim339@mail.example,NG,MBA,2026-04,enquiry,lost,no reply after first contact,2025-11-29
+A0340,P05,Chinedu,Eze,chinedu.eze340@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-11-23
+A0341,P05,Zainab,Okafor,zainab.okafor341@mail.example,NG,B.Sc. International Business,2026-04,offer,lost,tuition fee too high,2025-11-16
+A0342,P05,Tunde,Adeyemi,tunde.adeyemi342@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,only collecting information,2025-11-21
+A0343,P05,Emeka,Ibrahim,emeka.ibrahim343@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-10-19
+A0344,P05,Amina,Eze,amina.eze344@mail.example,NG,M.Sc. Business Management,2026-04,applied,lost,documents incomplete,2025-10-02
+A0345,P05,Emeka,Eze,emeka.eze345@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,chose another university,2025-10-26
+A0346,P05,Amina,Bello,amina.bello346@mail.example,NG,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-23
+A0347,P05,Chinedu,Okafor,chinedu.okafor347@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,only collecting information,2025-10-05
+A0348,P05,Tunde,Adeyemi,tunde.adeyemi348@mail.example,NG,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-12-09
+A0349,P05,Tunde,Okafor,tunde.okafor349@mail.example,NG,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-11-02
+A0350,P05,Emeka,Adeyemi,emeka.adeyemi350@mail.example,NG,M.Sc. Data Analytics & AI,2026-04,applied,lost,documents incomplete,2025-10-22
+A0351,P05,Chinedu,Eze,chinedu.eze351@mail.example,NG,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-12-08
+A0352,P05,Chinedu,Ibrahim,chinedu.ibrahim352@mail.example,NG,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-10-17
+A0353,P05,Tunde,Adeyemi,tunde.adeyemi353@mail.example,NG,B.Sc. International Business,2026-04,offer,lost,visa concerns,2025-11-05
+A0354,P05,Tunde,Ibrahim,tunde.ibrahim354@mail.example,NG,MBA,2026-10,enquiry,lost,no reply after first contact,2026-04-29
+A0355,P05,Tunde,Adeyemi,tunde.adeyemi355@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,chose another university,2026-05-29
+A0356,P05,Tunde,Eze,tunde.eze356@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,only collecting information,2026-05-31
+A0357,P05,Amina,Adeyemi,amina.adeyemi357@mail.example,NG,B.Sc. International Business,2026-10,applied,lost,did not meet admission requirements,2026-04-29
+A0358,P05,Chinedu,Adeyemi,chinedu.adeyemi358@mail.example,NG,MBA,2026-10,enquiry,lost,only collecting information,2026-04-21
+A0359,P05,Emeka,Ibrahim,emeka.ibrahim359@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,offer,lost,tuition fee too high,2026-05-12
+A0360,P05,Chinedu,Okafor,chinedu.okafor360@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,chose another university,2026-04-21
+A0361,P05,Zainab,Okafor,zainab.okafor361@mail.example,NG,M.Sc. Business Management,2026-10,offer,lost,chose another university,2026-06-06
+A0362,P05,Tunde,Bello,tunde.bello362@mail.example,NG,MBA,2026-10,applied,lost,withdrew application,2026-04-20
+A0363,P05,Amina,Ibrahim,amina.ibrahim363@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-05-06
+A0364,P05,Zainab,Adeyemi,zainab.adeyemi364@mail.example,NG,M.Sc. Business Management,2026-10,offer,lost,tuition fee too high,2026-04-17
+A0365,P05,Zainab,Eze,zainab.eze365@mail.example,NG,M.Sc. Business Management,2026-10,applied,lost,did not meet admission requirements,2026-04-20
+A0366,P05,Zainab,Eze,zainab.eze366@mail.example,NG,B.Sc. International Business,2026-10,offer,lost,visa concerns,2026-05-29
+A0367,P05,Emeka,Okafor,emeka.okafor367@mail.example,NG,MBA,2026-10,offer,lost,tuition fee too high,2026-06-03
+A0368,P05,Zainab,Ibrahim,zainab.ibrahim368@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,only collecting information,2026-05-19
+A0369,P05,Emeka,Adeyemi,emeka.adeyemi369@mail.example,NG,MBA,2026-10,enquiry,lost,only collecting information,2026-05-02
+A0370,P05,Zainab,Okafor,zainab.okafor370@mail.example,NG,B.Sc. International Business,2026-10,applied,lost,did not meet admission requirements,2026-04-04
+A0371,P05,Emeka,Ibrahim,emeka.ibrahim371@mail.example,NG,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-05-10
+A0372,P05,Tunde,Ibrahim,tunde.ibrahim372@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,offer,lost,visa concerns,2026-05-26
+A0373,P05,Zainab,Okafor,zainab.okafor373@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-09
+A0374,P05,Zainab,Adeyemi,zainab.adeyemi374@mail.example,NG,MBA,2026-10,applied,lost,documents incomplete,2026-06-04
+A0375,P05,Amina,Eze,amina.eze375@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-06-02
+A0376,P05,Tunde,Okafor,tunde.okafor376@mail.example,NG,MBA,2026-10,enrolled,enrolled,,2026-04-22
+A0377,P05,Chinedu,Adeyemi,chinedu.adeyemi377@mail.example,NG,B.Sc. International Business,2026-10,enquiry,lost,chose another university,2026-05-14
+A0378,P05,Amina,Ibrahim,amina.ibrahim378@mail.example,NG,MBA,2026-10,enquiry,lost,no reply after first contact,2026-05-08
+A0379,P05,Tunde,Bello,tunde.bello379@mail.example,NG,M.Sc. Business Management,2026-10,applied,lost,documents incomplete,2026-05-23
+A0380,P05,Emeka,Ibrahim,emeka.ibrahim380@mail.example,NG,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-06
+A0381,P05,Chinedu,Adeyemi,chinedu.adeyemi381@mail.example,NG,M.Sc. Business Management,2026-10,offer,lost,visa concerns,2026-06-10
+A0382,P05,Chinedu,Bello,chinedu.bello382@mail.example,NG,M.Sc. Data Analytics & AI,2026-10,applied,lost,withdrew application,2026-04-23
+A0383,P05,Tunde,Ibrahim,tunde.ibrahim383@mail.example,NG,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-04-19
+A0384,P05,Tunde,Okafor,tunde.okafor384@mail.example,NG,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-03
+A0385,P05,Chinedu,Okafor,chinedu.okafor385@mail.example,NG,B.Sc. International Business,2027-04,enquiry,open,,2026-10-06
+A0386,P05,Chinedu,Okafor,chinedu.okafor386@mail.example,NG,M.Sc. Business Management,2027-04,deposit,open,,2026-10-26
+A0387,P05,Tunde,Okafor,tunde.okafor387@mail.example,NG,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-29
+A0388,P05,Amina,Eze,amina.eze388@mail.example,NG,MBA,2027-04,applied,lost,documents incomplete,2026-09-20
+A0389,P05,Tunde,Bello,tunde.bello389@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,applied,lost,documents incomplete,2026-10-25
+A0390,P05,Zainab,Okafor,zainab.okafor390@mail.example,NG,MBA,2027-04,enquiry,open,,2026-10-16
+A0391,P05,Zainab,Adeyemi,zainab.adeyemi391@mail.example,NG,MBA,2027-04,enquiry,lost,chose another university,2026-11-05
+A0392,P05,Chinedu,Bello,chinedu.bello392@mail.example,NG,B.Sc. International Business,2027-04,applied,open,,2026-10-06
+A0393,P05,Tunde,Adeyemi,tunde.adeyemi393@mail.example,NG,M.Sc. Business Management,2027-04,applied,lost,documents incomplete,2026-09-29
+A0394,P05,Chinedu,Eze,chinedu.eze394@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,only collecting information,2026-10-29
+A0395,P05,Emeka,Bello,emeka.bello395@mail.example,NG,MBA,2027-04,applied,open,,2026-11-09
+A0396,P05,Amina,Okafor,amina.okafor396@mail.example,NG,B.Sc. International Business,2027-04,applied,open,,2026-10-10
+A0397,P05,Amina,Bello,amina.bello397@mail.example,NG,MBA,2027-04,applied,open,,2026-11-01
+A0398,P05,Emeka,Eze,emeka.eze398@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,applied,lost,documents incomplete,2026-11-18
+A0399,P05,Tunde,Eze,tunde.eze399@mail.example,NG,MBA,2027-04,enquiry,open,,2026-11-01
+A0400,P05,Amina,Okafor,amina.okafor400@mail.example,NG,B.Sc. International Business,2027-04,applied,open,,2026-11-19
+A0401,P05,Chinedu,Ibrahim,chinedu.ibrahim401@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-03
+A0402,P05,Amina,Okafor,amina.okafor402@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-09-23
+A0403,P05,Amina,Okafor,amina.okafor403@mail.example,NG,B.Sc. International Business,2027-04,offer,lost,visa concerns,2026-10-24
+A0404,P05,Zainab,Bello,zainab.bello404@mail.example,NG,B.Sc. International Business,2027-04,offer,lost,chose another university,2026-10-20
+A0405,P05,Chinedu,Eze,chinedu.eze405@mail.example,NG,M.Sc. Business Management,2027-04,enquiry,lost,only collecting information,2026-10-16
+A0406,P05,Amina,Adeyemi,amina.adeyemi406@mail.example,NG,M.Sc. Business Management,2027-04,applied,open,,2026-09-29
+A0407,P05,Zainab,Okafor,zainab.okafor407@mail.example,NG,M.Sc. Business Management,2027-04,applied,lost,documents incomplete,2026-10-05
+A0408,P05,Tunde,Adeyemi,tunde.adeyemi408@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-07
+A0409,P05,Zainab,Ibrahim,zainab.ibrahim409@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-29
+A0410,P05,Chinedu,Ibrahim,chinedu.ibrahim410@mail.example,NG,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,only collecting information,2026-09-21
+A0411,P05,Amina,Adeyemi,amina.adeyemi411@mail.example,NG,MBA,2027-04,applied,open,,2026-09-26
+A0412,P05,Emeka,Ibrahim,emeka.ibrahim412@mail.example,NG,B.Sc. International Business,2027-04,applied,open,,2026-09-26
+A0413,P05,Tunde,Okafor,tunde.okafor413@mail.example,NG,MBA,2027-04,applied,lost,withdrew application,2026-10-11
+A0414,P06,Kwame,Boateng,kwame.boateng414@mail.example,GH,MBA,2026-04,applied,lost,withdrew application,2025-10-23
+A0415,P06,Yaw,Boateng,yaw.boateng415@mail.example,GH,MBA,2026-04,enquiry,lost,only collecting information,2025-11-01
+A0416,P06,Kofi,Boateng,kofi.boateng416@mail.example,GH,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-11-22
+A0417,P06,Akosua,Owusu,akosua.owusu417@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-10-31
+A0418,P06,Ama,Owusu,ama.owusu418@mail.example,GH,B.Sc. International Business,2026-04,applied,lost,documents incomplete,2025-10-31
+A0419,P06,Ama,Owusu,ama.owusu419@mail.example,GH,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-29
+A0420,P06,Ama,Mensah,ama.mensah420@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,deposit,lost,visa refused,2025-11-07
+A0421,P06,Ama,Mensah,ama.mensah421@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-11-09
+A0422,P06,Kofi,Owusu,kofi.owusu422@mail.example,GH,B.Sc. International Business,2026-04,offer,lost,visa concerns,2025-10-10
+A0423,P06,Kwame,Boateng,kwame.boateng423@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-11-03
+A0424,P06,Kwame,Boateng,kwame.boateng424@mail.example,GH,M.Sc. Data Analytics & AI,2026-04,offer,lost,tuition fee too high,2025-10-12
+A0425,P06,Ama,Mensah,ama.mensah425@mail.example,GH,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-10-18
+A0426,P06,Akosua,Owusu,akosua.owusu426@mail.example,GH,MBA,2026-10,applied,lost,withdrew application,2026-05-08
+A0427,P06,Kwame,Boateng,kwame.boateng427@mail.example,GH,MBA,2026-10,enrolled,enrolled,,2026-05-12
+A0428,P06,Yaw,Boateng,yaw.boateng428@mail.example,GH,B.Sc. International Business,2026-10,offer,lost,no reply after offer,2026-05-03
+A0429,P06,Kwame,Owusu,kwame.owusu429@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,applied,lost,withdrew application,2026-06-03
+A0430,P06,Yaw,Mensah,yaw.mensah430@mail.example,GH,MBA,2026-10,enquiry,lost,no reply after first contact,2026-04-19
+A0431,P06,Ama,Asante,ama.asante431@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-05-22
+A0432,P06,Kwame,Mensah,kwame.mensah432@mail.example,GH,B.Sc. International Business,2026-10,offer,lost,tuition fee too high,2026-06-05
+A0433,P06,Kofi,Mensah,kofi.mensah433@mail.example,GH,MBA,2026-10,applied,lost,documents incomplete,2026-05-27
+A0434,P06,Ama,Asante,ama.asante434@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-05-08
+A0435,P06,Yaw,Owusu,yaw.owusu435@mail.example,GH,MBA,2026-10,deposit,lost,visa refused,2026-05-31
+A0436,P06,Akosua,Mensah,akosua.mensah436@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,chose another university,2026-04-08
+A0437,P06,Yaw,Boateng,yaw.boateng437@mail.example,GH,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-05-24
+A0438,P06,Ama,Boateng,ama.boateng438@mail.example,GH,MBA,2026-10,offer,lost,visa concerns,2026-05-14
+A0439,P06,Akosua,Mensah,akosua.mensah439@mail.example,GH,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-04-19
+A0440,P06,Yaw,Asante,yaw.asante440@mail.example,GH,MBA,2027-04,applied,open,,2026-10-31
+A0441,P06,Yaw,Mensah,yaw.mensah441@mail.example,GH,MBA,2027-04,enquiry,open,,2026-10-13
+A0442,P06,Yaw,Boateng,yaw.boateng442@mail.example,GH,M.Sc. Business Management,2027-04,deposit,open,,2026-11-16
+A0443,P06,Akosua,Mensah,akosua.mensah443@mail.example,GH,M.Sc. Business Management,2027-04,enquiry,open,,2026-11-10
+A0444,P06,Akosua,Asante,akosua.asante444@mail.example,GH,M.Sc. Business Management,2027-04,applied,lost,withdrew application,2026-11-23
+A0445,P06,Ama,Boateng,ama.boateng445@mail.example,GH,B.Sc. International Business,2027-04,applied,open,,2026-09-22
+A0446,P06,Kofi,Mensah,kofi.mensah446@mail.example,GH,MBA,2027-04,applied,open,,2026-10-02
+A0447,P06,Yaw,Mensah,yaw.mensah447@mail.example,GH,M.Sc. Business Management,2027-04,applied,open,,2026-10-30
+A0448,P06,Kofi,Mensah,kofi.mensah448@mail.example,GH,M.Sc. Business Management,2027-04,applied,open,,2026-10-15
+A0449,P06,Yaw,Boateng,yaw.boateng449@mail.example,GH,MBA,2027-04,enquiry,open,,2026-09-27
+A0450,P06,Kofi,Boateng,kofi.boateng450@mail.example,GH,B.Sc. International Business,2027-04,enquiry,open,,2026-10-09
+A0451,P06,Kwame,Mensah,kwame.mensah451@mail.example,GH,M.Sc. Data Analytics & AI,2027-04,applied,lost,documents incomplete,2026-11-16
+A0452,P06,Akosua,Owusu,akosua.owusu452@mail.example,GH,M.Sc. Data Analytics & AI,2027-04,offer,lost,chose another university,2026-10-17
+A0453,P06,Ama,Asante,ama.asante453@mail.example,GH,MBA,2027-04,enquiry,open,,2026-11-18
+A0454,P06,Yaw,Asante,yaw.asante454@mail.example,GH,B.Sc. International Business,2027-04,enquiry,open,,2026-11-14
+A0455,P06,Ama,Mensah,ama.mensah455@mail.example,GH,MBA,2027-04,offer,open,,2026-10-31
+A0456,P07,Mehmet,Kaya,mehmet.kaya456@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,offer,lost,chose another university,2025-11-29
+A0457,P07,Elif,Kaya,elif.kaya457@mail.example,TR,M.Sc. Business Management,2026-04,deposit,lost,visa refused,2025-12-01
+A0458,P07,Mehmet,Demir,mehmet.demir458@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,offer,lost,chose another university,2025-11-04
+A0459,P07,Ayse,Demir,ayse.demir459@mail.example,TR,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-10-05
+A0460,P07,Mehmet,Sahin,mehmet.sahin460@mail.example,TR,MBA,2026-04,offer,lost,no reply after offer,2025-10-13
+A0461,P07,Elif,Kaya,elif.kaya461@mail.example,TR,MBA,2026-04,enquiry,lost,no reply after first contact,2025-11-13
+A0462,P07,Zeynep,Sahin,zeynep.sahin462@mail.example,TR,B.Sc. International Business,2026-04,deposit,lost,visa refused,2025-11-12
+A0463,P07,Ayse,Kaya,ayse.kaya463@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,chose another university,2025-11-01
+A0464,P07,Mehmet,Demir,mehmet.demir464@mail.example,TR,B.Sc. International Business,2026-04,applied,lost,withdrew application,2025-10-27
+A0465,P07,Emre,Sahin,emre.sahin465@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-11-20
+A0466,P07,Zeynep,Kaya,zeynep.kaya466@mail.example,TR,M.Sc. Business Management,2026-04,applied,lost,documents incomplete,2025-12-10
+A0467,P07,Mehmet,Yilmaz,mehmet.yilmaz467@mail.example,TR,B.Sc. International Business,2026-04,deposit,lost,visa refused,2025-10-23
+A0468,P07,Elif,Sahin,elif.sahin468@mail.example,TR,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,only collecting information,2025-11-10
+A0469,P07,Zeynep,Yilmaz,zeynep.yilmaz469@mail.example,TR,B.Sc. International Business,2026-04,enrolled,enrolled,,2025-10-22
+A0470,P07,Mehmet,Kaya,mehmet.kaya470@mail.example,TR,MBA,2026-10,offer,lost,tuition fee too high,2026-06-04
+A0471,P07,Ayse,Yilmaz,ayse.yilmaz471@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,applied,lost,did not meet admission requirements,2026-04-11
+A0472,P07,Mehmet,Yilmaz,mehmet.yilmaz472@mail.example,TR,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-04-25
+A0473,P07,Mehmet,Kaya,mehmet.kaya473@mail.example,TR,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-05-12
+A0474,P07,Emre,Sahin,emre.sahin474@mail.example,TR,M.Sc. Business Management,2026-10,applied,lost,did not meet admission requirements,2026-05-14
+A0475,P07,Elif,Kaya,elif.kaya475@mail.example,TR,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-06-03
+A0476,P07,Zeynep,Sahin,zeynep.sahin476@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,offer,lost,visa concerns,2026-04-02
+A0477,P07,Elif,Sahin,elif.sahin477@mail.example,TR,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-05-13
+A0478,P07,Zeynep,Kaya,zeynep.kaya478@mail.example,TR,MBA,2026-10,offer,lost,tuition fee too high,2026-05-25
+A0479,P07,Ayse,Kaya,ayse.kaya479@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-04-30
+A0480,P07,Emre,Yilmaz,emre.yilmaz480@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,offer,lost,no reply after offer,2026-05-10
+A0481,P07,Zeynep,Kaya,zeynep.kaya481@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-04-17
+A0482,P07,Mehmet,Demir,mehmet.demir482@mail.example,TR,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-05-22
+A0483,P07,Elif,Demir,elif.demir483@mail.example,TR,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-04-16
+A0484,P07,Mehmet,Demir,mehmet.demir484@mail.example,TR,B.Sc. International Business,2026-10,offer,lost,tuition fee too high,2026-04-21
+A0485,P07,Emre,Demir,emre.demir485@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,only collecting information,2026-10-29
+A0486,P07,Elif,Yilmaz,elif.yilmaz486@mail.example,TR,MBA,2027-04,enquiry,open,,2026-09-16
+A0487,P07,Ayse,Sahin,ayse.sahin487@mail.example,TR,MBA,2027-04,enquiry,open,,2026-11-06
+A0488,P07,Elif,Kaya,elif.kaya488@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,offer,open,,2026-09-17
+A0489,P07,Zeynep,Sahin,zeynep.sahin489@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,no reply after first contact,2026-10-12
+A0490,P07,Mehmet,Kaya,mehmet.kaya490@mail.example,TR,MBA,2027-04,applied,open,,2026-10-21
+A0491,P07,Zeynep,Sahin,zeynep.sahin491@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-12
+A0492,P07,Elif,Sahin,elif.sahin492@mail.example,TR,M.Sc. Business Management,2027-04,offer,lost,visa concerns,2026-10-08
+A0493,P07,Mehmet,Yilmaz,mehmet.yilmaz493@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-02
+A0494,P07,Elif,Demir,elif.demir494@mail.example,TR,M.Sc. Data Analytics & AI,2027-04,deposit,lost,visa refused,2026-11-13
+A0495,P07,Elif,Demir,elif.demir495@mail.example,TR,MBA,2027-04,enquiry,lost,no reply after first contact,2026-10-10
+A0496,P07,Ayse,Demir,ayse.demir496@mail.example,TR,M.Sc. Business Management,2027-04,enquiry,open,,2026-11-09
+A0497,P07,Elif,Sahin,elif.sahin497@mail.example,TR,M.Sc. Business Management,2027-04,deposit,open,,2026-10-02
+A0498,P07,Ayse,Kaya,ayse.kaya498@mail.example,TR,MBA,2027-04,enquiry,lost,chose another university,2026-11-17
+A0499,P08,Salma,El Amrani,salma.elamrani499@mail.example,MA,M.Sc. Business Management,2026-04,enquiry,lost,chose another university,2025-11-04
+A0500,P08,Imane,Tazi,imane.tazi500@mail.example,MA,MBA,2026-04,enquiry,lost,only collecting information,2025-10-09
+A0501,P08,Youssef,Alaoui,youssef.alaoui501@mail.example,MA,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-11-16
+A0502,P08,Imane,Alaoui,imane.alaoui502@mail.example,MA,B.Sc. International Business,2026-04,deposit,lost,personal reasons,2025-11-04
+A0503,P08,Hamza,Alaoui,hamza.alaoui503@mail.example,MA,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-10-19
+A0504,P08,Salma,Tazi,salma.tazi504@mail.example,MA,MBA,2026-04,enquiry,lost,chose another university,2025-11-18
+A0505,P08,Youssef,El Amrani,youssef.elamrani505@mail.example,MA,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-10-05
+A0506,P08,Hamza,Tazi,hamza.tazi506@mail.example,MA,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-11-26
+A0507,P08,Hamza,Alaoui,hamza.alaoui507@mail.example,MA,B.Sc. International Business,2026-10,enrolled,enrolled,,2026-06-05
+A0508,P08,Imane,El Amrani,imane.elamrani508@mail.example,MA,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,only collecting information,2026-05-21
+A0509,P08,Imane,El Amrani,imane.elamrani509@mail.example,MA,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-06-09
+A0510,P08,Imane,Alaoui,imane.alaoui510@mail.example,MA,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-05-15
+A0511,P08,Salma,Benali,salma.benali511@mail.example,MA,B.Sc. International Business,2026-10,offer,lost,visa concerns,2026-05-17
+A0512,P08,Salma,El Amrani,salma.elamrani512@mail.example,MA,B.Sc. International Business,2026-10,applied,lost,documents incomplete,2026-05-12
+A0513,P08,Youssef,Alaoui,youssef.alaoui513@mail.example,MA,B.Sc. International Business,2026-10,enquiry,lost,chose another university,2026-04-20
+A0514,P08,Youssef,Tazi,youssef.tazi514@mail.example,MA,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-16
+A0515,P08,Hamza,El Amrani,hamza.elamrani515@mail.example,MA,M.Sc. Business Management,2026-10,applied,lost,withdrew application,2026-05-06
+A0516,P08,Hamza,Alaoui,hamza.alaoui516@mail.example,MA,MBA,2027-04,enquiry,lost,no reply after first contact,2026-10-07
+A0517,P08,Imane,Alaoui,imane.alaoui517@mail.example,MA,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,no reply after first contact,2026-11-20
+A0518,P08,Hamza,Tazi,hamza.tazi518@mail.example,MA,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-09-17
+A0519,P08,Imane,Tazi,imane.tazi519@mail.example,MA,MBA,2027-04,offer,open,,2026-10-15
+A0520,P08,Salma,Alaoui,salma.alaoui520@mail.example,MA,B.Sc. International Business,2027-04,enquiry,open,,2026-10-22
+A0521,P08,Hamza,Tazi,hamza.tazi521@mail.example,MA,B.Sc. International Business,2027-04,enquiry,open,,2026-09-20
+A0522,P08,Imane,Tazi,imane.tazi522@mail.example,MA,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-15
+A0523,P08,Youssef,Benali,youssef.benali523@mail.example,MA,B.Sc. International Business,2027-04,enquiry,open,,2026-10-27
+A0524,P09,Ahmed,Saleh,ahmed.saleh524@mail.example,EG,M.Sc. Business Management,2026-04,enquiry,lost,only collecting information,2025-12-03
+A0525,P09,Omar,Saleh,omar.saleh525@mail.example,EG,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-29
+A0526,P09,Ahmed,Saleh,ahmed.saleh526@mail.example,EG,B.Sc. International Business,2026-04,enquiry,lost,only collecting information,2025-10-23
+A0527,P09,Ahmed,Saleh,ahmed.saleh527@mail.example,EG,MBA,2026-04,applied,lost,documents incomplete,2025-10-18
+A0528,P09,Nour,Saleh,nour.saleh528@mail.example,EG,M.Sc. Data Analytics & AI,2026-04,applied,lost,withdrew application,2025-12-09
+A0529,P09,Ahmed,Saleh,ahmed.saleh529@mail.example,EG,M.Sc. Business Management,2026-04,applied,lost,documents incomplete,2025-10-16
+A0530,P09,Omar,Saleh,omar.saleh530@mail.example,EG,MBA,2026-04,enquiry,lost,chose another university,2025-10-12
+A0531,P09,Ahmed,Hassan,ahmed.hassan531@mail.example,EG,B.Sc. International Business,2026-04,enquiry,lost,chose another university,2025-10-26
+A0532,P09,Omar,Saleh,omar.saleh532@mail.example,EG,M.Sc. Business Management,2026-04,enquiry,lost,chose another university,2025-10-18
+A0533,P09,Nour,Mostafa,nour.mostafa533@mail.example,EG,MBA,2026-04,applied,lost,withdrew application,2025-11-12
+A0534,P09,Mariam,Mostafa,mariam.mostafa534@mail.example,EG,B.Sc. International Business,2026-04,offer,lost,visa concerns,2025-10-12
+A0535,P09,Ahmed,Hassan,ahmed.hassan535@mail.example,EG,B.Sc. International Business,2026-04,applied,lost,documents incomplete,2025-11-09
+A0536,P09,Mariam,Mostafa,mariam.mostafa536@mail.example,EG,B.Sc. International Business,2026-04,offer,lost,visa concerns,2025-10-26
+A0537,P09,Ahmed,Ibrahim,ahmed.ibrahim537@mail.example,EG,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,chose another university,2025-11-16
+A0538,P09,Nour,Saleh,nour.saleh538@mail.example,EG,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-10-07
+A0539,P09,Omar,Saleh,omar.saleh539@mail.example,EG,MBA,2026-04,offer,lost,visa concerns,2025-11-11
+A0540,P09,Nour,Saleh,nour.saleh540@mail.example,EG,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-05-22
+A0541,P09,Nour,Ibrahim,nour.ibrahim541@mail.example,EG,M.Sc. Business Management,2026-10,applied,lost,documents incomplete,2026-04-08
+A0542,P09,Omar,Ibrahim,omar.ibrahim542@mail.example,EG,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-04-10
+A0543,P09,Nour,Hassan,nour.hassan543@mail.example,EG,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-04-22
+A0544,P09,Nour,Ibrahim,nour.ibrahim544@mail.example,EG,MBA,2026-10,enquiry,lost,no reply after first contact,2026-04-19
+A0545,P09,Omar,Saleh,omar.saleh545@mail.example,EG,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-04-13
+A0546,P09,Ahmed,Saleh,ahmed.saleh546@mail.example,EG,MBA,2026-10,enquiry,lost,only collecting information,2026-04-20
+A0547,P09,Omar,Ibrahim,omar.ibrahim547@mail.example,EG,M.Sc. Data Analytics & AI,2026-10,offer,lost,tuition fee too high,2026-05-28
+A0548,P09,Nour,Mostafa,nour.mostafa548@mail.example,EG,MBA,2026-10,applied,lost,documents incomplete,2026-05-04
+A0549,P09,Nour,Saleh,nour.saleh549@mail.example,EG,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-04-05
+A0550,P09,Nour,Saleh,nour.saleh550@mail.example,EG,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-04-20
+A0551,P09,Mariam,Saleh,mariam.saleh551@mail.example,EG,MBA,2026-10,offer,lost,tuition fee too high,2026-04-15
+A0552,P09,Omar,Mostafa,omar.mostafa552@mail.example,EG,B.Sc. International Business,2026-10,applied,lost,documents incomplete,2026-06-02
+A0553,P09,Omar,Ibrahim,omar.ibrahim553@mail.example,EG,M.Sc. Business Management,2026-10,offer,lost,tuition fee too high,2026-06-02
+A0554,P09,Nour,Ibrahim,nour.ibrahim554@mail.example,EG,MBA,2026-10,applied,lost,documents incomplete,2026-05-31
+A0555,P09,Mariam,Hassan,mariam.hassan555@mail.example,EG,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,only collecting information,2026-04-13
+A0556,P09,Nour,Ibrahim,nour.ibrahim556@mail.example,EG,MBA,2026-10,offer,lost,tuition fee too high,2026-05-09
+A0557,P09,Mariam,Mostafa,mariam.mostafa557@mail.example,EG,M.Sc. Business Management,2026-10,applied,lost,did not meet admission requirements,2026-04-23
+A0558,P09,Ahmed,Hassan,ahmed.hassan558@mail.example,EG,M.Sc. Business Management,2027-04,enquiry,open,,2026-11-24
+A0559,P09,Ahmed,Ibrahim,ahmed.ibrahim559@mail.example,EG,MBA,2027-04,enquiry,lost,no reply after first contact,2026-11-07
+A0560,P09,Mariam,Ibrahim,mariam.ibrahim560@mail.example,EG,M.Sc. Data Analytics & AI,2027-04,applied,lost,did not meet admission requirements,2026-09-26
+A0561,P09,Omar,Hassan,omar.hassan561@mail.example,EG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-15
+A0562,P09,Ahmed,Ibrahim,ahmed.ibrahim562@mail.example,EG,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-05
+A0563,P09,Nour,Mostafa,nour.mostafa563@mail.example,EG,MBA,2027-04,enquiry,open,,2026-11-05
+A0564,P09,Omar,Hassan,omar.hassan564@mail.example,EG,MBA,2027-04,enquiry,open,,2026-09-28
+A0565,P09,Nour,Hassan,nour.hassan565@mail.example,EG,M.Sc. Business Management,2027-04,offer,open,,2026-10-06
+A0566,P09,Mariam,Hassan,mariam.hassan566@mail.example,EG,M.Sc. Business Management,2027-04,enquiry,lost,no reply after first contact,2026-09-25
+A0567,P09,Nour,Hassan,nour.hassan567@mail.example,EG,MBA,2027-04,enquiry,lost,no reply after first contact,2026-10-28
+A0568,P09,Mariam,Mostafa,mariam.mostafa568@mail.example,EG,MBA,2027-04,enquiry,open,,2026-09-25
+A0569,P09,Omar,Mostafa,omar.mostafa569@mail.example,EG,MBA,2027-04,enquiry,lost,no reply after first contact,2026-11-06
+A0570,P09,Nour,Ibrahim,nour.ibrahim570@mail.example,EG,MBA,2027-04,enquiry,lost,no reply after first contact,2026-10-04
+A0571,P09,Mariam,Hassan,mariam.hassan571@mail.example,EG,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,no reply after first contact,2026-09-15
+A0572,P09,Omar,Hassan,omar.hassan572@mail.example,EG,B.Sc. International Business,2027-04,enquiry,open,,2026-10-10
+A0573,P09,Omar,Mostafa,omar.mostafa573@mail.example,EG,B.Sc. International Business,2027-04,enquiry,open,,2026-10-05
+A0574,P10,Ayesha,Qureshi,ayesha.qureshi574@mail.example,PK,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-08
+A0575,P10,Ayesha,Malik,ayesha.malik575@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,only collecting information,2025-11-19
+A0576,P10,Ali,Khan,ali.khan576@mail.example,PK,MBA,2026-04,enquiry,lost,no reply after first contact,2025-11-02
+A0577,P10,Ayesha,Raza,ayesha.raza577@mail.example,PK,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-28
+A0578,P10,Ali,Malik,ali.malik578@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,chose another university,2025-11-20
+A0579,P10,Hira,Malik,hira.malik579@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,applied,lost,withdrew application,2025-10-12
+A0580,P10,Hira,Qureshi,hira.qureshi580@mail.example,PK,M.Sc. Business Management,2026-04,applied,lost,documents incomplete,2025-10-01
+A0581,P10,Hira,Malik,hira.malik581@mail.example,PK,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-22
+A0582,P10,Ayesha,Qureshi,ayesha.qureshi582@mail.example,PK,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-12-09
+A0583,P10,Bilal,Qureshi,bilal.qureshi583@mail.example,PK,MBA,2026-04,enquiry,lost,no reply after first contact,2025-10-12
+A0584,P10,Hira,Malik,hira.malik584@mail.example,PK,M.Sc. Business Management,2026-04,enquiry,lost,chose another university,2025-12-08
+A0585,P10,Ayesha,Khan,ayesha.khan585@mail.example,PK,MBA,2026-04,enquiry,lost,only collecting information,2025-11-18
+A0586,P10,Hira,Qureshi,hira.qureshi586@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-11-12
+A0587,P10,Ayesha,Raza,ayesha.raza587@mail.example,PK,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-14
+A0588,P10,Bilal,Malik,bilal.malik588@mail.example,PK,MBA,2026-04,enquiry,lost,no reply after first contact,2025-11-10
+A0589,P10,Ayesha,Malik,ayesha.malik589@mail.example,PK,M.Sc. Business Management,2026-04,applied,lost,did not meet admission requirements,2025-12-07
+A0590,P10,Ayesha,Malik,ayesha.malik590@mail.example,PK,M.Sc. Business Management,2026-04,enquiry,lost,only collecting information,2025-11-02
+A0591,P10,Hira,Raza,hira.raza591@mail.example,PK,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-11-02
+A0592,P10,Bilal,Malik,bilal.malik592@mail.example,PK,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-11-04
+A0593,P10,Bilal,Malik,bilal.malik593@mail.example,PK,M.Sc. Business Management,2026-04,enquiry,lost,no reply after first contact,2025-12-06
+A0594,P10,Hira,Malik,hira.malik594@mail.example,PK,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-05-17
+A0595,P10,Ali,Khan,ali.khan595@mail.example,PK,MBA,2026-10,applied,lost,did not meet admission requirements,2026-05-19
+A0596,P10,Hira,Khan,hira.khan596@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,offer,lost,no reply after offer,2026-05-12
+A0597,P10,Ayesha,Raza,ayesha.raza597@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,offer,lost,tuition fee too high,2026-06-05
+A0598,P10,Ayesha,Qureshi,ayesha.qureshi598@mail.example,PK,B.Sc. International Business,2026-10,applied,lost,documents incomplete,2026-06-09
+A0599,P10,Ali,Malik,ali.malik599@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,only collecting information,2026-06-03
+A0600,P10,Bilal,Qureshi,bilal.qureshi600@mail.example,PK,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-04-21
+A0601,P10,Ali,Qureshi,ali.qureshi601@mail.example,PK,M.Sc. Business Management,2026-10,applied,lost,withdrew application,2026-04-18
+A0602,P10,Ayesha,Qureshi,ayesha.qureshi602@mail.example,PK,B.Sc. International Business,2026-10,enrolled,enrolled,,2026-06-06
+A0603,P10,Bilal,Raza,bilal.raza603@mail.example,PK,MBA,2026-10,applied,lost,documents incomplete,2026-05-05
+A0604,P10,Bilal,Malik,bilal.malik604@mail.example,PK,B.Sc. International Business,2026-10,offer,lost,chose another university,2026-05-22
+A0605,P10,Hira,Qureshi,hira.qureshi605@mail.example,PK,B.Sc. International Business,2026-10,applied,lost,withdrew application,2026-04-15
+A0606,P10,Hira,Raza,hira.raza606@mail.example,PK,B.Sc. International Business,2026-10,offer,lost,tuition fee too high,2026-05-11
+A0607,P10,Ali,Qureshi,ali.qureshi607@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-05-21
+A0608,P10,Ali,Qureshi,ali.qureshi608@mail.example,PK,M.Sc. Business Management,2026-10,enquiry,lost,only collecting information,2026-05-28
+A0609,P10,Bilal,Qureshi,bilal.qureshi609@mail.example,PK,B.Sc. International Business,2026-10,enrolled,enrolled,,2026-05-17
+A0610,P10,Ali,Qureshi,ali.qureshi610@mail.example,PK,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-22
+A0611,P10,Hira,Malik,hira.malik611@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-05-14
+A0612,P10,Bilal,Raza,bilal.raza612@mail.example,PK,B.Sc. International Business,2026-10,enquiry,lost,no reply after first contact,2026-04-19
+A0613,P10,Bilal,Raza,bilal.raza613@mail.example,PK,M.Sc. Business Management,2026-10,offer,lost,chose another university,2026-04-28
+A0614,P10,Ayesha,Malik,ayesha.malik614@mail.example,PK,MBA,2026-10,applied,lost,did not meet admission requirements,2026-05-22
+A0615,P10,Ayesha,Raza,ayesha.raza615@mail.example,PK,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-01
+A0616,P10,Ali,Malik,ali.malik616@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,applied,lost,documents incomplete,2026-10-21
+A0617,P10,Ali,Qureshi,ali.qureshi617@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,lost,no reply after first contact,2026-10-12
+A0618,P10,Bilal,Khan,bilal.khan618@mail.example,PK,B.Sc. International Business,2027-04,applied,lost,documents incomplete,2026-11-20
+A0619,P10,Ayesha,Malik,ayesha.malik619@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-20
+A0620,P10,Ali,Malik,ali.malik620@mail.example,PK,MBA,2027-04,applied,open,,2026-09-29
+A0621,P10,Ayesha,Raza,ayesha.raza621@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-21
+A0622,P10,Ayesha,Raza,ayesha.raza622@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,lost,only collecting information,2026-09-18
+A0623,P10,Bilal,Khan,bilal.khan623@mail.example,PK,M.Sc. Business Management,2027-04,applied,lost,documents incomplete,2026-09-29
+A0624,P10,Bilal,Qureshi,bilal.qureshi624@mail.example,PK,B.Sc. International Business,2027-04,applied,lost,documents incomplete,2026-10-17
+A0625,P10,Ayesha,Qureshi,ayesha.qureshi625@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-09
+A0626,P10,Hira,Raza,hira.raza626@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-10
+A0627,P10,Ali,Khan,ali.khan627@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,offer,open,,2026-09-23
+A0628,P10,Bilal,Raza,bilal.raza628@mail.example,PK,MBA,2027-04,enquiry,lost,only collecting information,2026-10-25
+A0629,P10,Bilal,Malik,bilal.malik629@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-09-18
+A0630,P10,Ali,Raza,ali.raza630@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,lost,no reply after first contact,2026-10-31
+A0631,P10,Bilal,Qureshi,bilal.qureshi631@mail.example,PK,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-11-14
+A0632,P10,Hira,Raza,hira.raza632@mail.example,PK,B.Sc. International Business,2027-04,offer,lost,chose another university,2026-10-30
+A0633,P10,Hira,Raza,hira.raza633@mail.example,PK,M.Sc. Business Management,2027-04,offer,open,,2026-11-09
+A0634,P10,Ali,Khan,ali.khan634@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,,2026-11-13
+A0635,P10,Bilal,Qureshi,bilal.qureshi635@mail.example,PK,MBA,2027-04,applied,lost,withdrew application,2026-11-13
+A0636,P10,Bilal,Malik,bilal.malik636@mail.example,PK,B.Sc. International Business,2027-04,applied,lost,did not meet admission requirements,2026-09-28
+A0637,P10,Ali,Khan,ali.khan637@mail.example,PK,B.Sc. International Business,2027-04,applied,open,,2026-11-14
+A0638,P10,Hira,Raza,hira.raza638@mail.example,PK,MBA,2027-04,enquiry,lost,no reply after first contact,2026-09-30
+A0639,P10,Ayesha,Khan,ayesha.khan639@mail.example,PK,M.Sc. Business Management,2027-04,enquiry,open,,2026-11-04
+A0640,P11,Nusrat,Hossain,nusrat.hossain640@mail.example,BD,M.Sc. Business Management,2026-04,enquiry,lost,only collecting information,2025-10-26
+A0641,P11,Sadia,Hossain,sadia.hossain641@mail.example,BD,MBA,2026-04,applied,lost,documents incomplete,2025-11-21
+A0642,P11,Rafi,Chowdhury,rafi.chowdhury642@mail.example,BD,M.Sc. Business Management,2026-04,offer,lost,no reply after offer,2025-11-03
+A0643,P11,Rafi,Rahman,rafi.rahman643@mail.example,BD,MBA,2026-04,enquiry,lost,chose another university,2025-10-19
+A0644,P11,Tanvir,Hossain,tanvir.hossain644@mail.example,BD,B.Sc. International Business,2026-04,enquiry,lost,chose another university,2025-12-05
+A0645,P11,Rafi,Hossain,rafi.hossain645@mail.example,BD,M.Sc. Business Management,2026-04,enquiry,lost,only collecting information,2025-10-04
+A0646,P11,Rafi,Hossain,rafi.hossain646@mail.example,BD,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-12-09
+A0647,P11,Sadia,Hossain,sadia.hossain647@mail.example,BD,B.Sc. International Business,2026-04,applied,lost,documents incomplete,2025-10-27
+A0648,P11,Nusrat,Hossain,nusrat.hossain648@mail.example,BD,M.Sc. Business Management,2026-04,enquiry,lost,only collecting information,2025-10-27
+A0649,P11,Rafi,Islam,rafi.islam649@mail.example,BD,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-10-13
+A0650,P11,Rafi,Islam,rafi.islam650@mail.example,BD,MBA,2026-10,applied,lost,withdrew application,2026-05-06
+A0651,P11,Sadia,Islam,sadia.islam651@mail.example,BD,MBA,2026-10,enrolled,enrolled,,2026-04-25
+A0652,P11,Sadia,Chowdhury,sadia.chowdhury652@mail.example,BD,MBA,2026-10,enquiry,lost,no reply after first contact,2026-05-23
+A0653,P11,Rafi,Hossain,rafi.hossain653@mail.example,BD,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-08
+A0654,P11,Nusrat,Chowdhury,nusrat.chowdhury654@mail.example,BD,B.Sc. International Business,2026-10,applied,lost,withdrew application,2026-04-08
+A0655,P11,Tanvir,Rahman,tanvir.rahman655@mail.example,BD,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-03
+A0656,P11,Rafi,Islam,rafi.islam656@mail.example,BD,B.Sc. International Business,2026-10,offer,lost,tuition fee too high,2026-05-19
+A0657,P11,Tanvir,Islam,tanvir.islam657@mail.example,BD,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-05-02
+A0658,P11,Tanvir,Hossain,tanvir.hossain658@mail.example,BD,M.Sc. Business Management,2026-10,enquiry,lost,chose another university,2026-05-01
+A0659,P11,Nusrat,Hossain,nusrat.hossain659@mail.example,BD,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,chose another university,2026-04-05
+A0660,P11,Sadia,Islam,sadia.islam660@mail.example,BD,MBA,2026-10,offer,lost,no reply after offer,2026-05-17
+A0661,P11,Rafi,Rahman,rafi.rahman661@mail.example,BD,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-05-23
+A0662,P11,Nusrat,Rahman,nusrat.rahman662@mail.example,BD,B.Sc. International Business,2027-04,enquiry,open,,2026-10-21
+A0663,P11,Rafi,Rahman,rafi.rahman663@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-11-10
+A0664,P11,Sadia,Rahman,sadia.rahman664@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-28
+A0665,P11,Nusrat,Hossain,nusrat.hossain665@mail.example,BD,M.Sc. Business Management,2027-04,enquiry,lost,only collecting information,2026-09-23
+A0666,P11,Rafi,Hossain,rafi.hossain666@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,applied,lost,did not meet admission requirements,2026-10-31
+A0667,P11,Sadia,Rahman,sadia.rahman667@mail.example,BD,B.Sc. International Business,2027-04,applied,open,,2026-09-27
+A0668,P11,Rafi,Chowdhury,rafi.chowdhury668@mail.example,BD,MBA,2027-04,enquiry,open,,2026-10-28
+A0669,P11,Tanvir,Islam,tanvir.islam669@mail.example,BD,M.Sc. Business Management,2027-04,enquiry,lost,chose another university,2026-10-20
+A0670,P11,Nusrat,Islam,nusrat.islam670@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,offer,open,,2026-10-18
+A0671,P11,Rafi,Rahman,rafi.rahman671@mail.example,BD,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-09-22
+A0672,P11,Tanvir,Rahman,tanvir.rahman672@mail.example,BD,M.Sc. Business Management,2027-04,applied,lost,documents incomplete,2026-10-02
+A0673,P11,Nusrat,Rahman,nusrat.rahman673@mail.example,BD,MBA,2027-04,enquiry,lost,only collecting information,2026-10-21
+A0674,P12,Mateo,Martinez,mateo.martinez674@mail.example,CO,M.Sc. Data Analytics & AI,2026-04,applied,lost,documents incomplete,2025-11-16
+A0675,P12,Camila,Gomez,camila.gomez675@mail.example,CO,MBA,2026-04,applied,lost,did not meet admission requirements,2025-10-13
+A0676,P12,Valentina,Gomez,valentina.gomez676@mail.example,CO,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-11-30
+A0677,P12,Santiago,Gomez,santiago.gomez677@mail.example,CO,M.Sc. Business Management,2026-04,enrolled,enrolled,,2025-12-02
+A0678,P12,Mateo,Gomez,mateo.gomez678@mail.example,CO,M.Sc. Business Management,2026-04,offer,lost,no reply after offer,2025-11-04
+A0679,P12,Camila,Rodriguez,camila.rodriguez679@mail.example,CO,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-12-01
+A0680,P12,Camila,Gomez,camila.gomez680@mail.example,CO,MBA,2026-10,enrolled,enrolled,,2026-05-26
+A0681,P12,Camila,Gomez,camila.gomez681@mail.example,CO,B.Sc. International Business,2026-10,applied,lost,documents incomplete,2026-06-01
+A0682,P12,Mateo,Gomez,mateo.gomez682@mail.example,CO,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-05-28
+A0683,P12,Camila,Martinez,camila.martinez683@mail.example,CO,M.Sc. Business Management,2026-10,enrolled,enrolled,,2026-06-01
+A0684,P12,Santiago,Gomez,santiago.gomez684@mail.example,CO,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-06-08
+A0685,P12,Mateo,Martinez,mateo.martinez685@mail.example,CO,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,only collecting information,2026-05-12
+A0686,P12,Mateo,Rodriguez,mateo.rodriguez686@mail.example,CO,M.Sc. Business Management,2026-10,applied,lost,documents incomplete,2026-04-03
+A0687,P12,Santiago,Rodriguez,santiago.rodriguez687@mail.example,CO,M.Sc. Data Analytics & AI,2027-04,applied,lost,withdrew application,2026-09-19
+A0688,P12,Mateo,Gomez,mateo.gomez688@mail.example,CO,B.Sc. International Business,2027-04,enquiry,open,,2026-11-05
+A0689,P12,Valentina,Martinez,valentina.martinez689@mail.example,CO,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-10-12
+A0690,P12,Santiago,Lopez,santiago.lopez690@mail.example,CO,MBA,2027-04,enquiry,lost,only collecting information,2026-10-13
+A0691,P12,Valentina,Martinez,valentina.martinez691@mail.example,CO,M.Sc. Data Analytics & AI,2027-04,applied,open,,2026-09-17
+A0692,P12,Santiago,Martinez,santiago.martinez692@mail.example,CO,M.Sc. Business Management,2027-04,enquiry,lost,chose another university,2026-11-24
+A0693,P12,Valentina,Martinez,valentina.martinez693@mail.example,CO,M.Sc. Data Analytics & AI,2027-04,enquiry,lost,only collecting information,2026-10-04
+A0694,P12,Camila,Rodriguez,camila.rodriguez694@mail.example,CO,MBA,2027-04,offer,lost,chose another university,2026-10-14
+A0695,P13,Brian,Mwangi,brian.mwangi695@mail.example,KE,M.Sc. Business Management,2026-04,offer,lost,tuition fee too high,2025-11-22
+A0696,P13,Achieng,Kamau,achieng.kamau696@mail.example,KE,MBA,2026-04,enquiry,lost,only collecting information,2025-11-06
+A0697,P13,Brian,Njoroge,brian.njoroge697@mail.example,KE,M.Sc. Business Management,2026-04,applied,lost,did not meet admission requirements,2025-10-10
+A0698,P13,Kevin,Otieno,kevin.otieno698@mail.example,KE,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-12-03
+A0699,P13,Brian,Njoroge,brian.njoroge699@mail.example,KE,M.Sc. Data Analytics & AI,2026-04,deposit,lost,visa refused,2025-10-10
+A0700,P13,Brian,Njoroge,brian.njoroge700@mail.example,KE,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-11-16
+A0701,P13,Wanjiru,Kamau,wanjiru.kamau701@mail.example,KE,B.Sc. International Business,2026-04,offer,lost,visa concerns,2025-11-30
+A0702,P13,Kevin,Mwangi,kevin.mwangi702@mail.example,KE,B.Sc. International Business,2026-04,offer,lost,tuition fee too high,2025-10-24
+A0703,P13,Wanjiru,Otieno,wanjiru.otieno703@mail.example,KE,MBA,2026-04,applied,lost,withdrew application,2025-12-09
+A0704,P13,Achieng,Mwangi,achieng.mwangi704@mail.example,KE,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-19
+A0705,P13,Brian,Otieno,brian.otieno705@mail.example,KE,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-04-28
+A0706,P13,Wanjiru,Otieno,wanjiru.otieno706@mail.example,KE,M.Sc. Business Management,2026-10,enquiry,lost,no reply after first contact,2026-05-22
+A0707,P13,Kevin,Njoroge,kevin.njoroge707@mail.example,KE,B.Sc. International Business,2026-10,offer,lost,chose another university,2026-05-13
+A0708,P13,Achieng,Otieno,achieng.otieno708@mail.example,KE,MBA,2026-10,enquiry,lost,only collecting information,2026-06-01
+A0709,P13,Kevin,Mwangi,kevin.mwangi709@mail.example,KE,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-04-15
+A0710,P13,Brian,Otieno,brian.otieno710@mail.example,KE,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-04-26
+A0711,P13,Brian,Kamau,brian.kamau711@mail.example,KE,M.Sc. Business Management,2026-10,enquiry,lost,only collecting information,2026-05-29
+A0712,P13,Brian,Kamau,brian.kamau712@mail.example,KE,MBA,2026-10,enrolled,enrolled,,2026-06-08
+A0713,P13,Wanjiru,Otieno,wanjiru.otieno713@mail.example,KE,MBA,2026-10,offer,lost,chose another university,2026-04-01
+A0714,P13,Wanjiru,Kamau,wanjiru.kamau714@mail.example,KE,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-09-29
+A0715,P13,Achieng,Mwangi,achieng.mwangi715@mail.example,KE,M.Sc. Business Management,2027-04,enquiry,lost,no reply after first contact,2026-11-07
+A0716,P13,Achieng,Otieno,achieng.otieno716@mail.example,KE,MBA,2027-04,applied,open,,2026-10-18
+A0717,P13,Achieng,Mwangi,achieng.mwangi717@mail.example,KE,MBA,2027-04,offer,open,,2026-11-18
+A0718,P13,Kevin,Njoroge,kevin.njoroge718@mail.example,KE,M.Sc. Business Management,2027-04,enquiry,lost,only collecting information,2026-10-22
+A0719,P13,Kevin,Kamau,kevin.kamau719@mail.example,KE,MBA,2027-04,offer,open,,2026-09-23
+A0720,P13,Wanjiru,Njoroge,wanjiru.njoroge720@mail.example,KE,B.Sc. International Business,2027-04,enquiry,open,,2026-11-09
+A0721,P13,Brian,Mwangi,brian.mwangi721@mail.example,KE,MBA,2027-04,enquiry,open,,2026-11-18
+A0722,P13,Wanjiru,Otieno,wanjiru.otieno722@mail.example,KE,MBA,2027-04,applied,lost,did not meet admission requirements,2026-11-19
+A0723,P13,Brian,Otieno,brian.otieno723@mail.example,KE,M.Sc. Business Management,2027-04,enquiry,lost,no reply after first contact,2026-10-24
+A0724,P14,Beatriz,Souza,beatriz.souza724@mail.example,BR,M.Sc. Data Analytics & AI,2026-04,enquiry,lost,no reply after first contact,2025-11-13
+A0725,P14,Larissa,Oliveira,larissa.oliveira725@mail.example,BR,M.Sc. Business Management,2026-04,enquiry,lost,chose another university,2025-12-06
+A0726,P14,Gabriel,Silva,gabriel.silva726@mail.example,BR,MBA,2026-04,deposit,lost,deferred to a later intake,2025-11-07
+A0727,P14,Larissa,Silva,larissa.silva727@mail.example,BR,M.Sc. Data Analytics & AI,2026-04,applied,lost,documents incomplete,2025-10-26
+A0728,P14,Larissa,Oliveira,larissa.oliveira728@mail.example,BR,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-10-10
+A0729,P14,Beatriz,Souza,beatriz.souza729@mail.example,BR,B.Sc. International Business,2026-04,enquiry,lost,no reply after first contact,2025-11-10
+A0730,P14,Gabriel,Souza,gabriel.souza730@mail.example,BR,M.Sc. Data Analytics & AI,2026-04,enrolled,enrolled,,2025-11-10
+A0731,P14,Beatriz,Silva,beatriz.silva731@mail.example,BR,M.Sc. Data Analytics & AI,2026-10,enrolled,enrolled,,2026-04-17
+A0732,P14,Larissa,Silva,larissa.silva732@mail.example,BR,M.Sc. Business Management,2026-10,offer,lost,tuition fee too high,2026-04-19
+A0733,P14,Lucas,Oliveira,lucas.oliveira733@mail.example,BR,M.Sc. Data Analytics & AI,2026-10,applied,lost,documents incomplete,2026-04-18
+A0734,P14,Beatriz,Souza,beatriz.souza734@mail.example,BR,M.Sc. Data Analytics & AI,2026-10,offer,lost,visa concerns,2026-04-22
+A0735,P14,Gabriel,Silva,gabriel.silva735@mail.example,BR,B.Sc. International Business,2026-10,deposit,lost,deferred to a later intake,2026-05-02
+A0736,P14,Larissa,Costa,larissa.costa736@mail.example,BR,MBA,2026-10,enrolled,enrolled,,2026-04-24
+A0737,P14,Beatriz,Souza,beatriz.souza737@mail.example,BR,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,chose another university,2026-04-14
+A0738,P14,Beatriz,Silva,beatriz.silva738@mail.example,BR,MBA,2026-10,applied,lost,documents incomplete,2026-05-03
+A0739,P14,Gabriel,Oliveira,gabriel.oliveira739@mail.example,BR,B.Sc. International Business,2027-04,enquiry,open,,2026-10-07
+A0740,P14,Lucas,Silva,lucas.silva740@mail.example,BR,M.Sc. Business Management,2027-04,offer,lost,visa concerns,2026-10-14
+A0741,P14,Gabriel,Costa,gabriel.costa741@mail.example,BR,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-25
+A0742,P14,Gabriel,Oliveira,gabriel.oliveira742@mail.example,BR,MBA,2027-04,offer,open,,2026-11-04
+A0743,P14,Lucas,Costa,lucas.costa743@mail.example,BR,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-04
+A0744,P14,Larissa,Souza,larissa.souza744@mail.example,BR,MBA,2027-04,applied,open,,2026-10-24
+A0745,P14,Gabriel,Costa,gabriel.costa745@mail.example,BR,B.Sc. International Business,2027-04,enquiry,open,,2026-11-23
+A0746,P14,Gabriel,Souza,gabriel.souza746@mail.example,BR,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-11-13
+A0747,P15,Budi,Santoso,budi.santoso747@mail.example,ID,M.Sc. Business Management,2026-10,applied,lost,did not meet admission requirements,2026-04-13
+A0748,P15,Budi,Pratama,budi.pratama748@mail.example,ID,B.Sc. International Business,2026-10,enquiry,lost,chose another university,2026-04-10
+A0749,P15,Putri,Wijaya,putri.wijaya749@mail.example,ID,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-30
+A0750,P15,Rizky,Saputra,rizky.saputra750@mail.example,ID,B.Sc. International Business,2026-10,enquiry,lost,only collecting information,2026-05-10
+A0751,P15,Dewi,Pratama,dewi.pratama751@mail.example,ID,M.Sc. Data Analytics & AI,2026-10,enquiry,lost,no reply after first contact,2026-05-10
+A0752,P15,Putri,Santoso,putri.santoso752@mail.example,ID,MBA,2027-04,applied,open,,2026-11-15
+A0753,P15,Budi,Pratama,budi.pratama753@mail.example,ID,M.Sc. Business Management,2027-04,applied,open,,2026-11-23
+A0754,P15,Rizky,Saputra,rizky.saputra754@mail.example,ID,MBA,2027-04,enquiry,open,,2026-09-18
+A0755,P15,Dewi,Pratama,dewi.pratama755@mail.example,ID,MBA,2027-04,enquiry,open,,2026-09-27
+A0756,P15,Dewi,Saputra,dewi.saputra756@mail.example,ID,M.Sc. Data Analytics & AI,2027-04,applied,lost,did not meet admission requirements,2026-10-05
+A0757,P15,Dewi,Wijaya,dewi.wijaya757@mail.example,ID,B.Sc. International Business,2027-04,applied,open,,2026-11-16
+A0758,P15,Budi,Wijaya,budi.wijaya758@mail.example,ID,M.Sc. Business Management,2027-04,enquiry,open,,2026-09-17
+A0759,P15,Dewi,Santoso,dewi.santoso759@mail.example,ID,B.Sc. International Business,2027-04,deposit,open,,2026-09-22
+A0760,P15,Budi,Wijaya,budi.wijaya760@mail.example,ID,M.Sc. Data Analytics & AI,2027-04,deposit,open,,2026-10-03
+A0761,P16,Jasur,Rashidova,jasur.rashidova761@mail.example,UZ,MBA,2027-04,applied,open,,2026-11-07
+A0762,P16,Dilnoza,Yusupov,dilnoza.yusupov762@mail.example,UZ,M.Sc. Business Management,2027-04,applied,open,,2026-10-14
+A0763,P16,Madina,Rashidova,madina.rashidova763@mail.example,UZ,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-19
+A0764,P16,Madina,Karimov,madina.karimov764@mail.example,UZ,B.Sc. International Business,2027-04,enquiry,open,,2026-11-10
+A0765,P16,Dilnoza,Yusupov,dilnoza.yusupov765@mail.example,UZ,MBA,2027-04,offer,open,,2026-11-12
+A0766,P16,Dilnoza,Rashidova,dilnoza.rashidova766@mail.example,UZ,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-05
+A0767,P16,Jasur,Rashidova,jasur.rashidova767@mail.example,UZ,M.Sc. Data Analytics & AI,2027-04,enquiry,open,,2026-10-12
+A0768,P04,Priya,Patel,priya.patel190@mail.example,IN,B.Sc. International Business,2027-04,enquiry,open,,2026-09-22
+A0769,P02,Minh,Pham,minh.pham49@mail.example,VN,M.Sc. Business Management,2027-04,applied,open,,2026-11-25
+A0770,P06,Tunde,Okafor,TUNDE.OKAFOR384@MAIL.EXAMPLE,NG,M.Sc. Business Management,2027-04,enquiry,open,,2026-10-09
+A0771,P16,Madina,Yusupov,madina.yusupov.mail.example,UZ,MBA,2027-04,applied,open,,2026-09-30
+A0772,P13,Brian,Otieno,,KE,MBA,2027-04,applied,open,,2026-10-14
+A0773,P15,Putri,Santoso,putri.santoso.x@mail.example,ID,,2027-04,enquiry,open,,2026-09-25

@@ -58,4 +58,6 @@ f = sheet(wb, "Intakes", ["Intake", "Enquiries", "Applications", "Offers", "Depo
           [[x["intake"], x["enquiry"], x["applied"], x["offer"], x["deposit"], x["enrolled"], x["application_to_enrolment"]] for x in R["byIntake"]], [10, 10, 12, 8, 9, 9, 12])
 f.cell(f.max_row + 2, 1, "Forecast method: each open applicant counts with the share of past applicants at the same stage who enrolled")
 for i, (k, v) in enumerate(R["pEnrol"].items(), f.max_row + 1): f.cell(i, 1, k); f.cell(i, 2, f"{v}%")
+sheet(wb, "Why applicants stopped", ["Stopped after", "Reason", "Applicants", "Share %"],
+      [[st, r["reason"], r["count"], r["share"]] for st, lst in R["reasonsByStage"].items() for r in lst], [14, 36, 12, 10])
 out = root / "output/Partner_Pipeline_Report.xlsx"; wb.save(out); print("wrote", out)

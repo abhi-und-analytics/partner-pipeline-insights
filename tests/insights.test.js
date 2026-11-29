@@ -69,3 +69,10 @@ test('every recommendation is backed by a number', () => {
   assert.ok(out.recommendations.length >= 3);
   for (const r of out.recommendations) assert.match(r, /\d/);
 });
+
+test('every applicant who dropped out has a reason, and the reasons explain the weakest step', () => {
+  const lost = applicants.filter(a => a.status === 'lost');
+  assert.ok(lost.length > 0);
+  for (const a of lost) assert.ok(a.lost_reason, a.applicant_id);
+  assert.ok(out.recommendations.some(r => /most often because of/.test(r)));
+});
