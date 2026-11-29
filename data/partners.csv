@@ -1,0 +1,17 @@
+partner_id,name,type,country,owner,last_contact
+P01,Saigon Bridge Education,agent,VN,Lena,2026-11-24
+P02,Hanoi Study Link,agent,VN,Lena,2026-11-18
+P03,Mehta Education Consultants,agent,IN,Jonas,2026-11-26
+P04,Bright Futures Overseas,agent,IN,Jonas,2026-10-28
+P05,Lagos Study Hub,agent,NG,Lena,2026-11-20
+P06,Accra Edu Link,agent,GH,Jonas,2026-11-02
+P07,Anatolia Akademi,language school,TR,Lena,2026-11-25
+P08,Casablanca Langues,language school,MA,Jonas,2026-11-12
+P09,Cairo Learning Gate,agent,EG,Lena,2026-11-09
+P10,Lahore Global Pathways,agent,PK,Jonas,2026-10-30
+P11,Dhaka Career Bridge,sales associate,BD,Lena,2026-11-22
+P12,Bogotá Estudia Afuera,sales associate,CO,Jonas,2026-11-16
+P13,Nairobi Study Abroad,agent,KE,Lena,2026-11-27
+P14,São Paulo Intercâmbio,language school,BR,Jonas,2026-11-05
+P15,Jakarta Edu Partners,agent,ID,Lena,2026-11-19
+P16,Tashkent Study Center,agent,UZ,Jonas,2026-11-21

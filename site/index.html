@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partner Pipeline Insights</title>
+<style>
+  :root { --ink:#14181f; --muted:#5b6472; --line:#e3e6eb; --soft:#f5f7fa; --blue:#1f5c99; --red:#c83232; --amber:#b87800; --green:#228b54; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:var(--ink); font:15px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { max-width:1120px; margin:0 auto; padding:28px 20px 60px; }
+  header { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; align-items:flex-end; margin-bottom:22px; }
+  h1 { font-size:28px; margin:0; letter-spacing:-.4px; }
+  .sub { color:var(--muted); font-size:14px; }
+  a.btn { border:1px solid var(--ink); color:var(--ink); text-decoration:none; padding:7px 12px; border-radius:8px; font-size:13px; font-weight:600; }
+  h2 { font-size:19px; margin:30px 0 10px; }
+  .kpis { display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+  .kpi { border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+  .kpi b { display:block; font-size:26px; line-height:1.1; }
+  .kpi span { color:var(--muted); font-size:13px; }
+  ol.rec { margin:0; padding-left:20px; } ol.rec li { margin-bottom:6px; }
+  .funnels { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .card { border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .frow { display:grid; grid-template-columns:78px 1fr 46px; gap:8px; align-items:center; font-size:13px; margin:5px 0; }
+  .bar { height:18px; background:var(--soft); border-radius:5px; overflow:hidden; }
+  .bar i { display:block; height:100%; background:var(--blue); border-radius:5px; }
+  .step { color:var(--muted); font-size:12px; margin:-2px 0 2px 86px; }
+  .tablebox { overflow-x:auto; border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--soft); color:var(--muted); font-weight:600; font-size:12.5px; white-space:nowrap; }
+  td.n { text-align:right; white-space:nowrap; }
+  .pill { display:inline-block; padding:1px 9px; border-radius:999px; font-size:12px; font-weight:700; color:#fff; white-space:nowrap; }
+  .tA { background:var(--green); } .tB { background:var(--amber); } .tC { background:var(--red); } .tNew { background:#7c8696; }
+  .p1 { background:var(--red); } .p2 { background:var(--amber); } .p3 { background:var(--green); }
+  .mini { display:inline-block; width:70px; height:8px; background:var(--soft); border-radius:4px; vertical-align:middle; margin-right:6px; }
+  .mini i { display:block; height:100%; background:var(--green); border-radius:4px; }
+  .late { color:var(--red); font-weight:700; }
+  .filters { display:flex; gap:6px; margin-bottom:8px; flex-wrap:wrap; }
+  .filters button { border:1px solid var(--line); background:#fff; border-radius:999px; padding:4px 12px; font:inherit; font-size:13px; cursor:pointer; }
+  .filters button.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .actions { display:grid; gap:10px; }
+  .act { border:1px solid var(--line); border-radius:12px; padding:12px 14px; display:grid; grid-template-columns:220px 1fr; gap:12px; }
+  .act .msg { background:var(--soft); border-radius:8px; padding:8px 10px; font-size:13.5px; color:#333; }
+  .act button { margin-top:6px; border:1px solid var(--line); background:#fff; border-radius:6px; padding:3px 10px; font:inherit; font-size:12px; cursor:pointer; }
+  .note { color:var(--muted); font-size:13px; }
+  @media (max-width:820px) { .kpis { grid-template-columns:repeat(2,1fr); } .funnels { grid-template-columns:1fr; } .act { grid-template-columns:1fr; } }
+</style></head>
+<body><div class="wrap">
+<header>
+  <div><h1>Partner Pipeline Insights</h1>
+  <div class="sub">International student recruitment through education partners · sales status, updated twice a day · <span id="asof"></span> · all data is synthetic</div></div>
+  <a class="btn" href="https://github.com/abhi-und-analytics/partner-pipeline-insights">View the code on GitHub</a>
+</header>
+
+<div class="kpis" id="kpis"></div>
+
+<h2>What the numbers say</h2>
+<ol class="rec" id="rec"></ol>
+
+<h2>Funnel per intake</h2>
+<div class="funnels" id="funnels"></div>
+
+<h2>Partners to contact</h2>
+<div class="actions" id="actions"></div>
+
+<h2>Partner scorecard</h2>
+<div class="filters" id="filters"></div>
+<div class="tablebox"><table id="partners"></table></div>
+<p class="note">Tier A: 10+ applications and 40%+ enrol. Tier C: 10+ applications and under 15% enrol. New: fewer than 5 applications so far.</p>
+
+<h2>Countries</h2>
+<div class="tablebox"><table id="countries"></table></div>
+
+<h2>Data to fix in the CRM</h2>
+<div class="tablebox"><table id="issues"></table></div>
+
+<p class="note" id="method"></p>
+</div>
+<script src="assets/data.js"></script>
+<script>
+const R = window.REPORT, S = R.summary, $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+$('asof').textContent = S.as_of;
+const kpi = (b, s, c) => `<div class="kpi"><b style="color:${c || 'inherit'}">${b}</b><span>${s}</span></div>`;
+$('kpis').innerHTML = kpi(S.enrolled_last_intake, `enrolled in ${S.last_intake}`) + kpi(S.conversion_last_intake + '%', 'of applications enrolled')
+  + kpi(S.open_applicants, `open applicants for ${S.open_intake}`, 'var(--blue)') + kpi(Math.round(S.forecast_enrolments), `expected enrolments ${S.open_intake}`, 'var(--green)')
+  + kpi(R.actions.filter(a => a.priority === 1).length, 'partners to call this week', 'var(--red)');
+$('rec').innerHTML = R.recommendations.map(r => `<li>${esc(r)}</li>`).join('');
+
+const ST = ['enquiry', 'applied', 'offer', 'deposit', 'enrolled'];
+$('funnels').innerHTML = R.byIntake.map(f => `<div class="card"><b>Intake ${esc(f.intake)}</b> · ${f.application_to_enrolment}% of applications enrolled
+  ${ST.map((s, i) => `${i ? `<div class="step">↓ ${f.step[i - 1].rate}%</div>` : ''}<div class="frow"><span>${s}</span><div class="bar"><i style="width:${100 * f[s] / f.enquiry}%"></i></div><b>${f[s]}</b></div>`).join('')}</div>`).join('');
+
+const P = { 1: 'This week', 2: 'Soon', 3: 'Relationship' };
+$('actions').innerHTML = R.actions.map((a, i) => `<div class="act"><div><span class="pill p${a.priority}">${P[a.priority]}</span> <b>${esc(a.channel)}</b><br>
+  <b>${esc(a.partner)}</b><br><span class="note">${esc(a.partner_id)} · owner ${esc(a.owner)}</span></div>
+  <div><div>${esc(a.why)}</div><div class="msg" id="m${i}">${esc(a.message)}</div><button onclick="navigator.clipboard.writeText(document.getElementById('m${i}').textContent);this.textContent='Copied'">Copy message</button></div></div>`).join('');
+
+let tier = 'All';
+function partners() {
+  const rows = R.partners.filter(p => tier === 'All' || p.tier === tier);
+  const trend = p => p.conversion_prev == null || p.conversion_last == null ? '' : p.conversion_last > p.conversion_prev ? ' ▲' : p.conversion_last < p.conversion_prev ? ' ▼' : '';
+  $('partners').innerHTML = `<tr><th>Partner</th><th>Tier</th><th>Country</th><th>Applications</th><th>Enrolled</th><th>Conversion</th><th>Trend</th><th>Open</th><th>Expected</th><th>Last contact</th></tr>`
+    + rows.map(p => `<tr><td><b>${esc(p.name)}</b><br><span class="note">${esc(p.partner_id)} · ${esc(p.type)} · ${esc(p.owner)}</span></td>
+    <td><span class="pill t${p.tier}">${p.tier}</span></td><td>${esc(p.country)}</td><td class="n">${p.applications}</td><td class="n">${p.enrolled}</td>
+    <td class="n"><span class="mini"><i style="width:${p.conversion || 0}%"></i></span>${p.conversion ?? '–'}%</td>
+    <td class="n">${p.conversion_prev ?? '–'}% → ${p.conversion_last ?? '–'}%${trend(p)}</td><td class="n">${p.open}</td><td class="n">${p.forecast}</td>
+    <td class="n ${p.days_since_contact > 21 ? 'late' : ''}">${p.days_since_contact} days</td></tr>`).join('');
+  $('filters').innerHTML = ['All', 'A', 'B', 'C', 'New'].map(t => `<button class="${t === tier ? 'on' : ''}" onclick="tier='${t}';partners()">${t === 'All' ? 'All partners' : 'Tier ' + t}</button>`).join('');
+}
+partners();
+
+$('countries').innerHTML = `<tr><th>Country</th><th>Applications</th><th>Enrolled</th><th>Conversion</th><th>Weakest step</th><th>Open ${S.open_intake}</th><th>Expected</th></tr>`
+  + R.byCountry.map(c => `<tr><td><b>${esc(c.country)}</b></td><td class="n">${c.applied}</td><td class="n">${c.enrolled}</td>
+  <td class="n"><span class="mini"><i style="width:${c.application_to_enrolment || 0}%"></i></span>${c.application_to_enrolment ?? '–'}%</td>
+  <td>${c.weakest_step ? `${esc(c.weakest_step.from)} → ${esc(c.weakest_step.to)} (${c.weakest_step.rate}%)` : '–'}</td><td class="n">${c.open}</td><td class="n">${c.forecast}</td></tr>`).join('');
+
+$('issues').innerHTML = `<tr><th>Applicant</th><th>Partner</th><th>Issue</th><th>Detail</th></tr>`
+  + R.issues.map(i => `<tr><td>${esc(i.applicant_id)}</td><td>${esc(i.partner_id)}</td><td><b>${esc(i.issue)}</b></td><td>${esc(i.detail)}</td></tr>`).join('');
+
+$('method').textContent = `Forecast method: every open applicant counts with the share of past applicants at the same stage who enrolled `
+  + `(enquiry ${R.pEnrol.enquiry}%, applied ${R.pEnrol.applied}%, offer ${R.pEnrol.offer}%, deposit ${R.pEnrol.deposit}%). `
+  + `Duplicate registrations are counted once, for the partner who registered the student first.`;
+</script>
+</body></html>

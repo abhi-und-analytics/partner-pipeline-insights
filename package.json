@@ -1,0 +1,7 @@
+{
+  "name": "partner-pipeline-insights",
+  "version": "1.0.0",
+  "description": "Weekly sales analytics and partner follow-ups for international student recruitment (n8n + JavaScript, synthetic data)",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
